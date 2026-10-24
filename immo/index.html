@@ -6,7 +6,7 @@
 <title>IA pour agences immobilières — Formation et outils | Kolya Immo</title>
 <meta name="description" content="Formation Visite Master et outils IA sur-mesure pour agences immobilières : annonces, réponse aux leads, comptes rendus de visite, relances, radar à mandats, gestion locative. Diagnostic offert de 45 minutes." />
 <meta name="author" content="Kolya" />
-<meta name="theme-color" content="#0F0F0D" />
+<meta name="theme-color" content="#F5F4F1" />
 <link rel="canonical" href="https://www.kolya.fr/immo/" />
 
 <meta property="og:type" content="website" />
@@ -20,8 +20,8 @@
 <link rel="icon" type="image/png" href="../assets/kolya-mark.png" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,300;1,9..144,400&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" />
-<link rel="stylesheet" href="assets/immo.css?v=1" />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" />
+<link rel="stylesheet" href="assets/immo.css?v=2" />
 
 <script type="application/ld+json">
 { "@context":"https://schema.org","@type":"Service",
@@ -65,11 +65,17 @@
   <symbol id="key" viewBox="0 0 24 24"><circle cx="8" cy="15" r="4" stroke="currentColor" stroke-width="1.5" fill="none"/><path d="M11 12l9-9M16 7l3 3M14 9l2 2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" fill="none"/></symbol>
   <symbol id="share" viewBox="0 0 24 24"><path d="M4 12v7h16v-7M12 3v12M7.500 7.500L12 3l4.500 4.500" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/></symbol>
   <symbol id="grid" viewBox="0 0 24 24"><path d="M4 4h7v9H4zM13 4h7v5h-7zM13 11h7v9h-7zM4 15h7v5H4z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" fill="none"/></symbol>
+
+  <symbol id="bell" viewBox="0 0 24 24"><path d="M6 16v-5a6 6 0 1 1 12 0v5l1.500 2h-15L6 16zM10 21h4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/></symbol>
+  <symbol id="home" viewBox="0 0 24 24"><path d="M4 11l8-7 8 7v9H4v-9zM10 20v-5h4v5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/></symbol>
+  <symbol id="sparkle" viewBox="0 0 24 24"><path d="M12 3l1.800 5.200L19 10l-5.200 1.800L12 17l-1.800-5.200L5 10l5.200-1.800L12 3zM18.500 16.500l.8 2.200 2.200.8-2.200.8-.8 2.200-.8-2.200-2.200-.8 2.200-.8.8-2.200z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" fill="none"/></symbol>
 </svg>
 
 <nav class="nav" id="nav" aria-label="Navigation principale">
   <div class="nav-in">
-    <a href="./" class="brand" aria-label="Kolya Immo, accueil"><i aria-hidden="true">KI</i>Kolya Immo<small>par Kolya</small></a>
+    <div class="nav-left">
+      <a href="./" class="brand" aria-label="Kolya Immo, accueil"><i aria-hidden="true">KI</i>Kolya Immo<small>par Kolya</small></a>
+    </div>
     <div class="nav-links">
       <a href="#parcours">Parcours d'un bien</a>
       <a href="#outils">Outils</a>
@@ -77,7 +83,9 @@
       <a href="#calcul">Estimer</a>
       <a href="#faq">Questions</a>
     </div>
-    <a href="#contact" class="btn btn-lime btn-sm nav-cta"><span class="t">Diagnostic offert</span><span class="ico" aria-hidden="true"><svg><use href="#arr"/></svg></span></a>
+    <div class="nav-right">
+      <a href="#contact" class="btn btn-dark btn-sm nav-cta"><span class="t">Diagnostic offert</span><span class="ico" aria-hidden="true"><svg><use href="#arr"/></svg></span></a>
+    </div>
   </div>
 </nav>
 
@@ -86,66 +94,87 @@
 <!-- HERO -->
 <header class="hero">
   <div class="wrap">
-    <div class="hero-grid">
-      <div class="reveal">
-        <span class="eyebrow label"><span class="dot"></span>IA pour agences immobilières</span>
+    <div class="dash">
+      <div class="dash-top">
+      <div class="dash-left">
+      <div class="dash-head reveal">
+        <span class="eyebrow" style="justify-self:start"><span class="dot"></span>IA pour agences immobilières</span>
         <h1>Chaque visite compte. <em>Chaque relance aussi.</em></h1>
-        <p class="lede">
-          On forme votre équipe, puis on équipe votre agence : annonces, réponse aux demandes,
-          comptes rendus de visite, relances, veille de mandats. <strong>L'IA prépare, le négociateur décide.</strong>
-        </p>
+        <p class="lede">On forme votre équipe, puis on équipe votre agence : annonces, réponse aux demandes, comptes rendus de visite, relances, veille de mandats. <strong>L'IA prépare, le négociateur décide.</strong></p>
         <div class="ctas">
-          <a href="#contact" class="btn btn-lime"><span>Réserver un diagnostic offert</span><span class="ico" aria-hidden="true"><svg><use href="#arr"/></svg></span></a>
-          <a href="#parcours" class="btn btn-ghost"><span>Voir le parcours d'un bien</span><span class="ico" aria-hidden="true"><svg><use href="#arr"/></svg></span></a>
-        </div>
-        <div class="hero-proof">
-          <div><b>Formation d'abord</b>Votre équipe comprend avant de déléguer.</div>
-          <div><b>Outils ensuite</b>Installés chez vous, branchés à vos habitudes.</div>
-          <div><b>Humain toujours</b>Rien ne part sans validation.</div>
+          <a href="#contact" class="btn btn-dark"><span>Réserver un diagnostic offert</span><span class="ico" aria-hidden="true"><svg><use href="#arr"/></svg></span></a>
+          <a href="#parcours" class="btn btn-light"><span>Voir le parcours d'un bien</span><span class="ico" aria-hidden="true"><svg><use href="#arr"/></svg></span></a>
         </div>
       </div>
 
-      <div class="reveal" aria-label="Exemple de fiche de visite générée automatiquement">
-        <div class="fiche">
-          <div class="fiche-core">
-            <div class="fiche-top">
-              <div><h4>Visite · T3 lumineux, 4<sup>e</sup> étage</h4><p>Couple, 2 enfants · visite de 18 min</p></div>
-              <span class="tag">Fiche auto</span>
-            </div>
-            <div class="fiche-row"><span class="k">Intérêt</span><div class="v">Fort. Silence prolongé dans le séjour.<div class="meter" aria-label="Intérêt 4 sur 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div></div></div>
-            <div class="fiche-row"><span class="k">Objection</span><div class="v">Bruit côté rue. À traiter par les doubles vitrages et la chambre côté cour.</div></div>
-            <div class="fiche-row"><span class="k">Profil</span><div class="v">Prudent. Rassurer sur les diagnostics, ne pas presser.</div></div>
-            <div class="fiche-row"><span class="k">Suite</span><div class="v">Message de suivi prêt, à valider avant l'envoi de 17 h.</div></div>
-            <div class="fiche-foot"><svg><use href="#chk"/></svg>Dictée vocale de 40 secondes, fiche en 10 secondes.</div>
+      <div class="dash-mid">
+        <div class="kpi glass"><div class="kpi-top">Demandes traitées<svg class="arr"><use href="#arr"/></svg></div><div class="kpi-body"><span class="kpi-ico"><svg><use href="#bolt"/></svg></span><div class="kpi-val">24<small>cette semaine · réponse en 4 min</small></div></div></div>
+        <div class="kpi glass"><div class="kpi-top">Comptes rendus<svg class="arr"><use href="#arr"/></svg></div><div class="kpi-body"><span class="kpi-ico"><svg><use href="#mic"/></svg></span><div class="kpi-val">9<small>à valider avant 17 h</small></div></div></div>
+      </div>
+      </div>
+      <div class="dash-art" aria-hidden="false">
+        <svg viewBox="0 0 900 560" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustration d'une maison contemporaine blanche aux grandes baies vitrées"><defs><linearGradient id="gl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#DCE7EC"/><stop offset="1" stop-color="#F6F9FA"/></linearGradient><linearGradient id="wl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#F0EEE9"/></linearGradient><filter id="bl" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="9"/></filter></defs><ellipse cx="450" cy="522" rx="400" ry="16" fill="#2A2412" opacity=".16" filter="url(#bl)"/><rect x="90" y="332" width="640" height="180" fill="url(#wl)"/><rect x="80" y="331" width="660" height="9" fill="#1C1A12" opacity=".08"/><rect x="80" y="318" width="660" height="13" rx="2" fill="#fff"/><rect x="120" y="352" width="150" height="140" fill="url(#gl)" stroke="#121212" stroke-width="4"/><line x1="195.0" y1="352" x2="195.0" y2="492" stroke="#121212" stroke-width="3"/><rect x="125" y="356" width="27.0" height="132" fill="#fff" opacity=".7"/><rect x="244.0" y="356" width="21.000000000000004" height="132" fill="#fff" opacity=".55"/><rect x="290" y="352" width="150" height="140" fill="url(#gl)" stroke="#121212" stroke-width="4"/><line x1="365.0" y1="352" x2="365.0" y2="492" stroke="#121212" stroke-width="3"/><rect x="295" y="356" width="27.0" height="132" fill="#fff" opacity=".7"/><rect x="414.0" y="356" width="21.000000000000004" height="132" fill="#fff" opacity=".55"/><rect x="460" y="352" width="150" height="140" fill="url(#gl)" stroke="#121212" stroke-width="4"/><line x1="535.0" y1="352" x2="535.0" y2="492" stroke="#121212" stroke-width="3"/><rect x="465" y="356" width="27.0" height="132" fill="#fff" opacity=".7"/><rect x="584.0" y="356" width="21.000000000000004" height="132" fill="#fff" opacity=".55"/><rect x="632" y="352" width="70" height="160" fill="#2A2926"/><rect x="640" y="362" width="54" height="146" fill="url(#gl)" opacity=".5"/><rect x="170" y="192" width="520" height="130" fill="url(#wl)"/><rect x="160" y="191" width="540" height="9" fill="#1C1A12" opacity=".08"/><rect x="160" y="178" width="540" height="13" rx="2" fill="#fff"/><rect x="200" y="208" width="140" height="100" fill="url(#gl)" stroke="#121212" stroke-width="4"/><line x1="270.0" y1="208" x2="270.0" y2="308" stroke="#121212" stroke-width="3"/><rect x="205" y="212" width="25.2" height="92" fill="#fff" opacity=".7"/><rect x="315.4" y="212" width="19.6" height="92" fill="#fff" opacity=".55"/><rect x="360" y="208" width="140" height="100" fill="url(#gl)" stroke="#121212" stroke-width="4"/><line x1="430.0" y1="208" x2="430.0" y2="308" stroke="#121212" stroke-width="3"/><rect x="365" y="212" width="25.2" height="92" fill="#fff" opacity=".7"/><rect x="475.4" y="212" width="19.6" height="92" fill="#fff" opacity=".55"/><rect x="520" y="208" width="140" height="100" fill="url(#gl)" stroke="#121212" stroke-width="4"/><line x1="590.0" y1="208" x2="590.0" y2="308" stroke="#121212" stroke-width="3"/><rect x="525" y="212" width="25.2" height="92" fill="#fff" opacity=".7"/><rect x="635.4" y="212" width="19.6" height="92" fill="#fff" opacity=".55"/><rect x="90" y="288" width="640" height="30" fill="#BFD6DF" opacity=".28" stroke="#6E8791" stroke-width="1.5"/><rect x="270" y="72" width="360" height="92" fill="url(#wl)"/><rect x="255" y="71" width="390" height="9" fill="#1C1A12" opacity=".08"/><rect x="255" y="58" width="390" height="13" rx="2" fill="#fff"/><rect x="296" y="88" width="150" height="62" fill="url(#gl)" stroke="#121212" stroke-width="4"/><line x1="371.0" y1="88" x2="371.0" y2="150" stroke="#121212" stroke-width="3"/><rect x="301" y="92" width="27.0" height="54" fill="#fff" opacity=".7"/><rect x="420.0" y="92" width="21.000000000000004" height="54" fill="#fff" opacity=".55"/><rect x="468" y="88" width="136" height="62" fill="url(#gl)" stroke="#121212" stroke-width="4"/><line x1="536.0" y1="88" x2="536.0" y2="150" stroke="#121212" stroke-width="3"/><rect x="473" y="92" width="24.48" height="54" fill="#fff" opacity=".7"/><rect x="579.96" y="92" width="19.040000000000003" height="54" fill="#fff" opacity=".55"/><rect x="640" y="274" width="4" height="20" fill="#5B4126"/><circle cx="642" cy="262" r="16" fill="#5E7F3E"/><circle cx="630" cy="272" r="11" fill="#6C8E49"/><circle cx="654" cy="270" r="12" fill="#547536"/><rect x="66" y="320" width="8" height="196" fill="#5E4025"/><circle cx="70" cy="296" r="56" fill="#B8642A"/><circle cx="28" cy="330" r="38" fill="#C9792F"/><circle cx="108" cy="336" r="42" fill="#A4501F"/><circle cx="58" cy="246" r="36" fill="#D08A3C"/><circle cx="96" cy="268" r="30" fill="#C26F2A"/><rect x="826" y="380" width="7" height="136" fill="#5E4025"/><circle cx="830" cy="350" r="48" fill="#B8642A"/><circle cx="798" cy="386" r="32" fill="#C9792F"/><circle cx="862" cy="392" r="34" fill="#A4501F"/><circle cx="838" cy="312" r="28" fill="#D08A3C"/></svg>
+        <span class="pin" style="left:52%;top:62%"></span>
+        <span class="pin" style="left:79%;top:70%"></span>
+      </div>
+      <aside class="float glass" aria-label="Dossier à relancer, exemple">
+        <div class="float-top">Dossier à relancer<svg><use href="#bell"/></svg></div>
+        <div><small class="k">Intérêt après visite</small><div class="big">Fort<em>4 / 5</em></div></div>
+        <div class="row"><div><small class="k">Objection à traiter</small><span>Bruit côté rue</span></div><span class="kpi-ico"><svg><use href="#home"/></svg></span></div>
+      </aside>
+      </div>
+
+      <div class="dash-grid">
+        <div class="panel glass">
+          <div class="panel-top">Activité de la semaine<svg><use href="#arr"/></svg></div>
+          <div class="stats">
+            <div class="stat"><small><i style="background:#A8C8D6"></i>Visites</small><b>24</b></div>
+            <div class="stat"><small><i style="background:#F3D66B"></i>Offres</small><b>4</b></div>
+            <div class="stat"><small><i style="background:#C9C7BF"></i>Relances</small><b>31</b></div>
+          </div>
+          <svg class="chart" viewBox="0 0 340 150" role="img" aria-label="Visites et offres par jour de la semaine, exemple illustratif"><line x1="34" x2="326" y1="118.0" y2="118.0" stroke="#0B0B0B" stroke-opacity=".07"/><text x="26" y="122.0" text-anchor="end">0</text><line x1="34" x2="326" y1="91.5" y2="91.5" stroke="#0B0B0B" stroke-opacity=".07"/><text x="26" y="95.5" text-anchor="end">2</text><line x1="34" x2="326" y1="65.0" y2="65.0" stroke="#0B0B0B" stroke-opacity=".07"/><text x="26" y="69.0" text-anchor="end">4</text><line x1="34" x2="326" y1="38.5" y2="38.5" stroke="#0B0B0B" stroke-opacity=".07"/><text x="26" y="42.5" text-anchor="end">6</text><line x1="34" x2="326" y1="12.0" y2="12.0" stroke="#0B0B0B" stroke-opacity=".07"/><text x="26" y="16.0" text-anchor="end">8</text><rect x="45.85714285714286" y="12" width="7" height="106" rx="3.5" fill="#0B0B0B" opacity=".05"/><rect x="56.85714285714286" y="12" width="7" height="106" rx="3.5" fill="#0B0B0B" opacity=".05"/><rect x="45.85714285714286" y="78.25" width="7" height="39.75" rx="3.5" fill="#A8C8D6"/><text x="54.85714285714286" y="140" text-anchor="middle">Lun</text><rect x="87.57142857142858" y="12" width="7" height="106" rx="3.5" fill="#0B0B0B" opacity=".05"/><rect x="98.57142857142858" y="12" width="7" height="106" rx="3.5" fill="#0B0B0B" opacity=".05"/><rect x="87.57142857142858" y="51.75" width="7" height="66.25" rx="3.5" fill="#A8C8D6"/><rect x="98.57142857142858" y="104.75" width="7" height="13.25" rx="3.5" fill="#F3D66B"/><text x="96.57142857142858" y="140" text-anchor="middle">Mar</text><rect x="129.28571428571428" y="12" width="7" height="106" rx="3.5" fill="#0B0B0B" opacity=".05"/><rect x="140.28571428571428" y="12" width="7" height="106" rx="3.5" fill="#0B0B0B" opacity=".05"/><rect x="129.28571428571428" y="65.0" width="7" height="53.0" rx="3.5" fill="#A8C8D6"/><rect x="140.28571428571428" y="104.75" width="7" height="13.25" rx="3.5" fill="#F3D66B"/><text x="138.28571428571428" y="140" text-anchor="middle">Mer</text><rect x="171.0" y="12" width="7" height="106" rx="3.5" fill="#0B0B0B" opacity=".05"/><rect x="182.0" y="12" width="7" height="106" rx="3.5" fill="#0B0B0B" opacity=".05"/><rect x="171.0" y="38.5" width="7" height="79.5" rx="3.5" fill="#A8C8D6"/><rect x="182.0" y="104.75" width="7" height="13.25" rx="3.5" fill="#F3D66B"/><text x="180.0" y="140" text-anchor="middle">Jeu</text><rect x="212.71428571428572" y="12" width="7" height="106" rx="3.5" fill="#0B0B0B" opacity=".05"/><rect x="223.71428571428572" y="12" width="7" height="106" rx="3.5" fill="#0B0B0B" opacity=".05"/><rect x="212.71428571428572" y="91.5" width="7" height="26.5" rx="3.5" fill="#A8C8D6"/><text x="221.71428571428572" y="140" text-anchor="middle">Ven</text><rect x="254.42857142857144" y="12" width="7" height="106" rx="3.5" fill="#0B0B0B" opacity=".05"/><rect x="265.42857142857144" y="12" width="7" height="106" rx="3.5" fill="#0B0B0B" opacity=".05"/><rect x="254.42857142857144" y="78.25" width="7" height="39.75" rx="3.5" fill="#A8C8D6"/><rect x="265.42857142857144" y="104.75" width="7" height="13.25" rx="3.5" fill="#F3D66B"/><text x="263.42857142857144" y="140" text-anchor="middle">Sam</text><rect x="296.1428571428571" y="12" width="7" height="106" rx="3.5" fill="#0B0B0B" opacity=".05"/><rect x="307.1428571428571" y="12" width="7" height="106" rx="3.5" fill="#0B0B0B" opacity=".05"/><rect x="296.1428571428571" y="104.75" width="7" height="13.25" rx="3.5" fill="#A8C8D6"/><text x="305.1428571428571" y="140" text-anchor="middle">Dim</text></svg>
+        </div>
+        <div class="panel glass">
+          <div class="panel-top">Suivi des comptes rendus<svg><use href="#arr"/></svg></div>
+          <div class="label" style="margin-top:-6px">Traités sous 2 h</div>
+          <div class="gauge-wrap"><svg class="chart" viewBox="0 0 260 140" role="img" aria-label="88 % des comptes rendus traités sous deux heures, exemple illustratif"><defs><linearGradient id="gg" x1="0" x2="1"><stop offset="0" stop-color="#A8C8D6"/><stop offset=".55" stop-color="#E9E08A"/><stop offset="1" stop-color="#F3D66B"/></linearGradient></defs><path d="M38.0 128.0 A92 92 0 0 1 222.0 128.0" fill="none" stroke="#0B0B0B" stroke-opacity=".07" stroke-width="14" stroke-linecap="round"/><path d="M38.0 128.0 A92 92 0 0 1 215.5 94.1" fill="none" stroke="url(#gg)" stroke-width="14" stroke-linecap="round"/><line x1="24.0" y1="128.0" x2="18.0" y2="128.0" stroke="#E5BF3A" stroke-width="2" stroke-linecap="round"/><line x1="24.8" y1="114.7" x2="20.9" y2="114.2" stroke="#E5BF3A" stroke-width="2" stroke-linecap="round"/><line x1="27.3" y1="101.6" x2="23.5" y2="100.6" stroke="#E5BF3A" stroke-width="2" stroke-linecap="round"/><line x1="31.4" y1="89.0" x2="27.7" y2="87.5" stroke="#E5BF3A" stroke-width="2" stroke-linecap="round"/><line x1="37.1" y1="76.9" x2="33.6" y2="75.0" stroke="#E5BF3A" stroke-width="2" stroke-linecap="round"/><line x1="44.2" y1="65.7" x2="39.4" y2="62.2" stroke="#E5BF3A" stroke-width="2" stroke-linecap="round"/><line x1="52.7" y1="55.4" x2="49.8" y2="52.7" stroke="#E5BF3A" stroke-width="2" stroke-linecap="round"/><line x1="62.4" y1="46.3" x2="59.9" y2="43.2" stroke="#E5BF3A" stroke-width="2" stroke-linecap="round"/><line x1="73.2" y1="38.5" x2="71.1" y2="35.1" stroke="#E5BF3A" stroke-width="2" stroke-linecap="round"/><line x1="84.9" y1="32.1" x2="83.2" y2="28.5" stroke="#E5BF3A" stroke-width="2" stroke-linecap="round"/><line x1="97.2" y1="27.2" x2="95.4" y2="21.5" stroke="#E5BF3A" stroke-width="2" stroke-linecap="round"/><line x1="110.1" y1="23.9" x2="109.4" y2="19.9" stroke="#E5BF3A" stroke-width="2" stroke-linecap="round"/><line x1="123.3" y1="22.2" x2="123.1" y2="18.2" stroke="#E5BF3A" stroke-width="2" stroke-linecap="round"/><line x1="136.7" y1="22.2" x2="136.9" y2="18.2" stroke="#E5BF3A" stroke-width="2" stroke-linecap="round"/><line x1="149.9" y1="23.9" x2="150.6" y2="19.9" stroke="#E5BF3A" stroke-width="2" stroke-linecap="round"/><line x1="162.8" y1="27.2" x2="164.6" y2="21.5" stroke="#E5BF3A" stroke-width="2" stroke-linecap="round"/><line x1="175.1" y1="32.1" x2="176.8" y2="28.5" stroke="#E5BF3A" stroke-width="2" stroke-linecap="round"/><line x1="186.8" y1="38.5" x2="188.9" y2="35.1" stroke="#E5BF3A" stroke-width="2" stroke-linecap="round"/><line x1="197.6" y1="46.3" x2="200.1" y2="43.2" stroke="#E5BF3A" stroke-width="2" stroke-linecap="round"/><line x1="207.3" y1="55.4" x2="210.2" y2="52.7" stroke="#E5BF3A" stroke-width="2" stroke-linecap="round"/><line x1="215.8" y1="65.7" x2="220.6" y2="62.2" stroke="#E5BF3A" stroke-width="2" stroke-linecap="round"/><line x1="222.9" y1="76.9" x2="226.4" y2="75.0" stroke="#E5BF3A" stroke-width="2" stroke-linecap="round"/><line x1="228.6" y1="89.0" x2="232.3" y2="87.5" stroke="#E5BF3A" stroke-width="2" stroke-linecap="round"/><line x1="232.7" y1="101.6" x2="236.5" y2="100.6" stroke="#CFCDC5" stroke-width="2" stroke-linecap="round"/><line x1="235.2" y1="114.7" x2="239.1" y2="114.2" stroke="#CFCDC5" stroke-width="2" stroke-linecap="round"/><line x1="236.0" y1="128.0" x2="242.0" y2="128.0" stroke="#CFCDC5" stroke-width="2" stroke-linecap="round"/></svg><div class="c"><b>88 %</b><small>des visites</small></div></div>
+        </div>
+        <div class="panel glass">
+          <div class="panel-top">Pipeline des mandats<svg><use href="#arr"/></svg></div>
+          <div class="label" style="margin-top:-6px">Dossiers actifs par étape</div>
+          <div class="pipe">
+            <div style="min-height:70px"><b>25</b><small>À qualifier</small><i style="height:60px"></i></div>
+            <div style="min-height:110px"><b>14</b><small>En cours</small><i style="height:100px"></i></div>
+            <div style="min-height:150px"><b>6</b><small>Offre reçue</small><i style="height:140px"></i></div>
           </div>
         </div>
-        <p class="fiche-note">Exemple illustratif, données fictives</p>
       </div>
+      <p class="dash-note">Exemple illustratif, données fictives</p>
     </div>
   </div>
 </header>
 
 <!-- CONSTAT -->
-<section class="sec plate" style="background:var(--cream)" aria-labelledby="t-constat">
+<section class="sec" aria-labelledby="t-constat">
   <div class="wrap">
     <div class="sec-head reveal">
-      <span class="eyebrow label"><span class="dot"></span>Le constat</span>
+      <span class="eyebrow"><span class="dot"></span>Le constat</span>
       <h2 id="t-constat">Votre temps part là où <em>il ne vend pas</em>.</h2>
       <p>Un négociateur est payé pour conseiller, visiter, convaincre. Une grande partie de sa semaine passe pourtant ailleurs. Trois questions pour situer votre agence.</p>
     </div>
     <div class="q-grid">
-      <div class="shell reveal"><div class="core"><span class="n">01</span><h3>Combien de temps pour répondre à une demande reçue un samedi soir ?</h3><p>Un acheteur contacte souvent plusieurs agences. La première qui répond bien prend l'avantage.</p></div></div>
-      <div class="shell reveal"><div class="core"><span class="n">02</span><h3>Que reste-t-il d'une visite le lendemain ?</h3><p>Réactions, objections, niveau d'intérêt : sans compte rendu rapide, l'information se perd et la relance arrive trop tard.</p></div></div>
-      <div class="shell reveal"><div class="core"><span class="n">03</span><h3>Qui relance les acheteurs qui n'ont pas fait d'offre ?</h3><p>Ces contacts ont déjà visité. Ils sont les plus faciles à reconvertir, et les plus souvent oubliés.</p></div></div>
+      <div class="shell reveal"><div class="card"><span class="n">01</span><h3>Combien de temps pour répondre à une demande reçue un samedi soir ?</h3><p>Un acheteur contacte souvent plusieurs agences. La première qui répond bien prend l'avantage.</p></div></div>
+      <div class="shell reveal"><div class="card"><span class="n">02</span><h3>Que reste-t-il d'une visite le lendemain ?</h3><p>Réactions, objections, niveau d'intérêt : sans compte rendu rapide, l'information se perd et la relance arrive trop tard.</p></div></div>
+      <div class="shell reveal"><div class="card"><span class="n">03</span><h3>Qui relance les acheteurs qui n'ont pas fait d'offre ?</h3><p>Ces contacts ont déjà visité. Ils sont les plus faciles à reconvertir, et les plus souvent oubliés.</p></div></div>
     </div>
   </div>
 </section>
 
 <!-- PARCOURS D'UN BIEN -->
-<section id="parcours" class="sec on-paper" aria-labelledby="t-parcours">
+<section id="parcours" class="sec band" aria-labelledby="t-parcours">
   <div class="wrap">
     <div class="sec-head reveal">
-      <span class="eyebrow label"><span class="dot"></span>Parcours d'un bien</span>
+      <span class="eyebrow"><span class="dot"></span>Parcours d'un bien</span>
       <h2 id="t-parcours">Une IA à chaque étape, <em>pas un gadget de plus</em>.</h2>
       <p>De la recherche de mandats au suivi après la vente, voici où l'IA gagne réellement du temps dans une agence. Choisissez une étape.</p>
     </div>
@@ -229,48 +258,48 @@
 <section id="outils" class="sec" aria-labelledby="t-outils">
   <div class="wrap">
     <div class="sec-head reveal">
-      <span class="eyebrow label"><span class="dot"></span>Le catalogue</span>
+      <span class="eyebrow"><span class="dot"></span>Le catalogue</span>
       <h2 id="t-outils">Douze outils. <em>Vous choisissez</em> les vôtres.</h2>
       <p>On ne vend pas une plateforme de plus. On installe uniquement les outils qui correspondent à la façon dont votre agence travaille, en commençant par celui qui rapporte le plus vite.</p>
     </div>
 
     <div class="cat">
-      <div class="cat-head reveal"><span class="label">A</span><h3>Trouver des mandats</h3></div>
+      <div class="cat-head reveal"><span class="tag">A</span><h3>Trouver des mandats</h3></div>
       <div class="tools">
-        <div class="shell tool reveal"><div class="core"><div class="ic"><svg><use href="#radar"/></svg></div><h4>Radar de mandats</h4><p>Repère les secteurs et les situations à fort potentiel à partir de données publiques.</p><div class="gard"><svg><use href="#user"/></svg>Vous décidez qui contacter et comment.</div></div></div>
-        <div class="shell tool reveal"><div class="core"><div class="ic"><svg><use href="#building"/></svg></div><h4>Les 10 immeubles</h4><p>Fiche par immeuble, tournées, courriers personnalisés et relances planifiées.</p><div class="gard"><svg><use href="#user"/></svg>Chaque courrier est relu avant l'envoi.</div></div></div>
-        <div class="shell tool reveal"><div class="core"><div class="ic"><svg><use href="#doc"/></svg></div><h4>Brief vendeur</h4><p>Dossier de secteur, ventes comparables et trame du rendez-vous, en une page.</p><div class="gard"><svg><use href="#scale"/></svg>L'avis de valeur reste signé par vous.</div></div></div>
+        <div class="shell tool reveal"><div class="card"><div class="ic"><svg><use href="#radar"/></svg></div><h4>Radar de mandats</h4><p>Repère les secteurs et les situations à fort potentiel à partir de données publiques.</p><div class="gard"><svg><use href="#user"/></svg>Vous décidez qui contacter et comment.</div></div></div>
+        <div class="shell tool reveal"><div class="card"><div class="ic"><svg><use href="#building"/></svg></div><h4>Les 10 immeubles</h4><p>Fiche par immeuble, tournées, courriers personnalisés et relances planifiées.</p><div class="gard"><svg><use href="#user"/></svg>Chaque courrier est relu avant l'envoi.</div></div></div>
+        <div class="shell tool reveal"><div class="card"><div class="ic"><svg><use href="#doc"/></svg></div><h4>Brief vendeur</h4><p>Dossier de secteur, ventes comparables et trame du rendez-vous, en une page.</p><div class="gard"><svg><use href="#scale"/></svg>L'avis de valeur reste signé par vous.</div></div></div>
       </div>
     </div>
 
     <div class="cat">
-      <div class="cat-head reveal"><span class="label">B</span><h3>Vendre</h3></div>
+      <div class="cat-head reveal"><span class="tag">B</span><h3>Vendre</h3></div>
       <div class="tools">
-        <div class="shell tool reveal"><div class="core"><div class="ic"><svg><use href="#pen"/></svg></div><h4>Annonces</h4><p>Descriptifs adaptés à chaque portail, dans le ton de l'agence, avec contrôle des mentions.</p><div class="gard"><svg><use href="#shield"/></svg>Checklist légale avant publication.</div></div></div>
-        <div class="shell tool reveal"><div class="core"><div class="ic"><svg><use href="#bolt"/></svg></div><h4>Réponse instantanée</h4><p>Demandes traitées à toute heure, qualification et prise de rendez-vous dans l'agenda.</p><div class="gard"><svg><use href="#user"/></svg>Passage de relais au négociateur dès qu'il le faut.</div></div></div>
-        <div class="shell tool reveal"><div class="core"><div class="ic"><svg><use href="#list"/></svg></div><h4>Préqualification</h4><p>Fiche projet de l'acheteur avant la visite : motivation, critères, budget, délai.</p><div class="gard"><svg><use href="#shield"/></svg>Seules les données utiles sont collectées.</div></div></div>
-        <div class="shell tool reveal"><div class="core"><div class="ic"><svg><use href="#mic"/></svg></div><h4>Compte rendu de visite</h4><p>Une dictée vocale devient une fiche : intérêt, objections, profil, prochaine étape.</p><div class="gard"><svg><use href="#user"/></svg>Vous corrigez, l'outil apprend.</div></div></div>
-        <div class="shell tool reveal"><div class="core"><div class="ic"><svg><use href="#loop"/></svg></div><h4>Relances et suivi</h4><p>Messages personnalisés après visite, relances des acheteurs sans offre, alertes de refroidissement.</p><div class="gard"><svg><use href="#user"/></svg>Aucun envoi sans votre validation.</div></div></div>
-        <div class="shell tool reveal"><div class="core"><div class="ic"><svg><use href="#mask"/></svg></div><h4>Coach de visite</h4><p>Simulateur de jeu de rôle avec sept profils d'acheteurs pour s'entraîner avant le terrain.</p><div class="gard"><svg><use href="#user"/></svg>Un entraînement, pas un remplacement.</div></div></div>
+        <div class="shell tool reveal"><div class="card"><div class="ic"><svg><use href="#pen"/></svg></div><h4>Annonces</h4><p>Descriptifs adaptés à chaque portail, dans le ton de l'agence, avec contrôle des mentions.</p><div class="gard"><svg><use href="#shield"/></svg>Checklist légale avant publication.</div></div></div>
+        <div class="shell tool reveal"><div class="card"><div class="ic"><svg><use href="#bolt"/></svg></div><h4>Réponse instantanée</h4><p>Demandes traitées à toute heure, qualification et prise de rendez-vous dans l'agenda.</p><div class="gard"><svg><use href="#user"/></svg>Passage de relais au négociateur dès qu'il le faut.</div></div></div>
+        <div class="shell tool reveal"><div class="card"><div class="ic"><svg><use href="#list"/></svg></div><h4>Préqualification</h4><p>Fiche projet de l'acheteur avant la visite : motivation, critères, budget, délai.</p><div class="gard"><svg><use href="#shield"/></svg>Seules les données utiles sont collectées.</div></div></div>
+        <div class="shell tool reveal"><div class="card"><div class="ic"><svg><use href="#mic"/></svg></div><h4>Compte rendu de visite</h4><p>Une dictée vocale devient une fiche : intérêt, objections, profil, prochaine étape.</p><div class="gard"><svg><use href="#user"/></svg>Vous corrigez, l'outil apprend.</div></div></div>
+        <div class="shell tool reveal"><div class="card"><div class="ic"><svg><use href="#loop"/></svg></div><h4>Relances et suivi</h4><p>Messages personnalisés après visite, relances des acheteurs sans offre, alertes de refroidissement.</p><div class="gard"><svg><use href="#user"/></svg>Aucun envoi sans votre validation.</div></div></div>
+        <div class="shell tool reveal"><div class="card"><div class="ic"><svg><use href="#mask"/></svg></div><h4>Coach de visite</h4><p>Simulateur de jeu de rôle avec sept profils d'acheteurs pour s'entraîner avant le terrain.</p><div class="gard"><svg><use href="#user"/></svg>Un entraînement, pas un remplacement.</div></div></div>
       </div>
     </div>
 
     <div class="cat">
-      <div class="cat-head reveal"><span class="label">C</span><h3>Gérer et fidéliser</h3></div>
+      <div class="cat-head reveal"><span class="tag">C</span><h3>Gérer et fidéliser</h3></div>
       <div class="tools">
-        <div class="shell tool reveal"><div class="core"><div class="ic"><svg><use href="#key"/></svg></div><h4>Gestion locative</h4><p>Quittances, relances de loyers, tri des demandes d'intervention et brouillons de réponse.</p><div class="gard"><svg><use href="#shield"/></svg>Données locataires protégées, accès limités.</div></div></div>
-        <div class="shell tool reveal"><div class="core"><div class="ic"><svg><use href="#share"/></svg></div><h4>Contenu et réputation</h4><p>Posts, newsletters vendeurs et réponses aux avis Google, préparés pour relecture.</p><div class="gard"><svg><use href="#user"/></svg>Votre voix, pas un ton générique.</div></div></div>
-        <div class="shell tool reveal"><div class="core"><div class="ic"><svg><use href="#grid"/></svg></div><h4>Tableau de bord</h4><p>Mandats, visites, offres et relances sur une seule vue, sans ressaisie.</p><div class="gard"><svg><use href="#eu"/></svg>Connecté à votre logiciel quand une API existe.</div></div></div>
+        <div class="shell tool reveal"><div class="card"><div class="ic"><svg><use href="#key"/></svg></div><h4>Gestion locative</h4><p>Quittances, relances de loyers, tri des demandes d'intervention et brouillons de réponse.</p><div class="gard"><svg><use href="#shield"/></svg>Données locataires protégées, accès limités.</div></div></div>
+        <div class="shell tool reveal"><div class="card"><div class="ic"><svg><use href="#share"/></svg></div><h4>Contenu et réputation</h4><p>Posts, newsletters vendeurs et réponses aux avis Google, préparés pour relecture.</p><div class="gard"><svg><use href="#user"/></svg>Votre voix, pas un ton générique.</div></div></div>
+        <div class="shell tool reveal"><div class="card"><div class="ic"><svg><use href="#grid"/></svg></div><h4>Tableau de bord</h4><p>Mandats, visites, offres et relances sur une seule vue, sans ressaisie.</p><div class="gard"><svg><use href="#eu"/></svg>Connecté à votre logiciel quand une API existe.</div></div></div>
       </div>
     </div>
   </div>
 </section>
 
 <!-- FORMATION -->
-<section id="formation" class="sec on-ink plate" aria-labelledby="t-formation">
+<section id="formation" class="sec band" aria-labelledby="t-formation">
   <div class="wrap">
     <div class="sec-head reveal">
-      <span class="eyebrow label"><span class="dot"></span>Formation · Visite Master</span>
+      <span class="eyebrow"><span class="dot"></span>Formation · Visite Master</span>
       <h2 id="t-formation">Une méthode de visite, <em>augmentée</em> par l'IA.</h2>
       <p>Visite Master transforme chaque visite en décision, grâce à six étapes reproductibles. Nous y ajoutons ce que l'IA rend possible à chacune : plus de préparation, plus d'écoute, un suivi sans trou.</p>
     </div>
@@ -286,20 +315,20 @@
     <p class="visite-foot">Au programme aussi : les sept profils d'acheteurs, les cinq questions qui déclenchent la confiance, les dix techniques d'influence éthique, la stratégie des dix immeubles, le rendez-vous vendeur, les signaux faibles et les checklists avant, pendant et après la visite.</p>
 
     <div class="sec-head reveal" style="margin-top:112px">
-      <span class="eyebrow label"><span class="dot"></span>Trois formats</span>
+      <span class="eyebrow"><span class="dot"></span>Trois formats</span>
       <h2>Choisissez <em>la profondeur</em>.</h2>
       <p>Chaque format est ajusté à votre agence après le diagnostic. Intra chez vous ou en visio, de 5 à 15 personnes pour garder l'interactivité.</p>
     </div>
     <div class="formats">
-      <div class="shell format reveal"><div class="core">
+      <div class="shell format reveal"><div class="card">
         <span class="dur">Demi-journée · 3 h</span><h3>Cap IA <em>direction</em></h3>
         <ul><li><svg><use href="#chk"/></svg>Ce que l'IA fait, et ne fait pas, dans une agence</li><li><svg><use href="#chk"/></svg>Démonstrations sur de vrais cas</li><li><svg><use href="#chk"/></svg>Cadre légal et confidentialité</li><li><svg><use href="#chk"/></svg>Premier chantier prioritaire chiffré</li></ul>
         <div class="for">Dirigeants · responsables d'agence</div></div></div>
-      <div class="shell format star reveal"><div class="core">
+      <div class="shell format star reveal"><div class="card">
         <span class="dur">1 jour · 7 h</span><h3>Visite Master <em>× IA</em></h3>
         <ul><li><svg><use href="#chk"/></svg>La méthode V.I.S.I.T.E complète</li><li><svg><use href="#chk"/></svg>Les outils IA à chaque étape, en pratique</li><li><svg><use href="#chk"/></svg>Jeux de rôle avec les sept profils d'acheteurs</li><li><svg><use href="#chk"/></svg>Vos propres biens, vos propres prompts</li><li><svg><use href="#chk"/></svg>Plan d'action à 30 jours</li></ul>
         <div class="for">Équipe de négociateurs · 5 à 15 personnes</div></div></div>
-      <div class="shell format reveal"><div class="core">
+      <div class="shell format reveal"><div class="card">
         <span class="dur">2 à 3 jours</span><h3>Atelier <em>outils</em></h3>
         <ul><li><svg><use href="#chk"/></svg>Fondamentaux et méthode, puis construction</li><li><svg><use href="#chk"/></svg>Vos premiers assistants conçus avec vous</li><li><svg><use href="#chk"/></svg>Mise en service accompagnée du premier outil</li><li><svg><use href="#chk"/></svg>Support écrit pendant 15 jours</li></ul>
         <div class="for">Agences prêtes à passer à l'action</div></div></div>
@@ -308,11 +337,11 @@
 </section>
 
 <!-- SIMULATEUR -->
-<section class="sec on-ink" style="padding-top:40px" aria-labelledby="t-sim">
+<section class="sec band" style="padding-top:0" aria-labelledby="t-sim">
   <div class="wrap">
     <div class="sim">
       <div class="reveal">
-        <span class="eyebrow label" style="margin-bottom:26px"><span class="dot"></span>Le coach de visite</span>
+        <span class="eyebrow" style="margin-bottom:26px"><span class="dot"></span>Le coach de visite</span>
         <h2 id="t-sim">Entraînez-vous <em>avant</em> le terrain.</h2>
         <p>Dans la formation, chaque négociateur affronte un acheteur simulé aux réactions réalistes. Un coach commente la réponse, comme après une vraie visite. Choisissez un profil pour voir un échange.</p>
         <div class="profiles" role="group" aria-label="Profil d'acheteur simulé">
@@ -321,7 +350,7 @@
           <button type="button" aria-pressed="false" data-p="presse">Pressé</button>
           <button type="button" aria-pressed="false" data-p="investisseur">Investisseur</button>
         </div>
-        <a href="#contact" class="btn btn-lime"><span>Voir la formation en action</span><span class="ico" aria-hidden="true"><svg><use href="#arr"/></svg></span></a>
+        <a href="#contact" class="btn btn-dark"><span>Voir la formation en action</span><span class="ico" aria-hidden="true"><svg><use href="#arr"/></svg></span></a>
       </div>
       <div class="chat reveal" aria-live="polite">
         <div class="chat-core" id="chat">
@@ -334,10 +363,10 @@
 </section>
 
 <!-- CALCULATEUR -->
-<section id="calcul" class="sec on-paper" aria-labelledby="t-calc">
+<section id="calcul" class="sec" aria-labelledby="t-calc">
   <div class="wrap">
     <div class="sec-head reveal">
-      <span class="eyebrow label"><span class="dot"></span>Estimer</span>
+      <span class="eyebrow"><span class="dot"></span>Estimer</span>
       <h2 id="t-calc">Votre agence, <em>vos hypothèses</em>.</h2>
       <p>Pas de promesse chiffrée de notre part : réglez vous-même les curseurs avec ce que vous observez dans votre agence. Le résultat est un ordre de grandeur, à affiner au diagnostic.</p>
     </div>
@@ -349,7 +378,7 @@
         <div class="field"><label for="c-c">Coût horaire chargé d'un négociateur <output id="o-c">35 €</output></label><input id="c-c" type="range" min="20" max="80" step="5" value="35" /></div>
       </div>
       <div class="calc-out" aria-live="polite">
-        <span class="label" style="color:var(--muted-on-ink)">Temps libéré chaque mois</span>
+        <span class="label">Temps libéré chaque mois</span>
         <div class="big"><span id="r-h">52</span><small>heures</small></div>
         <div class="row"><span>Soit en équivalent horaire</span><b id="r-e">1 820 €</b></div>
         <div class="row"><span>Soit en visites supplémentaires possibles</span><b id="r-v">≈ 104</b></div>
@@ -360,43 +389,43 @@
 </section>
 
 <!-- ACCOMPAGNEMENT -->
-<section class="sec" aria-labelledby="t-steps">
+<section class="sec band" aria-labelledby="t-steps">
   <div class="wrap">
     <div class="sec-head reveal">
-      <span class="eyebrow label"><span class="dot"></span>Notre manière de faire</span>
+      <span class="eyebrow"><span class="dot"></span>Notre manière de faire</span>
       <h2 id="t-steps">Former. <em>Équiper.</em> Faire grandir.</h2>
       <p>Dans cet ordre, volontairement. Une équipe qui comprend l'IA choisit les bons outils, les utilise vraiment, et sait ce qu'elle veut ensuite.</p>
     </div>
     <div class="steps">
-      <div class="shell step reveal"><div class="core"><h3>Former</h3><p>Une journée pour comprendre, s'entraîner et repérer les trois ou quatre chantiers qui comptent dans votre agence. Vous repartez avec une feuille de route chiffrée.</p></div></div>
-      <div class="shell step reveal"><div class="core"><h3>Équiper</h3><p>Nous installons le premier outil, celui qui rapporte le plus vite. Sur vos annonces, vos contacts, votre agenda. Votre équipe est accompagnée les premières semaines.</p></div></div>
-      <div class="shell step reveal"><div class="core"><h3>Faire grandir</h3><p>Nous ajoutons un outil à la fois, quand vous êtes prêts. Les connecteurs à votre logiciel métier, les tableaux de bord et les développements sur-mesure viennent à ce moment-là.</p></div></div>
+      <div class="shell step reveal"><div class="card"><h3>Former</h3><p>Une journée pour comprendre, s'entraîner et repérer les trois ou quatre chantiers qui comptent dans votre agence. Vous repartez avec une feuille de route chiffrée.</p></div></div>
+      <div class="shell step reveal"><div class="card"><h3>Équiper</h3><p>Nous installons le premier outil, celui qui rapporte le plus vite. Sur vos annonces, vos contacts, votre agenda. Votre équipe est accompagnée les premières semaines.</p></div></div>
+      <div class="shell step reveal"><div class="card"><h3>Faire grandir</h3><p>Nous ajoutons un outil à la fois, quand vous êtes prêts. Les connecteurs à votre logiciel métier, les tableaux de bord et les développements sur-mesure viennent à ce moment-là.</p></div></div>
     </div>
   </div>
 </section>
 
 <!-- CADRE -->
-<section class="sec on-ink plate" aria-labelledby="t-rules">
+<section class="sec" aria-labelledby="t-rules">
   <div class="wrap">
     <div class="sec-head reveal">
-      <span class="eyebrow label"><span class="dot"></span>Notre cadre</span>
+      <span class="eyebrow"><span class="dot"></span>Notre cadre</span>
       <h2 id="t-rules">Quatre règles, <em>non négociables</em>.</h2>
       <p>L'immobilier est un métier réglementé et de confiance. Nos outils sont conçus pour s'y inscrire, jamais pour le contourner.</p>
     </div>
     <div class="rules">
-      <div class="shell rule reveal"><div class="core"><svg><use href="#user"/></svg><h4>L'humain décide</h4><p>Aucun message, aucune estimation, aucun document ne part sans validation d'un négociateur.</p></div></div>
-      <div class="shell rule reveal"><div class="core"><svg><use href="#shield"/></svg><h4>Données protégées</h4><p>Collecte limitée au nécessaire, accès restreints, durées de conservation définies avec vous, dans le respect du RGPD.</p></div></div>
-      <div class="shell rule reveal"><div class="core"><svg><use href="#scale"/></svg><h4>Métier encadré</h4><p>Mentions légales, honoraires, diagnostics : les contrôles sont intégrés. Estimations et mandats restent sous votre responsabilité.</p></div></div>
-      <div class="shell rule reveal"><div class="core"><svg><use href="#eu"/></svg><h4>Transparence</h4><p>Vous savez ce que fait chaque outil, avec quelles données, chez quel fournisseur. Pas de boîte noire.</p></div></div>
+      <div class="shell rule reveal"><div class="card"><svg><use href="#user"/></svg><h4>L'humain décide</h4><p>Aucun message, aucune estimation, aucun document ne part sans validation d'un négociateur.</p></div></div>
+      <div class="shell rule reveal"><div class="card"><svg><use href="#shield"/></svg><h4>Données protégées</h4><p>Collecte limitée au nécessaire, accès restreints, durées de conservation définies avec vous, dans le respect du RGPD.</p></div></div>
+      <div class="shell rule reveal"><div class="card"><svg><use href="#scale"/></svg><h4>Métier encadré</h4><p>Mentions légales, honoraires, diagnostics : les contrôles sont intégrés. Estimations et mandats restent sous votre responsabilité.</p></div></div>
+      <div class="shell rule reveal"><div class="card"><svg><use href="#eu"/></svg><h4>Transparence</h4><p>Vous savez ce que fait chaque outil, avec quelles données, chez quel fournisseur. Pas de boîte noire.</p></div></div>
     </div>
   </div>
 </section>
 
 <!-- FAQ -->
-<section id="faq" class="sec on-paper" aria-labelledby="t-faq">
+<section id="faq" class="sec band" aria-labelledby="t-faq">
   <div class="wrap">
     <div class="sec-head reveal">
-      <span class="eyebrow label"><span class="dot"></span>Questions</span>
+      <span class="eyebrow"><span class="dot"></span>Questions</span>
       <h2 id="t-faq">Ce qu'on nous <em>demande</em>.</h2>
     </div>
     <div class="faq reveal">
@@ -416,7 +445,7 @@
   <div class="wrap">
     <div class="cta-card">
       <div>
-        <span class="eyebrow label"><span class="dot"></span>Diagnostic offert</span>
+        <span class="eyebrow"><span class="dot"></span>Diagnostic offert</span>
         <h2 id="t-contact">45 minutes pour <em>repérer ce qui compte</em>.</h2>
         <p>Nous regardons votre façon de travailler, vos outils, vos irritants. Vous repartez avec les deux ou trois chantiers à plus fort effet, et une proposition ferme si vous le souhaitez.</p>
         <ul class="cta-list">
@@ -463,6 +492,6 @@
   </div>
 </footer>
 
-<script src="assets/immo.js?v=1" defer></script>
+<script src="assets/immo.js?v=2" defer></script>
 </body>
 </html>
