@@ -226,6 +226,8 @@ $sectorLabels = [
     'finance'          => 'Pilotage financier',
     'commercial'       => 'Équipe commerciale',
     'relation-client'  => 'Relation client / fidélisation',
+    // Site dédié agences immobilières (/immo/)
+    'agences-immo'     => 'Agence immobilière (site Kolya Immo)',
 ];
 $sectorLabel = $sectorLabels[$sector] ?? ($sector !== '' ? ucfirst($sector) : '');
 
