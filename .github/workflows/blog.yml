@@ -38,7 +38,6 @@ jobs:
       cancel-in-progress: false
     env:
       BRANCHE: ${{ github.ref_name }}
-      PROPOSITIONS: ${{ runner.temp }}/propositions
     steps:
       # Le code vient toujours de main ; de la branche, on ne prend que les articles proposés.
       - uses: actions/checkout@v7
@@ -51,16 +50,16 @@ jobs:
       - name: Récupérer les propositions
         run: |
           git fetch --depth=1 origin "$BRANCHE"
-          mkdir -p "$PROPOSITIONS"
+          mkdir -p "$RUNNER_TEMP/propositions"
           git ls-tree --name-only FETCH_HEAD .tools/blog/propositions/ | grep '\.json$' | while read -r f; do
-            git show "FETCH_HEAD:$f" > "$PROPOSITIONS/$(basename "$f")"
+            git show "FETCH_HEAD:$f" > "$RUNNER_TEMP/propositions/$(basename "$f")"
           done
       - run: npm test
         working-directory: .tools/blog
       - name: Vérifier et publier
         id: publication
         working-directory: .tools/blog
-        run: node publier.mjs "$PROPOSITIONS"
+        run: node publier.mjs "$RUNNER_TEMP/propositions"
       # Même si un article est écarté : l'autre est publié et le journal garde la raison.
       - name: Mettre en ligne
         if: always() && steps.publication.outcome != 'skipped'
