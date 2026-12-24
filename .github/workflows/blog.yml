@@ -1,53 +1,76 @@
 name: Blog automatique
 
+# La rédaction est faite par une tâche programmée Claude (.tools/blog/CONSIGNES.md).
+# Ici : vérification des sources, contrôles et publication. Aucune IA, aucun secret.
 on:
-  schedule:
-    # Chaque jour à 05:17 UTC (6 h 17 en hiver, 7 h 17 en été à Paris)
-    - cron: "17 5 * * *"
-  workflow_dispatch:
-    inputs:
-      nombre:
-        description: "Nombre d'articles (vide : réglage de config.json)"
-        required: false
+  push:
+    branches: ["claude/blog-*"]
+  pull_request:
+    paths: [".tools/blog/**", ".github/workflows/blog.yml"]
 
 permissions:
-  contents: write
-
-concurrency:
-  group: blog
-  cancel-in-progress: false
+  contents: read
 
 jobs:
-  articles:
+  tests:
+    if: github.event_name == 'pull_request'
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 15
     steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils
+      - run: npm test
+        working-directory: .tools/blog
+      - run: node publier.mjs --verifier
+        working-directory: .tools/blog
+
+  publier:
+    if: github.event_name == 'push' && !github.event.deleted
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    concurrency:
+      group: blog
+      cancel-in-progress: false
+    env:
+      BRANCHE: ${{ github.ref_name }}
+      PROPOSITIONS: ${{ runner.temp }}/propositions
+    steps:
+      # Le code vient toujours de main ; de la branche, on ne prend que les articles proposés.
       - uses: actions/checkout@v7
         with:
           ref: main
       - uses: actions/setup-node@v7
         with:
           node-version: 22
-          cache: npm
-          cache-dependency-path: .tools/blog/package-lock.json
-      - run: npm ci
-        working-directory: .tools/blog
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils
+      - name: Récupérer les propositions
+        run: |
+          git fetch --depth=1 origin "$BRANCHE"
+          mkdir -p "$PROPOSITIONS"
+          git ls-tree --name-only FETCH_HEAD .tools/blog/propositions/ | grep '\.json$' | while read -r f; do
+            git show "FETCH_HEAD:$f" > "$PROPOSITIONS/$(basename "$f")"
+          done
       - run: npm test
         working-directory: .tools/blog
-      - name: Rechercher, rédiger, contrôler
+      - name: Vérifier et publier
+        id: publication
         working-directory: .tools/blog
-        env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-          NOMBRE: ${{ inputs.nombre }}
-        run: node generer.mjs $NOMBRE
-      # Même après un échec partiel : le journal garde la trace des dépenses.
-      - name: Publier
-        if: always()
+        run: node publier.mjs "$PROPOSITIONS"
+      # Même si un article est écarté : l'autre est publié et le journal garde la raison.
+      - name: Mettre en ligne
+        if: always() && steps.publication.outcome != 'skipped'
         run: |
           git add -A blog sitemap.xml .tools/blog
-          if git diff --cached --quiet; then echo "Rien à publier."; exit 0; fi
-          git config user.name "Blog Kolya"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "blog: articles du $(TZ=Europe/Paris date +%d/%m/%Y)"
-          git pull --rebase origin main
-          git push origin HEAD:main
+          if git diff --cached --quiet; then echo "Rien à publier."; else
+            git config user.name "Blog Kolya"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "blog: articles du $(TZ=Europe/Paris date +%d/%m/%Y)"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
+          git push origin --delete "$BRANCHE"

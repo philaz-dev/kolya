@@ -6,12 +6,7 @@
     "node": ">=22"
   },
   "scripts": {
-    "generer": "node generer.mjs",
     "rendre": "node rendre.mjs",
     "test": "node --test"
-  },
-  "dependencies": {
-    "@anthropic-ai/sdk": "^1.25.0",
-    "zod": "^4.6.7"
   }
 }

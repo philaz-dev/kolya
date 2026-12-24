@@ -1,7 +1,5 @@
 {
   "actif": true,
   "articles_par_jour": 2,
-  "modele": "claude-opus-5-6",
-  "plafond_mensuel_usd": 60,
   "reserve_minimum_de_sujets": 20
 }

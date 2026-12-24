@@ -3,21 +3,18 @@
     "date": "2026-12-24",
     "sujet": "restaurants|no show restaurant que faire",
     "statut": "publié",
-    "slug": "no-show-restaurant-tables-vides",
-    "cout_usd": 0
+    "slug": "no-show-restaurant-tables-vides"
   },
   {
     "date": "2026-12-24",
     "sujet": "artisans|facture électronique artisan bâtiment 2027",
     "statut": "publié",
-    "slug": "facture-electronique-artisan-batiment",
-    "cout_usd": 0
+    "slug": "facture-electronique-artisan-batiment"
   },
   {
     "date": "2026-12-24",
     "sujet": "kinesitherapeute|patient absent rendez-vous kiné que faire",
     "statut": "publié",
-    "slug": "patient-absent-rendez-vous-kine",
-    "cout_usd": 0
+    "slug": "patient-absent-rendez-vous-kine"
   }
 ]

@@ -18,26 +18,6 @@ export const normaliser = (s) =>
     .replace(/\s+/g, " ")
     .trim();
 
-/** Ne garde que les faits dont la citation figure vraiment dans la page ouverte. */
-export function faitsVerifies(faits, pages) {
-  return faits.filter((f) => {
-    const page = pages.get(f.url);
-    const citation = normaliser(f.citation).replace(/^[\s.…]+|[\s.…]+$/g, "");
-    return Boolean(page) && citation.length >= 25 && normaliser(page).includes(citation);
-  });
-}
-
-/** Numérote les sources (une par page) et y rattache les citations. */
-export function construireSources(faits) {
-  const sources = [];
-  for (const f of faits) {
-    let s = sources.find((x) => x.url === f.url);
-    if (!s) sources.push((s = { url: f.url, titre: f.titre, editeur: f.editeur, extraits: [] }));
-    s.extraits.push({ affirmation: f.affirmation, citation: f.citation });
-  }
-  return sources;
-}
-
 const textesBloc = (b) => [b.texte, ...b.elements, ...b.entetes, ...b.lignes.flat()].filter(Boolean);
 
 /** Textes de l'article ; `exemple` vaut vrai pour les calculs présentés comme hypothèses. */

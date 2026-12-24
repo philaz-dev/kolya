@@ -49,3 +49,14 @@ export function pagesInternes(articles) {
   const fixes = ["/agence-ia-pme/", "/audit-ia-gratuit/", "/calculateur-roi-ia/", "/formation-ia-pme/", "/cas-clients/"];
   return [...fixes, ...metiers, ...lireAnciens().map((a) => `/blog/${a.slug}/`), ...articles.map((a) => `/blog/${a.slug}/`)];
 }
+
+const ESSAIS_MAX = 2;
+
+/** Sujets de la file ni publiés, ni écartés deux fois. */
+export function sujetsRestants(sujets, journal) {
+  const publies = new Set(journal.filter((l) => l.statut === "publié").map((l) => l.sujet));
+  const echecs = (id) => journal.filter((l) => l.sujet === id && l.statut === "écarté").length;
+  return sujets.filter((s) => !publies.has(idSujet(s)) && echecs(idSujet(s)) < ESSAIS_MAX);
+}
+
+export const aujourdhui = () => new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Paris" }).format(new Date());

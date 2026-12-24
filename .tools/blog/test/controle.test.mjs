@@ -1,8 +1,10 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { construireSources, controler, faitsVerifies } from "../lib/controle.mjs";
-import { lireArticles } from "../lib/donnees.mjs";
-import { produire } from "../generer.mjs";
+import { controler } from "../lib/controle.mjs";
+import { idSujet, lireArticles, sujetsRestants } from "../lib/donnees.mjs";
+import { defautsDeForme } from "../lib/forme.mjs";
+import { contient, texteHtml, verifierSources } from "../lib/pages.mjs";
+import { examiner } from "../publier.mjs";
 
 const modele = () => structuredClone(lireArticles().find((a) => a.slug === "no-show-restaurant-tables-vides"));
 const avec = (modif) => {
@@ -28,30 +30,43 @@ test("clients inventés, liens cassés, tirets longs et doublons sont refusés",
   assert.match(controler(modele(), { existants: [{ slug: "autre", titre_seo: modele().titre_seo }] }).join(), /trop proche/);
 });
 
-const PAGE_A = "Texte. En France, on estime que 10 % des réservations ne sont pas respectées, selon la profession.";
-const PAGE_B = "Les arrhes sont un moyen de dédit permettant au client de renoncer à la réservation.";
-const faits = [
-  { affirmation: "a", citation: "on estime que 10 % des réservations ne sont pas respectées", url: "https://a.fr/", titre: "A", editeur: "A" },
-  { affirmation: "b", citation: "Les arrhes sont un moyen de dédit permettant au client", url: "https://b.fr/", titre: "B", editeur: "B" },
-  { affirmation: "inventé", citation: "la moitié des restaurants ferment à cause des absents", url: "https://a.fr/", titre: "A", editeur: "A" },
-  { affirmation: "page jamais ouverte", citation: "une citation assez longue pour passer le seuil", url: "https://c.fr/", titre: "C", editeur: "C" },
-];
-const pages = new Map([["https://a.fr/", PAGE_A], ["https://b.fr/", PAGE_B]]);
-
-test("une citation absente de la page ouverte est jetée", () => {
-  assert.deepEqual(faitsVerifies(faits, pages).map((f) => f.affirmation), ["a", "b"]);
-  assert.equal(construireSources(faitsVerifies(faits, pages)).length, 2);
+test("une citation se retrouve malgré le balisage, pas si elle est reformulée", () => {
+  const page = texteHtml("<style>.x{}</style><p>En France, on estime que <b>10&nbsp;%</b> des r&eacute;servations ne sont pas respect&#233;es, selon l&rsquo;INSEE.</p>");
+  assert.ok(contient(page, "on estime que 10 % des réservations ne sont pas respectées, selon l'INSEE"));
+  assert.ok(!contient(page, "on estime que 20 % des réservations ne sont pas respectées"));
+  assert.ok(!contient("la hausse atteint 1,5 % en un an", "la hausse atteint 15 % en un an"));
+  assert.ok(!contient(page, "10 %"), "une citation trop courte ne prouve rien");
 });
 
-test("un article refusé par le relecteur n'est jamais produit", async () => {
-  const { sources, metier, metier_label, requete, publie_le, ...redaction } = modele();
-  const redacteur = {
-    rechercher: async () => ({ angle: "x", pages: new Map(sources.map((s) => [s.url, s.extraits.map((e) => e.citation).join(" ")])), faits: sources.flatMap((s) => s.extraits.map((e) => ({ ...e, url: s.url, titre: s.titre, editeur: s.editeur }))) }),
-    rediger: async () => redaction,
-    relire: async () => ({ publiable: false, problemes: ["affirmation non soutenue"] }),
+test("une source illisible ou une citation absente bloque", async () => {
+  const sources = [
+    { url: "https://a.fr/", extraits: [{ citation: "une citation bien présente" }, { citation: "une citation inventée ici" }] },
+    { url: "https://b.fr/", extraits: [{ citation: "peu importe ce qu'elle dit" }] },
+  ];
+  const lire = async (url) => {
+    if (url.includes("b.fr")) throw new Error("réponse 403");
+    return "Voici une citation bien présente.";
   };
-  const entree = { sujet: { metier, metier_label, requete }, redacteur, existants: [], liens: [], date: publie_le };
-  await assert.rejects(produire(entree), /affirmation non soutenue/);
-  redacteur.relire = async () => ({ publiable: true, problemes: [] });
-  assert.equal((await produire(entree)).slug, redaction.slug);
+  const { problemes, illisibles } = await verifierSources(sources, lire);
+  assert.equal(problemes.length, 2);
+  assert.deepEqual(illisibles, ["b.fr"]);
+});
+
+test("seul un article complet, sur un sujet de la file et aux sources confirmées est publiable", async () => {
+  const a = modele();
+  const lire = async (url) => a.sources.find((s) => s.url === url).extraits.map((e) => e.citation).join(" ");
+  const contexte = { existants: [], sujets: [{ metier: a.metier, requete: a.requete }], lire };
+  assert.deepEqual((await examiner(a, contexte)).problemes, []);
+  assert.match((await examiner(a, { ...contexte, sujets: [] })).problemes.join(), /Sujet absent/);
+  assert.match((await examiner(a, { ...contexte, lire: async () => "autre page" })).problemes.join(), /Citation absente/);
+  assert.match((await examiner({ ...a, faq: "x" }, contexte)).problemes.join(), /mal formé : faq/);
+  assert.match(defautsDeForme({ ...a, sources: [{ ...a.sources[0], url: "javascript:alert(1)" }] }).join(), /sources/);
+});
+
+test("un sujet publié, ou écarté deux fois, sort de la file", () => {
+  const s = { metier: "garage", requete: "Test" };
+  const ligne = (statut) => ({ sujet: idSujet(s), statut });
+  assert.equal(sujetsRestants([s], [ligne("écarté")]).length, 1);
+  assert.equal(sujetsRestants([s], [ligne("écarté"), ligne("écarté")]).length, 0);
+  assert.equal(sujetsRestants([s], [ligne("publié")]).length, 0);
 });
