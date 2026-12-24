@@ -27,5 +27,12 @@
       "www.economie.gouv.fr"
     ],
     "empreinte": "af676671129f99da"
+  },
+  {
+    "date": "2026-12-24",
+    "sujet": "garage|répondre au téléphone garage automobile",
+    "statut": "publié",
+    "slug": "repondre-telephone-garage-automobile",
+    "empreinte": "6a1f19a3ec128525"
   }
 ]

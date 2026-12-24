@@ -1,0 +1,327 @@
+{
+  "slug": "repondre-telephone-garage-automobile",
+  "metier": "garage",
+  "metier_label": "Garage automobile",
+  "requete": "répondre au téléphone garage automobile",
+  "titre_seo": "Répondre au téléphone au garage automobile : que faire ?",
+  "h1": "Répondre au téléphone au garage automobile *sans lâcher l'outil*",
+  "description": "Le téléphone sonne pendant que vous êtes sous une voiture. Répondeur, SMS, assistant vocal : ce qui aide vraiment un garage, et ce que la loi demande.",
+  "chapo": "Vous avez les deux mains dans une distribution et le téléphone sonne pour la quatrième fois. Vous décrochez, vous perdez le fil. Vous laissez sonner, le client appelle le garage d'à côté. Répondre au téléphone dans un garage automobile, c'est choisir plusieurs fois par jour entre deux clients.",
+  "reponse_courte": "Commencez par trier. Un rendez-vous, un prix, une voiture déjà chez vous : ces trois demandes ne se traitent pas de la même façon. Un répondeur bien écrit et un SMS automatique règlent une partie du problème. L'assistant vocal vient ensuite, pour prendre les rendez-vous, jamais pour annoncer un diagnostic ou un prix de réparation.",
+  "a_retenir": [
+    "En concession, une étude de 2018 montre que la plupart des appelants ne laissent pas de message.",
+    "Prévenir le client quand sa voiture est prête supprime déjà des appels.",
+    "Un assistant vocal prend un rendez-vous, il ne pose pas un diagnostic.",
+    "Si l'appel est enregistré, le client doit en être informé au moment de l'appel."
+  ],
+  "sections": [
+    {
+      "titre": "Pourquoi le répondeur ne suffit pas",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Beaucoup de garages comptent sur la messagerie. Une analyse publiée par le Journal de l'Automobile en 2018 donne une idée de ce qu'elle rattrape : quand l'appel n'aboutit pas, 37 % des personnes laissent un message [1]. Les autres raccrochent. L'étude portait sur des concessions, pas sur des garages indépendants, et elle date un peu. Chez vous, la proportion peut être différente : votre messagerie vous le dira.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Votre journal d'appels, lui, parle de votre atelier. Ouvrez-le ce soir et comptez les appels manqués de la semaine : c'est le seul chiffre qui compte pour décider.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "exemple",
+          "texte": "Un garage de quatre personnes, avec un panier moyen de 280 €.",
+          "elements": [
+            "10 appels manqués par semaine, dont 4 pour un nouveau rendez-vous.",
+            "2 de ces 4 personnes ne rappellent pas : 2 × 280 € = 560 € de travaux partis ailleurs par semaine.",
+            "Sur 46 semaines ouvertes : 25 760 € de chiffre d'affaires. Remplacez chaque nombre par le vôtre."
+          ],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Trier les appels avant de choisir un outil",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Pendant une semaine, posez une feuille à côté du téléphone et faites un trait par appel. Quatre colonnes suffisent. À la fin, vous saurez quoi traiter en premier, et vous éviterez de payer un outil qui répond à la mauvaise question.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "tableau",
+          "texte": "",
+          "elements": [],
+          "entetes": [
+            "Motif de l'appel",
+            "Ce qui marche",
+            "Qui doit répondre"
+          ],
+          "lignes": [
+            [
+              "Prendre rendez-vous pour une révision ou des pneus",
+              "Prise de rendez-vous en ligne, ou assistant vocal relié au planning",
+              "Un outil peut le faire seul"
+            ],
+            [
+              "« Ma voiture est prête ? »",
+              "SMS envoyé quand le véhicule passe en « terminé »",
+              "Un outil, si l'atelier met le statut à jour"
+            ],
+            [
+              "« C'est combien pour des plaquettes ? »",
+              "Forfaits affichés sur le site, sinon rappel avec le modèle et l'immatriculation",
+              "Vous, sauf forfait fixe"
+            ],
+            [
+              "« J'ai un voyant rouge allumé »",
+              "Transfert immédiat vers une personne",
+              "Toujours vous"
+            ]
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "La deuxième ligne est souvent la plus simple à régler. Le client qui demande si sa voiture est prête n'appelle que parce que personne ne l'a prévenu. Un message quand le véhicule descend du pont supprime l'appel au lieu d'y répondre.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Les solutions simples à essayer d'abord",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Avant toute intelligence artificielle, trois réglages coûtent peu et se font dans la semaine.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "liste",
+          "texte": "",
+          "elements": [
+            "**Un répondeur qui sert à quelque chose.** Donnez une heure de rappel précise et demandez l'immatriculation, le modèle et le motif. « Je vous rappelle entre midi et 14 h » rassure plus que « veuillez laisser un message ».",
+            "**Un SMS après un appel manqué.** Il part tout seul, avec un lien pour choisir un créneau. Demandez à votre opérateur ou à l'éditeur de votre logiciel d'atelier s'il le propose.",
+            "**Deux plages de rappel par jour.** Une personne, vingt minutes, la liste des appels manqués. Le reste du temps, l'atelier travaille."
+          ],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Si ces trois réglages ramènent vos appels perdus à deux ou trois par semaine, arrêtez-vous là. Un assistant vocal n'apporterait rien de plus que des frais.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Ce qu'un assistant vocal sait faire dans un garage",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Un assistant vocal décroche quand vous ne pouvez pas, pose les questions de base et inscrit le rendez-vous dans le planning. Il peut aussi répondre quand le garage est fermé, et c'est souvent là qu'est l'intérêt : le client pense à sa révision le soir, une fois rentré.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Il ne comprend pas tout. En 2018, deux chercheurs interrogés par le laboratoire de la CNIL à propos des assistants vocaux grand public notaient que les utilisateurs doivent parfois répéter plusieurs fois pour se faire comprendre [2]. Les outils ont changé depuis, mais faites le test vous-même, avec le bruit du bord de route. Prévoyez surtout une sortie claire : un mot, ou une touche, et l'appel arrive sur votre portable.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Fixez aussi une limite nette. L'assistant ne donne ni diagnostic, ni avis sur le fait de rouler ou non avec un voyant allumé. Une pédale de frein qui s'enfonce ou une fumée sous le capot, c'est un transfert immédiat. Et si personne ne décroche, le message demande de ne pas reprendre la route, de se mettre à l'abri et d'appeler son assistance, ou le 112 en cas de danger.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Notre page [IA pour les garages](/metiers/garage/) montre comment relier ce type d'outil au planning de l'atelier.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Prix, travaux, enregistrement : ce qu'il faut respecter",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Un prix annoncé sans avoir vu la voiture crée vite un malentendu, que vous réglerez au comptoir. Un réparateur n'est pas obligé d'établir un devis, mais il est conseillé de rédiger un ordre de réparation avant toute intervention, et de donner au client une estimation du coût [3]. Cela se fait devant le véhicule. À l'assistant, laissez les forfaits affichés, rien d'autre.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Autre appel qui ne se délègue pas : celui où vous découvrez un problème en démontant. Le garagiste doit demander l'accord préalable du client pour toute réparation non prévue à l'ordre de réparation [6]. Appelez vous-même, puis gardez une trace écrite de cet accord avant de continuer.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Côté données, la CNIL est claire : si les appels sont enregistrés ou écoutés, chaque interlocuteur doit en être informé au moment de son appel, y compris de son droit d'opposition [4]. Un message en début d'appel peut suffire à donner l'information [4]. Demandez aussi à votre prestataire s'il conserve l'enregistrement ou la transcription, et combien de temps.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Enfin, le règlement européen sur l'IA prévoit que les personnes soient informées qu'elles interagissent avec un système d'IA [5]. Vérifiez que votre prestataire l'a prévu, par une phrase d'accueil comme : « Bonjour, je suis l'assistant automatique du garage. » Pour le reste, notre article sur [le RGPD et l'IA en PME](/blog/rgpd-ia-pme/) détaille les réflexes à prendre.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Répondre au téléphone au garage : par où commencer lundi",
+      "blocs": [
+        {
+          "type": "etapes",
+          "texte": "",
+          "elements": [
+            "**Comptez.** Une semaine de journal d'appels : reçus, manqués, motif.",
+            "**Prévenez.** Mettez en place le SMS « votre véhicule est prêt » et regardez combien d'appels disparaissent.",
+            "**Réécrivez.** Nouveau message de répondeur, avec une heure de rappel que vous tenez.",
+            "**Affichez.** Révision, pneus, vidange : les forfaits fixes sur votre site et sur votre fiche Google.",
+            "**Testez.** S'il reste trop d'appels perdus, essayez un assistant vocal un mois, sur les heures de fermeture seulement, avec la consigne de sécurité pour les pannes.",
+            "**Écoutez.** Relisez dix échanges avant d'élargir aux heures d'ouverture, à condition que les appelants aient été informés de l'enregistrement et de leur droit de s'y opposer [4]."
+          ],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Cet ordre a un avantage : à chaque étape, vous pouvez vous arrêter si le problème est réglé. Pour estimer ce que vous coûtent les appels perdus, le [calculateur de retour sur investissement](/calculateur-roi-ia/) prend quelques minutes.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Faut-il embaucher quelqu'un pour le téléphone ?",
+      "reponse": "Si le téléphone occupe déjà plusieurs heures par jour, une personne à l'accueil apporte plus qu'un outil : elle reçoit aussi les clients, prépare les dossiers et commande les pièces. L'assistant vocal vise le cas inverse, quelques appels perdus par jour qui ne justifient pas un poste."
+    },
+    {
+      "question": "Un assistant vocal peut-il donner un prix de réparation ?",
+      "reponse": "Non, sauf pour un forfait fixe que vous affichez déjà. Pour le reste, l'estimation se donne avec l'ordre de réparation, une fois la voiture vue [3]. L'assistant note le modèle, l'immatriculation et la demande, et vous rappelez."
+    },
+    {
+      "question": "Dois-je dire au client qu'il parle à une machine ?",
+      "reponse": "Oui, dites-le dès la première phrase. Le règlement européen sur l'IA prévoit que les personnes soient informées qu'elles interagissent avec un système d'IA [5], et un client qui s'en aperçoit tout seul peut se sentir trompé."
+    },
+    {
+      "question": "Que faire des appels quand l'atelier est fermé ?",
+      "reponse": "Le minimum est un message avec l'heure de réouverture et un lien de rendez-vous envoyé par SMS. Ajoutez une phrase pour les pannes : ne pas reprendre la route, appeler son assistance, ou le 112 en cas de danger. C'est aussi un bon moment pour tester un assistant vocal, avec la même consigne."
+    }
+  ],
+  "cta_titre": "Combien d'appels *manqués* cette semaine ?",
+  "cta_texte": "En 45 minutes, on regarde votre journal d'appels avec vous et on vous dit si un SMS suffit ou s'il faut un assistant. C'est gratuit et sans engagement.",
+  "sources": [
+    {
+      "url": "https://journalauto.com/services/quatre-contacts-de-concession-sur-dix-laissent-un-message-un-sur-deux-pour-etre-rappele/",
+      "titre": "Quatre contacts de concession sur dix laissent un message, un sur deux pour être rappelé",
+      "editeur": "Journal de l'Automobile",
+      "extraits": [
+        {
+          "affirmation": "Part des appelants qui laissent un message.",
+          "citation": "lorsque l'appel n'aboutit pas, 37 % des personnes prennent la peine de déposer"
+        }
+      ]
+    },
+    {
+      "url": "https://linc.cnil.fr/julia-velkovska-et-moustafa-zouinar-assistants-vocaux-un-veritable-fosse-entre-les-discours",
+      "titre": "Julia Velkovska et Moustafa Zouinar : « Assistants vocaux : un véritable fossé entre les discours promotionnels et la réalité des usages »",
+      "editeur": "LINC, laboratoire d'innovation de la CNIL",
+      "extraits": [
+        {
+          "affirmation": "Il faut parfois répéter.",
+          "citation": "Les utilisateurs doivent parfois répéter leurs énoncés plusieurs fois pour se faire comprendre"
+        }
+      ]
+    },
+    {
+      "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F39056",
+      "titre": "Réparateur d'automobiles : conditions d'accès et d'exercice en France",
+      "editeur": "Service Public Entreprendre",
+      "extraits": [
+        {
+          "affirmation": "Pas d'obligation de devis.",
+          "citation": "n'est pas obligé d'établir un devis."
+        },
+        {
+          "affirmation": "Ordre de réparation conseillé.",
+          "citation": "il est conseillé de rédiger un ordre de réparation avant toute intervention"
+        },
+        {
+          "affirmation": "Estimation du coût.",
+          "citation": "lui communiquer une estimation du coût de la réparation"
+        }
+      ]
+    },
+    {
+      "url": "https://cnil.fr/fr/cnil-direct/question/enregistrement-ou-ecoute-des-conversations-telephoniques-faut-il-informer-ses",
+      "titre": "Enregistrement ou écoute des conversations téléphoniques : faut-il informer ses clients/usagers ?",
+      "editeur": "CNIL",
+      "extraits": [
+        {
+          "affirmation": "Information au moment de l'appel.",
+          "citation": "doit être informé au moment de son appel"
+        },
+        {
+          "affirmation": "Droit d'opposition.",
+          "citation": "De son droit d'opposition"
+        },
+        {
+          "affirmation": "Message en début d'appel.",
+          "citation": "Cette information peut être réalisée par la diffusion d'un message en début d'appel"
+        }
+      ]
+    },
+    {
+      "url": "https://artificialintelligenceact.eu/fr/article/50/",
+      "titre": "Article 50 : Obligations de transparence pour les fournisseurs et les déployeurs de certains systèmes d'IA",
+      "editeur": "EU Artificial Intelligence Act, texte du règlement européen",
+      "extraits": [
+        {
+          "affirmation": "Information des personnes.",
+          "citation": "les personnes physiques concernées soient informées qu'elles interagissent avec un système d'IA"
+        }
+      ]
+    },
+    {
+      "url": "https://www.inc-conso.fr/content/vous-refusez-de-payer-au-garagiste-des-reparations-qui-netaient-pas-prevues",
+      "titre": "Vous refusez de payer au garagiste des réparations qui n'étaient pas prévues",
+      "editeur": "Institut national de la consommation",
+      "extraits": [
+        {
+          "affirmation": "Accord préalable du client.",
+          "citation": "doit vous demander votre accord préalable pour toute réparation non prévue à l'ordre de réparation"
+        }
+      ]
+    }
+  ],
+  "publie_le": "2026-12-24"
+}
