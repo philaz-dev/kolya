@@ -48,3 +48,5 @@ dist/
 # …mais on garde la source et le script de génération du PDF du guide
 !.tools/guide-pdf-source.html
 !.tools/generate-guide-pdf.sh
+# …et la moulinette du blog
+!.tools/blog/

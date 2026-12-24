@@ -1,0 +1,59 @@
+name: Blog automatique
+
+# La rédaction est faite par une tâche programmée Claude (.tools/blog/CONSIGNES.md).
+# Ici : vérification des sources, contrôles et publication. Aucune IA, aucun secret.
+on:
+  push:
+    branches: ["claude/blog-*"]
+
+permissions:
+  contents: read
+
+jobs:
+  publier:
+    if: ${{ !github.event.deleted }}
+    # GitHub envoie un mail à chaque exécution en échec : on n'en veut aucun.
+    # En cas de panne, la branche reste en place et la tâche du lendemain le signale.
+    continue-on-error: true
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    concurrency:
+      group: blog
+      cancel-in-progress: false
+    env:
+      BRANCHE: ${{ github.ref_name }}
+    steps:
+      # Le code vient toujours de main ; de la branche, on ne prend que les articles proposés.
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils
+      - name: Récupérer les propositions
+        run: |
+          git fetch --depth=1 origin "$BRANCHE"
+          mkdir -p "$RUNNER_TEMP/propositions"
+          git ls-tree --name-only FETCH_HEAD .tools/blog/propositions/ | grep '\.json$' | while read -r f; do
+            git show "FETCH_HEAD:$f" > "$RUNNER_TEMP/propositions/$(basename "$f")"
+          done
+      - run: npm test
+        working-directory: .tools/blog
+      - name: Vérifier et publier
+        working-directory: .tools/blog
+        run: node publier.mjs "$RUNNER_TEMP/propositions"
+      # Le journal garde la raison de chaque article écarté.
+      - name: Mettre en ligne
+        run: |
+          git add -A blog sitemap.xml .tools/blog
+          if git diff --cached --quiet; then echo "Rien à publier."; else
+            git config user.name "Blog Kolya"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "blog: articles du $(TZ=Europe/Paris date +%d/%m/%Y)"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
+          git push origin --delete "$BRANCHE"

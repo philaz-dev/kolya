@@ -1,0 +1,266 @@
+{
+  "slug": "no-show-restaurant-tables-vides",
+  "metier": "restaurants",
+  "metier_label": "Restaurant",
+  "requete": "no show restaurant que faire",
+  "titre_seo": "No-show au restaurant : que faire, dans quel ordre",
+  "h1": "No-show au restaurant : que faire quand *la table reste vide*",
+  "description": "Rappels, acompte, empreinte bancaire, score de risque : ce qui réduit vraiment les réservations non honorées au restaurant, et par où commencer.",
+  "chapo": "La table de six devait arriver à 20 h. À 20 h 40, vous avez refusé deux couples et la table est toujours dressée. Le no-show au restaurant n'est pas une fatalité, mais tout ne se règle pas avec une carte bancaire.",
+  "reponse_courte": "Commencez par confirmer chaque réservation et par la rappeler la veille, avec un lien pour annuler en un geste. Demandez ensuite une garantie, mais seulement sur les services et les tailles de table où l'absence vous coûte cher. Un outil qui estime le risque vient en dernier : il a besoin d'un historique de réservations propre pour servir à quelque chose.",
+  "a_retenir": [
+    "Le rappel avec annulation facile est la mesure la moins chère et la mieux acceptée.",
+    "Arrhes et acompte n'ont pas le même effet : le mot écrit au moment de la réservation compte.",
+    "Une garantie demandée à tout le monde fait fuir de bons clients. Ciblez.",
+    "L'IA aide à décider qui rappeler, pas à remplir une salle vide."
+  ],
+  "sections": [
+    {
+      "titre": "Combien vous coûte vraiment une table vide",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "On lit souvent qu'environ 10 % des réservations ne sont pas honorées en France [1]. C'est une estimation de la profession, pas une mesure officielle. Votre chiffre à vous peut être très différent selon le quartier, le jour et la part de touristes.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Avant de choisir un outil, comptez pendant quatre semaines. Trois colonnes suffisent : le service, le nombre de couverts absents, et si la table a été redonnée à quelqu'un. C'est cette dernière colonne qui change tout. Un absent du samedi soir remplacé en dix minutes par un client de passage ne vous a presque rien coûté. Le même absent un mardi pluvieux est une perte sèche.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "texte": "Un restaurant de 40 places, avec un ticket moyen de 35 €.",
+          "elements": [
+            "6 couverts absents par semaine, dont 2 remplacés : il en reste 4 vides.",
+            "4 couverts × 35 € = 140 € de ventes manquées par semaine.",
+            "Sur 48 semaines ouvertes : 6 720 € de chiffre d'affaires, avant déduction de la matière non consommée."
+          ],
+          "entetes": [],
+          "lignes": [],
+          "type": "exemple"
+        }
+      ]
+    },
+    {
+      "titre": "Le rappel d'abord, parce qu'il ne fâche personne",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Beaucoup d'absents ne sont pas de mauvaise foi. Ils ont réservé il y a trois semaines, le programme a changé, et appeler en plein service les gêne. Un message la veille, avec un lien pour confirmer ou annuler, leur rend le geste facile. Et une annulation la veille au soir vous laisse encore une journée pour redonner la table.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "TheFork affirme que ses rappels réduisent les absences de 30 % [1]. C'est le chiffre d'un vendeur, à prendre comme tel. Du côté de la recherche indépendante, les données les plus solides viennent de la santé : la revue Cochrane a conclu que les rappels par SMS améliorent la présence aux rendez-vous médicaux [3]. Un dîner n'est pas une consultation, mais le mécanisme, l'oubli, est le même.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Le message compte autant que l'envoi. Donnez le prénom, l'heure, le nombre de couverts, et une seule question : venez-vous toujours ? Évitez le ton de l'huissier. Un client qui se sent soupçonné avant même d'avoir mangé ne revient pas.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Arrhes, acompte, empreinte : trois garanties différentes",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "C'est ici que beaucoup de restaurants se trompent, souvent sur un seul mot. Les arrhes permettent à chacun de renoncer : si c'est le client, il perd la somme versée [2]. L'acompte, lui, est une avance sur le prix, sans possibilité de se dédire [2]. L'empreinte de carte est encore autre chose : rien n'est encaissé au départ, vous gardez la possibilité de prélever un montant annoncé à l'avance.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "texte": "",
+          "elements": [],
+          "entetes": [
+            "Solution",
+            "Ce que vit le client",
+            "Quand elle a du sens",
+            "Le point de vigilance"
+          ],
+          "lignes": [
+            [
+              "Rappel avec lien d'annulation",
+              "Un message, un geste",
+              "Toujours, dès la première semaine",
+              "Il faut quelqu'un ou un outil pour redonner la table libérée"
+            ],
+            [
+              "Arrhes",
+              "Il paie, et perd la somme s'il renonce",
+              "Grandes tables, menus de fête",
+              "Écrire le mot « arrhes » noir sur blanc"
+            ],
+            [
+              "Acompte",
+              "Il s'engage sur le repas",
+              "Privatisation, groupe, traiteur",
+              "L'engagement vaut aussi pour vous"
+            ],
+            [
+              "Empreinte de carte",
+              "Il donne sa carte, rien n'est débité",
+              "Services complets, peu de places",
+              "Montant et délai annoncés avant la validation"
+            ]
+          ],
+          "type": "tableau"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Quelle que soit la formule, le client doit connaître la règle avant de valider : montant, délai pour annuler sans frais, façon de le faire. Faites relire votre texte par votre syndicat ou votre conseil. Une règle floue vous vaudra un avis à une étoile et une contestation auprès de la banque, pour récupérer le prix d'un plat.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Ce que l'IA apporte, et ce qu'elle ne fait pas",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Le premier usage utile est modeste. Un assistant répond au téléphone pendant le service, prend la réservation, la confirme, et note les annulations sans que personne ne pose son plateau. Il traite aussi la liste d'attente : quand une table se libère, il écrit aux personnes intéressées dans l'ordre où elles se sont inscrites.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Le deuxième est l'estimation du risque. TheFork a développé un score qui prédit le risque de no-show [1]. Sur un outil à vous, l'idée est la même : croiser le délai entre la réservation et le repas, la taille de la table, le canal, l'historique du client. Une réservation jugée fragile reçoit un appel. Les autres reçoivent un simple message.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Trois limites, à connaître avant de payer. Un score se trompe, et il ne doit jamais servir à refuser quelqu'un sans qu'un humain ait regardé. Il lui faut un historique, donc plusieurs mois de réservations bien notées. Enfin, ces informations sont des données personnelles : vous devez dire au client ce que vous gardez, et pour combien de temps.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Si vous prenez trente réservations par semaine, n'achetez rien de tout cela. Un carnet bien tenu et un message la veille suffisent.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "No-show au restaurant : que faire dès cette semaine",
+      "blocs": [
+        {
+          "texte": "",
+          "elements": [
+            "**Comptez.** Quatre semaines d'absences, par service, avec les tables redonnées.",
+            "**Confirmez.** Un message à la réservation, un autre la veille, avec un lien pour annuler.",
+            "**Ouvrez une liste d'attente.** Deux noms et deux numéros par service suffisent pour commencer.",
+            "**Ciblez la garantie.** Tables de six et plus, soirs de fête, menus commandés d'avance.",
+            "**Écrivez la règle en deux phrases** et faites-la apparaître avant la validation.",
+            "**Mesurez à nouveau.** Si les absences ont assez baissé, arrêtez-vous là."
+          ],
+          "entetes": [],
+          "lignes": [],
+          "type": "etapes"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Si le problème persiste, regardez alors un outil qui relie téléphone, réservations et liste d'attente. Vous pouvez voir [comment nous abordons les réservations de restaurant](/metiers/restaurants/), ou estimer l'enjeu avec notre [calculateur](/calculateur-roi-ia/).",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Peut-on faire payer un client qui ne vient pas au restaurant ?",
+      "reponse": "Oui, si la règle lui a été annoncée clairement avant qu'il valide sa réservation. Avec des arrhes, le client qui renonce perd la somme versée [2]. Sans règle écrite, mieux vaut ne rien réclamer."
+    },
+    {
+      "question": "Quelle différence entre arrhes et acompte ?",
+      "reponse": "Les arrhes laissent à chacun la possibilité de renoncer. L'acompte engage les deux parties sur la totalité de la prestation [2]. Écrivez le bon mot sur votre page de réservation."
+    },
+    {
+      "question": "Faut-il demander une carte bancaire à tout le monde ?",
+      "reponse": "Non. Vous perdriez des clients fidèles pour vous protéger d'une minorité. Réservez la garantie aux grandes tables et aux soirs où vous refusez du monde."
+    },
+    {
+      "question": "Un assistant téléphonique va-t-il agacer mes habitués ?",
+      "reponse": "Il le fera s'il les retient. Prévoyez qu'il transfère l'appel dès que quelqu'un demande à parler à une personne, et qu'il se présente toujours comme un assistant automatique."
+    }
+  ],
+  "cta_titre": "Combien de tables vides *cette semaine* ?",
+  "cta_texte": "En 45 minutes, on regarde vos réservations avec vous et on vous dit si un simple rappel suffit ou s'il faut un outil. Sans engagement.",
+  "publie_le": "2026-12-24",
+  "sources": [
+    {
+      "url": "https://www.economiematin.fr/reservation-non-honoree-restaurant-thefork-ia",
+      "titre": "Réservations non honorées : les restaurants s'allient à l'IA",
+      "editeur": "Économie Matin",
+      "extraits": [
+        {
+          "affirmation": "Ordre de grandeur des réservations non honorées en France.",
+          "citation": "En France, on estime que 10 % des réservations ne sont pas respectées,"
+        },
+        {
+          "affirmation": "Perte de chiffre d'affaires évoquée pour certains restaurants.",
+          "citation": "qui représenterait jusqu'à 15 % du chiffre d'affaires perdu pour certains restaurants."
+        },
+        {
+          "affirmation": "Effet des rappels selon TheFork.",
+          "citation": "permettant de réduire les \"no-shows\" de 30 %, selon les chiffres de la plateforme."
+        },
+        {
+          "affirmation": "TheFork calcule un score de risque.",
+          "citation": "on a développé un score qui prédit le risque de 'no-show'."
+        }
+      ]
+    },
+    {
+      "url": "https://www.ghr.fr/reglementation-fiscalite/les-obligations-dans-les-hotels/les-arrhes-et-acomptes",
+      "titre": "Les arrhes et acomptes",
+      "editeur": "GHR, Groupement des hôtelleries et restaurations de France",
+      "extraits": [
+        {
+          "affirmation": "Définition des arrhes.",
+          "citation": "Les arrhes sont un moyen de dédit permettant au client comme au professionnel de ne pas donner de suite à la réservation"
+        },
+        {
+          "affirmation": "Le client qui renonce perd les arrhes.",
+          "citation": "si c'est le client qui se rétracte, il perd la totalité des arrhes"
+        },
+        {
+          "affirmation": "Définition de l'acompte.",
+          "citation": "L'acompte est une avance sur le montant total de la prestation sans possibilité de se dédire."
+        }
+      ]
+    },
+    {
+      "url": "https://www.cochrane.org/fr/CD007458/rappels-envoyes-sur-le-telephone-portable-pour-se-presenter-aux-rendez-vous-de-soins-medicaux",
+      "titre": "Rappels envoyés sur le téléphone portable pour se présenter aux rendez-vous de soins médicaux",
+      "editeur": "Cochrane",
+      "extraits": [
+        {
+          "affirmation": "Les SMS de rappel améliorent la présence aux rendez-vous médicaux.",
+          "citation": "les rappels envoyés par SMS sur le téléphone portable amélioraient la fréquence de présentation"
+        }
+      ]
+    }
+  ]
+}

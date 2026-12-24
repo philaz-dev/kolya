@@ -1,0 +1,362 @@
+[
+  {
+    "metier": "restaurants",
+    "metier_label": "Restaurant",
+    "probleme": "Des tables réservées restent vides le soir même",
+    "requete": "no show restaurant que faire"
+  },
+  {
+    "metier": "artisans",
+    "metier_label": "Artisan du bâtiment",
+    "probleme": "La facture électronique arrive et les factures se font encore le dimanche soir",
+    "requete": "facture électronique artisan bâtiment 2027"
+  },
+  {
+    "metier": "kinesitherapeute",
+    "metier_label": "Kinésithérapeute",
+    "probleme": "Des patients ne viennent pas et le créneau est perdu",
+    "requete": "patient absent rendez-vous kiné que faire"
+  },
+  {
+    "metier": "garage",
+    "metier_label": "Garage automobile",
+    "probleme": "Le téléphone sonne sans arrêt pendant que les mains sont dans le moteur",
+    "requete": "répondre au téléphone garage automobile"
+  },
+  {
+    "metier": "veterinaires",
+    "metier_label": "Vétérinaire",
+    "probleme": "Les rappels de vaccins partent en retard ou pas du tout",
+    "requete": "rappel vaccin chien clinique vétérinaire automatique"
+  },
+  {
+    "metier": "boulangerie",
+    "metier_label": "Boulangerie",
+    "probleme": "Trop d'invendus certains jours, des ruptures le lendemain",
+    "requete": "réduire les invendus en boulangerie"
+  },
+  {
+    "metier": "electricien",
+    "metier_label": "Électricien",
+    "probleme": "Des appels de tri inutiles entre deux chantiers",
+    "requete": "trier les demandes de dépannage électricien"
+  },
+  {
+    "metier": "avocat",
+    "metier_label": "Cabinet d'avocat",
+    "probleme": "Les premiers échanges avec les prospects prennent des heures non facturées",
+    "requete": "IA accueil client cabinet avocat déontologie"
+  },
+  {
+    "metier": "expert-comptable",
+    "metier_label": "Expert-comptable",
+    "probleme": "Les clients envoient leurs pièces en retard et en vrac",
+    "requete": "relancer clients pièces comptables manquantes"
+  },
+  {
+    "metier": "agence-immobiliere",
+    "metier_label": "Agence immobilière",
+    "probleme": "Les demandes de visite tombent le soir et restent sans réponse",
+    "requete": "répondre aux demandes de visite immobilière automatiquement"
+  },
+  {
+    "metier": "pharmacie",
+    "metier_label": "Pharmacie",
+    "probleme": "Les ruptures de médicaments occupent l'équipe au téléphone",
+    "requete": "gestion ruptures médicaments pharmacie officine"
+  },
+  {
+    "metier": "institut-beaute",
+    "metier_label": "Institut de beauté",
+    "probleme": "L'agenda a des trous en semaine et déborde le samedi",
+    "requete": "remplir les créneaux creux institut de beauté"
+  },
+  {
+    "metier": "auto-ecole",
+    "metier_label": "Auto-école",
+    "probleme": "Le planning des moniteurs se refait chaque soir",
+    "requete": "logiciel planning auto école moniteurs"
+  },
+  {
+    "metier": "demenageur",
+    "metier_label": "Déménageur",
+    "probleme": "Le volume est mal estimé et la marge disparaît",
+    "requete": "estimer volume déménagement devis à distance"
+  },
+  {
+    "metier": "climatisation",
+    "metier_label": "Climatisation et froid",
+    "probleme": "Les contrats d'entretien et contrôles d'étanchéité se suivent dans un tableur",
+    "requete": "suivi contrat entretien climatisation obligation"
+  },
+  {
+    "metier": "salles-de-sport",
+    "metier_label": "Salle de sport",
+    "probleme": "Les abonnés décrochent sans qu'on le voie venir",
+    "requete": "réduire les résiliations salle de sport"
+  },
+  {
+    "metier": "plombier",
+    "metier_label": "Plombier",
+    "probleme": "Les devis partent trop tard et le client a déjà signé ailleurs",
+    "requete": "faire un devis plomberie plus vite"
+  },
+  {
+    "metier": "dentiste",
+    "metier_label": "Cabinet dentaire",
+    "probleme": "Le secrétariat passe la journée à confirmer des rendez-vous",
+    "requete": "confirmation rendez-vous cabinet dentaire automatique"
+  },
+  {
+    "metier": "hotel",
+    "metier_label": "Hôtel indépendant",
+    "probleme": "Les mêmes questions arrivent dix fois par jour sur trois canaux",
+    "requete": "répondre aux questions clients hôtel automatiquement"
+  },
+  {
+    "metier": "fleuriste",
+    "metier_label": "Fleuriste",
+    "probleme": "Les pics de la Saint-Valentin et de la fête des mères se gèrent au papier",
+    "requete": "organiser commandes fête des mères fleuriste"
+  },
+  {
+    "metier": "marches",
+    "metier_label": "Commerce de marché",
+    "probleme": "La file s'allonge et des clients repartent",
+    "requete": "réduire file d'attente stand marché"
+  },
+  {
+    "metier": "geometre",
+    "metier_label": "Géomètre-expert",
+    "probleme": "La rédaction des procès-verbaux retarde la facturation",
+    "requete": "gagner du temps rédaction rapport géomètre expert"
+  },
+  {
+    "metier": "coach-sportif",
+    "metier_label": "Coach sportif",
+    "probleme": "Le suivi des clients entre les séances repose sur des messages éparpillés",
+    "requete": "suivi client coach sportif entre les séances"
+  },
+  {
+    "metier": "elevage-canin",
+    "metier_label": "Élevage canin",
+    "probleme": "Les demandes de chiots se ressemblent et prennent les soirées",
+    "requete": "gérer liste attente chiots élevage"
+  },
+  {
+    "metier": "sav",
+    "metier_label": "Service après-vente",
+    "probleme": "Les clients rappellent pour savoir où en est leur dossier",
+    "requete": "réduire appels suivi dossier service après vente"
+  },
+  {
+    "metier": "finance",
+    "metier_label": "Gestion et trésorerie",
+    "probleme": "On découvre le trou de trésorerie quand il est là",
+    "requete": "prévision trésorerie petite entreprise IA"
+  },
+  {
+    "metier": "commercial",
+    "metier_label": "Équipe commerciale",
+    "probleme": "Les comptes rendus de visite ne sont jamais saisis",
+    "requete": "compte rendu visite commerciale automatique"
+  },
+  {
+    "metier": "relation-client",
+    "metier_label": "Relation client",
+    "probleme": "Les avis Google restent sans réponse",
+    "requete": "répondre aux avis google avec IA"
+  },
+  {
+    "metier": "menuisier",
+    "metier_label": "Menuisier",
+    "probleme": "Le chiffrage d'un agencement sur mesure prend une soirée",
+    "requete": "chiffrage agencement sur mesure menuiserie logiciel"
+  },
+  {
+    "metier": "paysagiste",
+    "metier_label": "Paysagiste",
+    "probleme": "Les contrats d'entretien se renouvellent sans qu'on les suive",
+    "requete": "gestion contrats entretien espaces verts"
+  },
+  {
+    "metier": "restaurants",
+    "metier_label": "Restaurant",
+    "probleme": "Les coûts matière dérapent sans qu'on sache sur quel plat",
+    "requete": "calculer coût matière plat restaurant automatiquement"
+  },
+  {
+    "metier": "artisans",
+    "metier_label": "Artisan du bâtiment",
+    "probleme": "Les devis envoyés restent sans réponse et personne ne relance",
+    "requete": "relancer un devis sans réponse artisan"
+  },
+  {
+    "metier": "garage",
+    "metier_label": "Garage automobile",
+    "probleme": "Les véhicules reviennent pour l'entretien chez le concurrent",
+    "requete": "relance entretien véhicule client garage"
+  },
+  {
+    "metier": "veterinaires",
+    "metier_label": "Vétérinaire",
+    "probleme": "Les comptes rendus de consultation se rédigent après la fermeture",
+    "requete": "compte rendu consultation vétérinaire dictée IA"
+  },
+  {
+    "metier": "boulangerie",
+    "metier_label": "Boulangerie",
+    "probleme": "Les commandes spéciales sont notées sur un cahier",
+    "requete": "gérer les commandes boulangerie sans cahier"
+  },
+  {
+    "metier": "agence-immobiliere",
+    "metier_label": "Agence immobilière",
+    "probleme": "Les annonces se ressemblent toutes et prennent du temps à écrire",
+    "requete": "rédiger annonce immobilière avec IA mentions obligatoires"
+  },
+  {
+    "metier": "expert-comptable",
+    "metier_label": "Expert-comptable",
+    "probleme": "Le cabinet répond toute la journée aux mêmes questions fiscales",
+    "requete": "IA cabinet comptable répondre questions clients"
+  },
+  {
+    "metier": "avocat",
+    "metier_label": "Cabinet d'avocat",
+    "probleme": "Relire des contrats standards prend la matinée",
+    "requete": "IA analyse de contrat avocat confidentialité"
+  },
+  {
+    "metier": "hotel",
+    "metier_label": "Hôtel indépendant",
+    "probleme": "Les commissions des plateformes mangent la marge",
+    "requete": "augmenter réservations directes hôtel indépendant"
+  },
+  {
+    "metier": "transport",
+    "metier_label": "Transport et livraison",
+    "probleme": "Les bons de livraison papier se perdent et retardent la facture",
+    "requete": "dématérialiser bon de livraison transporteur"
+  },
+  {
+    "metier": "nettoyage",
+    "metier_label": "Entreprise de nettoyage",
+    "probleme": "Un agent absent à 6 heures et tout le planning est à refaire",
+    "requete": "remplacer agent absent planning nettoyage"
+  },
+  {
+    "metier": "aide-a-domicile",
+    "metier_label": "Aide à domicile",
+    "probleme": "Les remplacements de dernière minute se font au téléphone",
+    "requete": "gestion remplacement aide à domicile planning"
+  },
+  {
+    "metier": "couvreur",
+    "metier_label": "Couvreur",
+    "probleme": "Après une tempête, cent demandes arrivent le même jour",
+    "requete": "gérer afflux demandes couvreur après tempête"
+  },
+  {
+    "metier": "architecte",
+    "metier_label": "Architecte",
+    "probleme": "Les comptes rendus de chantier s'écrivent le soir",
+    "requete": "compte rendu réunion de chantier automatique"
+  },
+  {
+    "metier": "coiffeur",
+    "metier_label": "Salon de coiffure",
+    "probleme": "Les clientes réservent et ne viennent pas",
+    "requete": "rendez-vous non honoré salon de coiffure acompte"
+  },
+  {
+    "metier": "opticien",
+    "metier_label": "Opticien",
+    "probleme": "Les dossiers de tiers payant rejetés s'accumulent",
+    "requete": "rejet tiers payant opticien gestion"
+  },
+  {
+    "metier": "imprimerie",
+    "metier_label": "Imprimerie",
+    "probleme": "Chaque demande de prix est un cas particulier",
+    "requete": "devis imprimerie automatique petite série"
+  },
+  {
+    "metier": "traiteur",
+    "metier_label": "Traiteur",
+    "probleme": "Chaque événement demande un devis de trois pages",
+    "requete": "faire un devis traiteur rapidement"
+  },
+  {
+    "metier": "caviste",
+    "metier_label": "Caviste",
+    "probleme": "Les clients demandent toujours les mêmes conseils aux heures de pointe",
+    "requete": "conseil client caviste outil IA"
+  },
+  {
+    "metier": "syndic",
+    "metier_label": "Syndic de copropriété",
+    "probleme": "Les signalements arrivent par mail, téléphone et courrier",
+    "requete": "gérer signalements copropriété syndic"
+  },
+  {
+    "metier": "salles-de-sport",
+    "metier_label": "Salle de sport",
+    "probleme": "Les séances d'essai ne se transforment pas en abonnements",
+    "requete": "convertir séance essai en abonnement salle de sport"
+  },
+  {
+    "metier": "pharmacie",
+    "metier_label": "Pharmacie",
+    "probleme": "Les préparations d'ordonnances arrivent toutes à 18 heures",
+    "requete": "envoi ordonnance à l'avance pharmacie organisation"
+  },
+  {
+    "metier": "electricien",
+    "metier_label": "Électricien",
+    "probleme": "Les attestations et documents de fin de chantier traînent",
+    "requete": "documents fin de chantier électricien consuel"
+  },
+  {
+    "metier": "institut-beaute",
+    "metier_label": "Institut de beauté",
+    "probleme": "Les clientes ne reviennent pas après la première visite",
+    "requete": "fidéliser clientes institut de beauté"
+  },
+  {
+    "metier": "climatisation",
+    "metier_label": "Climatisation et froid",
+    "probleme": "Un technicien se déplace pour une panne qui se réglait à distance",
+    "requete": "diagnostic panne climatisation à distance client"
+  },
+  {
+    "metier": "auto-ecole",
+    "metier_label": "Auto-école",
+    "probleme": "Les élèves annulent la veille et l'heure est perdue",
+    "requete": "annulation leçon de conduite moins de 48 heures"
+  },
+  {
+    "metier": "demenageur",
+    "metier_label": "Déménageur",
+    "probleme": "Les litiges de casse se règlent sans preuve",
+    "requete": "litige déménagement preuve état des lieux photos"
+  },
+  {
+    "metier": "plombier",
+    "metier_label": "Plombier",
+    "probleme": "Les urgences de nuit réveillent pour un joint qui goutte",
+    "requete": "gérer appels urgence plombier la nuit"
+  },
+  {
+    "metier": "formation",
+    "metier_label": "Organisme de formation",
+    "probleme": "Les dossiers Qualiopi prennent plus de temps que les cours",
+    "requete": "préparer audit qualiopi gagner du temps"
+  },
+  {
+    "metier": "ecommerce",
+    "metier_label": "Boutique en ligne",
+    "probleme": "Les retours et questions de livraison occupent toute la matinée",
+    "requete": "automatiser service client petite boutique en ligne"
+  }
+]

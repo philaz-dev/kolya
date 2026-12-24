@@ -1,0 +1,278 @@
+{
+  "slug": "patient-absent-rendez-vous-kine",
+  "metier": "kinesitherapeute",
+  "metier_label": "Kinésithérapeute",
+  "requete": "patient absent rendez-vous kiné que faire",
+  "titre_seo": "Patient absent au rendez-vous kiné : que faire ?",
+  "h1": "Patient absent au rendez-vous kiné : *que faire*, et que dit l'Ordre",
+  "description": "Facturer un rendez-vous manqué, rappeler par SMS, proposer le créneau à un autre : ce qu'un kinésithérapeute peut faire face aux patients absents.",
+  "chapo": "Il est 10 h 30, la table est prête, le patient ne vient pas. Le suivant arrive à 11 h et vous n'avez rien pu proposer à la personne qui attend une place depuis deux semaines. Face à un patient absent au rendez-vous kiné, la réponse la plus tentante n'est pas la bonne.",
+  "reponse_courte": "Facturer l'absence n'est pas la solution : selon l'Ordre, aucun fondement juridique ne le permet pour un kinésithérapeute. Ce qui marche est plus simple. Rappelez chaque séance par SMS, rendez l'annulation facile, et tenez une liste de patients prêts à venir vite. En cas d'absences répétées, une règle écrite et un échange direct valent mieux qu'une pénalité.",
+  "a_retenir": [
+    "Des honoraires ne se réclament que pour un acte réellement effectué.",
+    "Les rappels par SMS améliorent la présence, c'est établi par des essais cliniques.",
+    "Le créneau libéré n'a de valeur que si quelqu'un est prévenu à temps.",
+    "Un rappel de rendez-vous touche à la santé : le contenu du message doit rester neutre."
+  ],
+  "sections": [
+    {
+      "titre": "Peut-on facturer un rendez-vous manqué ?",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "La question revient dans tous les cabinets, et beaucoup affichent encore une pénalité en salle d'attente. Dans une circulaire de 2019, le Conseil national de l'Ordre des masseurs-kinésithérapeutes explique qu'aucun fondement juridique ne permet de légaliser cette pratique [1]. Les honoraires ne peuvent être réclamés que pour des actes réellement effectués [1].",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "La même circulaire rappelle ce que vous pouvez faire. Face à des absences répétées et injustifiées, un kinésithérapeute peut refuser ses soins, à condition d'en informer le patient et d'assurer la continuité de la prise en charge [1]. Cette position peut évoluer. Avant d'afficher une règle ou d'arrêter un suivi, demandez l'avis de votre conseil départemental.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Pourquoi les patients de kiné oublient plus facilement",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Un rendez-vous chez un spécialiste s'attend trois mois et ne s'oublie pas. Une série de quinze séances, deux fois par semaine, se fond dans le quotidien. L'oubli s'installe souvent vers le milieu, quand la douleur a baissé et que la reprise du travail a changé les horaires.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Tous les absents ne se ressemblent donc pas. Celui qui oublie a besoin d'un rappel. Celui qui va mieux a besoin qu'on lui dise pourquoi finir la série. Celui qui a repris le travail a besoin d'un autre horaire. Un même message envoyé à tous ne règle que le premier cas.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Notez la raison pendant un mois, en un mot, à côté de chaque absence. Vous saurez vite si votre problème est la mémoire, la motivation ou l'agenda.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Le rappel par SMS, ce que disent les études",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "C'est la mesure la mieux documentée. La revue Cochrane, qui rassemble les essais cliniques, conclut que les rappels par SMS améliorent la présence aux rendez-vous de soins [2]. Leur coût par rendez-vous honoré est inférieur à celui des appels téléphoniques [2]. Les auteurs notent aussi une limite : aucune des études ne s'est intéressée aux effets indésirables [2]. Et elles ne portaient pas spécialement sur la kinésithérapie.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "texte": "",
+          "elements": [],
+          "entetes": [
+            "Moyen",
+            "Ce qu'il règle",
+            "Ce qu'il ne règle pas"
+          ],
+          "lignes": [
+            [
+              "SMS la veille",
+              "L'oubli simple",
+              "Le patient qui a décidé d'arrêter"
+            ],
+            [
+              "SMS avec lien pour annuler ou déplacer",
+              "L'oubli et la gêne d'appeler",
+              "Le créneau vide, si personne n'attend"
+            ],
+            [
+              "Liste d'attente prévenue automatiquement",
+              "Le créneau perdu",
+              "L'annulation dix minutes avant"
+            ],
+            [
+              "Appel du praticien",
+              "La perte de motivation",
+              "Le manque de temps, le vôtre"
+            ]
+          ],
+          "type": "tableau"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Un détail change tout : l'heure d'envoi. Un message envoyé la veille en fin de matinée laisse au patient l'après-midi pour répondre, et vous laisse le temps de proposer la place.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Remplir le créneau libéré, là où un outil sert vraiment",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Une annulation reçue à 17 h pour le lendemain n'aide que si quelqu'un s'en occupe. Entre deux patients, vous n'allez pas passer cinq appels. C'est exactement le genre de tâche qu'un outil fait bien : regarder qui attend, qui habite près, qui a dit être libre le matin, écrire à deux ou trois personnes, et inscrire la première qui répond.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "texte": "Un cabinet perd 5 séances par semaine à cause des absences.",
+          "elements": [
+            "Les rappels évitent 2 absences : il reste 3 créneaux libres.",
+            "La liste d'attente en remplit 1.",
+            "Bilan : 3 séances retrouvées sur 5, soit 141 séances sur 47 semaines travaillées.",
+            "Remplacez ces hypothèses par votre propre mois de comptage avant toute décision."
+          ],
+          "entetes": [],
+          "lignes": [],
+          "type": "exemple"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "L'IA peut aussi repérer un patient qui décroche : deux reports de suite, des réponses plus lentes. Elle vous le signale, et c'est vous qui appelez. Elle ne doit ni juger de l'état du patient, ni décider d'arrêter un suivi, ni donner un conseil de soin par message.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Un cabinet d'un seul praticien, avec peu d'absences, n'a pas besoin de tout cela. L'option de rappel de votre agenda en ligne suffit probablement. Vérifiez d'abord qu'elle est activée.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Données de santé : les précautions à ne pas sauter",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Savoir qu'une personne va chez le kiné, et pourquoi, relève de sa vie privée. Le SMS doit donc rester neutre : le jour, l'heure, le nom du cabinet. Jamais le motif, la zone traitée ou le nombre de séances restantes. Un téléphone posé sur une table se lit facilement.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Côté outil, la CNIL cite l'hébergement par un hébergeur de données de santé agréé ou certifié, et un chiffrement fort lorsque les échanges passent par Internet [3]. Posez ces deux questions par écrit à tout prestataire, nous compris. Une réponse vague est une réponse.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Patient absent : que faire, dans l'ordre",
+      "blocs": [
+        {
+          "texte": "",
+          "elements": [
+            "**Retirez la pénalité affichée**, si vous en avez une, le temps de vérifier avec votre conseil départemental.",
+            "**Activez le rappel** la veille, avec la possibilité de déplacer la séance.",
+            "**Demandez à chaque nouveau patient** s'il accepte d'être prévenu quand une place se libère.",
+            "**Expliquez la série dès la première séance** : combien, pourquoi, et ce qui se passe si on s'arrête au milieu.",
+            "**Au deuxième rendez-vous manqué**, appelez. Cinq minutes d'échange valent mieux qu'un courrier.",
+            "**Après un mois, recomptez.** Décidez ensuite seulement si un outil se justifie."
+          ],
+          "entetes": [],
+          "lignes": [],
+          "type": "etapes"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Pour aller plus loin, voyez [ce que nous proposons aux cabinets de kinésithérapie](/metiers/kinesitherapeute/) et les [règles RGPD à connaître avant d'utiliser l'IA](/blog/rgpd-ia-pme/).",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Un kiné peut-il faire payer une séance non honorée ?",
+      "reponse": "Selon l'Ordre, aucun fondement juridique ne permet de légaliser cette pratique, et les honoraires supposent un acte réellement effectué [1]. Interrogez votre conseil départemental pour votre situation."
+    },
+    {
+      "question": "Puis-je arrêter de suivre un patient souvent absent ?",
+      "reponse": "Un kinésithérapeute peut refuser ses soins après des absences répétées et injustifiées [1]. Il doit en informer le patient et veiller à la continuité des soins."
+    },
+    {
+      "question": "SMS ou appel téléphonique ?",
+      "reponse": "Le SMS pour le rappel de routine : il améliore la présence et revient moins cher que l'appel [2]. Gardez l'appel pour les patients qui décrochent."
+    },
+    {
+      "question": "Que peut contenir le SMS de rappel ?",
+      "reponse": "La date, l'heure et le nom du cabinet. Rien sur le motif, le traitement ou l'état de santé."
+    }
+  ],
+  "cta_titre": "Combien de créneaux perdus *ce mois-ci* ?",
+  "cta_texte": "En 45 minutes, on regarde votre agenda et on vous dit si l'option de votre logiciel suffit ou si une liste d'attente automatique vaut le coup. Sans engagement.",
+  "publie_le": "2026-12-24",
+  "sources": [
+    {
+      "url": "https://paris.ordremk.fr/files/2024/10/circulaire-rendez-vous.pdf",
+      "titre": "Circulaire n° 016/2019 sur l'indemnité en cas de rendez-vous non honoré",
+      "editeur": "Conseil national de l'Ordre des masseurs-kinésithérapeutes",
+      "extraits": [
+        {
+          "affirmation": "Aucun fondement juridique à l'indemnité pour rendez-vous manqué.",
+          "citation": "aucun fondement juridique ne permet de la légaliser."
+        },
+        {
+          "affirmation": "Les honoraires supposent un acte effectué.",
+          "citation": "Ils ne peuvent être réclamés qu'à l'occasion d'actes réellement effectués."
+        },
+        {
+          "affirmation": "La continuité des soins doit être assurée.",
+          "citation": "La continuité des soins aux patients doit être assurée."
+        },
+        {
+          "affirmation": "Le praticien peut refuser ses soins, sous conditions.",
+          "citation": "un masseur kinésithérapeute peut refuser ses soins au patient."
+        }
+      ]
+    },
+    {
+      "url": "https://www.cochrane.org/fr/CD007458/rappels-envoyes-sur-le-telephone-portable-pour-se-presenter-aux-rendez-vous-de-soins-medicaux",
+      "titre": "Rappels envoyés sur le téléphone portable pour se présenter aux rendez-vous de soins médicaux",
+      "editeur": "Cochrane",
+      "extraits": [
+        {
+          "affirmation": "Les SMS améliorent la présence aux rendez-vous.",
+          "citation": "les rappels envoyés par SMS sur le téléphone portable amélioraient la fréquence de présentation"
+        },
+        {
+          "affirmation": "Le SMS coûte moins cher que l'appel.",
+          "citation": "Les coûts par présentation des rappels envoyés par SMS sur le téléphone portable se sont révélés inférieurs"
+        },
+        {
+          "affirmation": "Les études n'ont pas suivi les effets indésirables.",
+          "citation": "Aucune des études incluses n'a rendu compte des préjudices ou des effets indésirables"
+        }
+      ]
+    },
+    {
+      "url": "https://cnil.fr/fr/cnil-direct/question/professionnels-de-sante-quelles-mesures-de-securite-devez-vous-prendre",
+      "titre": "Professionnels de santé : quelles mesures de sécurité devez-vous prendre ?",
+      "editeur": "CNIL",
+      "extraits": [
+        {
+          "affirmation": "Hébergement des données de santé.",
+          "citation": "hébergement de données par un hébergeur de données de santé agréé ou certifié"
+        },
+        {
+          "affirmation": "Chiffrement des échanges.",
+          "citation": "Utilisation d'un système de chiffrement fort en cas d'utilisation d'Internet."
+        }
+      ]
+    }
+  ]
+}
