@@ -1,0 +1,53 @@
+name: Blog automatique
+
+on:
+  schedule:
+    # Chaque jour à 05:17 UTC (6 h 17 en hiver, 7 h 17 en été à Paris)
+    - cron: "17 5 * * *"
+  workflow_dispatch:
+    inputs:
+      nombre:
+        description: "Nombre d'articles (vide : réglage de config.json)"
+        required: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: blog
+  cancel-in-progress: false
+
+jobs:
+  articles:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: .tools/blog/package-lock.json
+      - run: npm ci
+        working-directory: .tools/blog
+      - run: npm test
+        working-directory: .tools/blog
+      - name: Rechercher, rédiger, contrôler
+        working-directory: .tools/blog
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          NOMBRE: ${{ inputs.nombre }}
+        run: node generer.mjs $NOMBRE
+      # Même après un échec partiel : le journal garde la trace des dépenses.
+      - name: Publier
+        if: always()
+        run: |
+          git add -A blog sitemap.xml .tools/blog
+          if git diff --cached --quiet; then echo "Rien à publier."; exit 0; fi
+          git config user.name "Blog Kolya"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "blog: articles du $(TZ=Europe/Paris date +%d/%m/%Y)"
+          git pull --rebase origin main
+          git push origin HEAD:main

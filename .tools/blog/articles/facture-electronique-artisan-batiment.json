@@ -1,0 +1,287 @@
+{
+  "slug": "facture-electronique-artisan-batiment",
+  "metier": "artisans",
+  "metier_label": "Artisan du bâtiment",
+  "requete": "facture électronique artisan bâtiment 2027",
+  "titre_seo": "Facture électronique : le guide de l'artisan du bâtiment",
+  "h1": "Facture électronique : ce qui change *pour un artisan du bâtiment*",
+  "description": "Réception déjà obligatoire, émission au 1er septembre 2027, clients particuliers : ce que l'artisan du bâtiment doit faire, et où l'IA fait gagner du temps.",
+  "chapo": "Vous facturez le dimanche soir, entre deux devis. La réforme de la facture électronique arrive par-dessus, avec ses plateformes et ses sigles. Pour un artisan du bâtiment, l'essentiel tient pourtant en quelques décisions à prendre avant 2027.",
+  "reponse_courte": "Depuis le 1er septembre 2026, votre entreprise doit pouvoir recevoir des factures électroniques. L'obligation d'en émettre arrive le 1er septembre 2027 pour les petites entreprises, et concerne vos clients professionnels. Pour vos clients particuliers, la facture reste libre, mais des données de vente seront à transmettre. La première chose à faire est de choisir une plateforme agréée.",
+  "a_retenir": [
+    "Recevoir est déjà obligatoire, émettre le sera au 1er septembre 2027 pour les petites entreprises.",
+    "Un PDF envoyé par mail ne suffira plus entre professionnels.",
+    "Un chantier chez un particulier ne suit pas la même règle qu'une sous-traitance.",
+    "L'IA prépare la facture à partir du chantier. Elle ne remplace ni la plateforme, ni votre relecture."
+  ],
+  "sections": [
+    {
+      "titre": "Le calendrier, sans les sigles",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Deux dates suffisent. Depuis le 1er septembre 2026, toutes les entreprises doivent pouvoir recevoir des factures électroniques [1]. Votre négociant en matériaux peut donc déjà vous en envoyer. Le 1er septembre 2027, les petites et moyennes entreprises et les micro-entreprises devront aussi les émettre [1].",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Une facture électronique n'est pas un PDF joint à un mail. C'est un fichier émis, transmis, reçu et conservé par l'intermédiaire d'une plateforme agréée [2]. Vos fournisseurs ne peuvent pas vous imposer leur format d'échange, et c'est vous qui choisissez votre plateforme de réception [3].",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Si vous n'avez encore rien fait pour la réception, c'est par là qu'il faut commencer, dès cette semaine. Demandez à votre logiciel de facturation ou à votre comptable quelle plateforme ils utilisent. La réponse est souvent déjà dans un mail que vous n'avez pas ouvert.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Particulier, professionnel, sous-traitance : trois cas",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Le bâtiment mélange dans la même semaine une salle de bains chez un particulier, un lot en sous-traitance et une intervention pour un commerce. La règle change avec le client, pas avec le chantier.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "texte": "",
+          "elements": [],
+          "entetes": [
+            "Votre client",
+            "La facture",
+            "Ce que vous devez prévoir"
+          ],
+          "lignes": [
+            [
+              "Particulier",
+              "Hors obligation de facturation électronique [2]",
+              "La transmission de données de vente, appelée e-reporting [3]"
+            ],
+            [
+              "Commerce, bureau, entreprise générale",
+              "Électronique, par une plateforme, à partir de septembre 2027 [1]",
+              "Le numéro SIREN du client sur chaque facture [1]"
+            ],
+            [
+              "Fournisseur qui vous facture",
+              "Électronique, vous devez déjà pouvoir la recevoir [1]",
+              "Une plateforme de réception choisie par vous [3]"
+            ]
+          ],
+          "type": "tableau"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Parmi les nouvelles mentions figurent le SIREN du client, et l'adresse de livraison des biens quand elle diffère de l'adresse de facturation [1]. Dans le bâtiment, le matériel arrive rarement au siège du client. Prenez l'habitude de noter les deux adresses dès le devis, vous n'aurez plus à courir après.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Pour l'autoliquidation, les situations de travaux et les retenues de garantie, faites valider vos cas par votre comptable avant de changer d'outil. Ce sont eux qui font échouer les logiciels trop généralistes.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Ce que vous risquez si vous attendez",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Ne pas respecter l'obligation d'émettre en électronique expose à une amende de 50 € par facture, plafonnée à 15 000 € par an [2]. Pour un artisan qui sort peu de factures à des professionnels, le vrai risque est ailleurs : une facture refusée, c'est un paiement qui prend du retard, et des matériaux déjà payés.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "texte": "Un artisan émet 12 factures par mois à des professionnels et passe 20 minutes sur chacune.",
+          "elements": [
+            "12 × 20 minutes = 240 minutes, soit 4 heures par mois.",
+            "Si la préparation automatique ramène ce temps à 5 minutes de relecture : 12 × 5 = 60 minutes.",
+            "Gain : 3 heures par mois. À vous de voir ce que valent ces trois heures, et ce que coûte l'outil."
+          ],
+          "entetes": [],
+          "lignes": [],
+          "type": "exemple"
+        }
+      ]
+    },
+    {
+      "titre": "Où l'IA fait gagner du temps, chantier par chantier",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "La plateforme transporte la facture. Elle ne la prépare pas. C'est entre la fin du chantier et l'envoi que les soirées disparaissent, et c'est là qu'un outil adapté est utile.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "texte": "",
+          "elements": [
+            "**De la parole à la facture.** Vous dictez en remontant dans le camion : ce qui a été fait, les heures, le matériel en plus. L'outil propose les lignes à partir du devis signé.",
+            "**Le contrôle avant envoi.** Il repère un SIREN absent, une adresse de chantier oubliée, un total qui ne correspond pas au devis.",
+            "**Le tri des factures reçues.** Il rattache chaque facture de négoce au bon chantier, et vous montre celles qui dépassent le prix prévu.",
+            "**La relance.** Il prépare un message poli à l'échéance. Vous décidez de l'envoyer ou d'appeler."
+          ],
+          "entetes": [],
+          "lignes": [],
+          "type": "liste"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Un point ne se délègue pas : la relecture. Un outil peut mal comprendre une dictée, se tromper de taux de TVA ou inventer une ligne plausible. La facture engage votre entreprise, pas le logiciel. Gardez toujours une validation humaine avant l'envoi.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Et si vous faites cinq factures par mois, presque toutes à des particuliers, un logiciel de facturation classique raccordé à une plateforme vous suffit largement. Inutile de payer du sur mesure.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Facture électronique : le plan de l'artisan jusqu'en 2027",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "L'administration recommande de cartographier ses flux de facturation et d'adapter ses procédures [4]. Traduit pour une entreprise du bâtiment, cela donne ceci.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "texte": "",
+          "elements": [
+            "**Listez vos clients** en deux colonnes : particuliers et professionnels. Comptez les factures de chaque colonne sur trois mois.",
+            "**Vérifiez la réception.** Demandez à votre éditeur ou à votre comptable sur quelle plateforme agréée vous êtes inscrit.",
+            "**Complétez vos fiches clients** professionnels avec le SIREN et l'adresse du chantier.",
+            "**Testez un cas difficile**, pas un cas simple : une situation de travaux, une sous-traitance, un avoir.",
+            "**Passez à l'émission avant l'été 2027**, pendant une période calme, avec quelques clients volontaires.",
+            "**Ensuite seulement**, regardez ce qui peut être préparé automatiquement."
+          ],
+          "entetes": [],
+          "lignes": [],
+          "type": "etapes"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Nous avons décrit [notre approche pour les artisans du bâtiment](/metiers/artisans/), du devis à la facture. Si vous voulez comprendre les prix avant d'en parler, lisez [ce que coûte un agent IA](/blog/cout-agent-ia-pme/).",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Un artisan en micro-entreprise est-il concerné ?",
+      "reponse": "Oui. La réception concerne toutes les entreprises depuis septembre 2026, et l'émission s'appliquera aux micro-entreprises le 1er septembre 2027 [1]."
+    },
+    {
+      "question": "Dois-je envoyer une facture électronique à un particulier ?",
+      "reponse": "Non. Les factures adressées à un particulier ne relèvent pas de cette obligation [2]. En revanche, des données sur ces ventes devront être transmises : c'est l'e-reporting [3]."
+    },
+    {
+      "question": "Mon fournisseur peut-il m'imposer sa plateforme ?",
+      "reponse": "Vous choisissez votre plateforme de réception, et un fournisseur ne peut pas vous imposer un format d'échange [3]."
+    },
+    {
+      "question": "L'IA peut-elle remplir mes factures toute seule ?",
+      "reponse": "Elle peut les préparer à partir du devis et de vos notes de chantier. L'envoi doit rester une décision humaine, parce que les erreurs de quantité, de TVA ou de client existent."
+    }
+  ],
+  "cta_titre": "Vos factures attendent encore *le dimanche soir* ?",
+  "cta_texte": "En 45 minutes, on suit le trajet d'une de vos factures, du chantier au paiement, et on vous dit quoi automatiser et quoi laisser tel quel. Sans engagement.",
+  "publie_le": "2026-12-24",
+  "sources": [
+    {
+      "url": "https://entreprendre.service-public.gouv.fr/actualites/A15683",
+      "titre": "Facturation électronique : c'est pour bientôt !",
+      "editeur": "Service Public Entreprendre",
+      "extraits": [
+        {
+          "affirmation": "La réception s'impose à toutes les entreprises dès septembre 2026.",
+          "citation": "s'appliquera pour l'ensemble des entreprises dès le 1er septembre 2026"
+        },
+        {
+          "affirmation": "L'émission s'impose aux PME et micro-entreprises en septembre 2027.",
+          "citation": "le 1er septembre 2027 pour les petites et moyennes entreprises (PME) et les micro-entreprises"
+        },
+        {
+          "affirmation": "Nouvelle mention : le SIREN du client.",
+          "citation": "le numéro SIREN du client"
+        },
+        {
+          "affirmation": "Nouvelle mention : l'adresse de livraison.",
+          "citation": "l'adresse de livraison des biens, lorsqu'elle est différente de l'adresse de facturation"
+        }
+      ]
+    },
+    {
+      "url": "https://www.service-public.gouv.fr/entreprendre/vosdroits/F23208",
+      "titre": "Tout savoir sur la facturation",
+      "editeur": "Service Public Entreprendre",
+      "extraits": [
+        {
+          "affirmation": "La facture électronique passe par une plateforme agréée.",
+          "citation": "La facture électronique est émise, transmise, reçue et conservée par l'intermédiaire d'une plateforme agréée"
+        },
+        {
+          "affirmation": "Les factures aux particuliers sont hors obligation.",
+          "citation": "Les factures adressées à un particulier ne relèvent pas de l'obligation de facturation électronique."
+        },
+        {
+          "affirmation": "Amende pour non-respect de l'émission électronique.",
+          "citation": "de 50 € par facture, plafonnée à 15 000 € par an"
+        }
+      ]
+    },
+    {
+      "url": "https://www.capeb.fr/www/capeb/media/document/dp-facturation-electronique-aout-2026-v2.pdf",
+      "titre": "Facturation électronique : ce qu'il faut savoir (août 2026)",
+      "editeur": "CAPEB",
+      "extraits": [
+        {
+          "affirmation": "L'e-reporting concerne surtout les ventes aux particuliers.",
+          "citation": "Il s'agit le plus souvent des opérations de vente et de prestations de services avec des particuliers."
+        },
+        {
+          "affirmation": "L'entreprise choisit sa plateforme de réception.",
+          "citation": "Vous pourrez choisir votre plateforme de réception"
+        },
+        {
+          "affirmation": "Un fournisseur ne peut pas imposer un format.",
+          "citation": "NON, un fournisseur ne pourra pas vous imposer un format d'échange de facture électronique."
+        }
+      ]
+    },
+    {
+      "url": "https://entreprendre.service-public.gouv.fr/actualites/A18953",
+      "titre": "La facturation électronique est effective depuis le 1er septembre 2026 !",
+      "editeur": "Service Public Entreprendre",
+      "extraits": [
+        {
+          "affirmation": "Les entreprises doivent cartographier leurs flux.",
+          "citation": "Les entreprises doivent cartographier leurs flux de facturation et adapter leurs procédures internes."
+        }
+      ]
+    }
+  ]
+}
