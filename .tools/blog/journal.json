@@ -16,5 +16,16 @@
     "sujet": "kinesitherapeute|patient absent rendez-vous kiné que faire",
     "statut": "publié",
     "slug": "patient-absent-rendez-vous-kine"
+  },
+  {
+    "date": "2026-12-24",
+    "sujet": "garage|répondre au téléphone garage automobile",
+    "statut": "écarté",
+    "raison": "Page source illisible (réponse 403) : https://www.auto-infos.fr/article/une-receptionniste-virtuelle-pour-repondre-aux-appels-des-concessions-et-ateliers.286775 / Page source illisible (réponse 403) : https://www.economie.gouv.fr/dgccrf/vehicule-automobile-lordre-de-reparation-decrit-la-nature-des-travaux-effectuer",
+    "illisibles": [
+      "www.auto-infos.fr",
+      "www.economie.gouv.fr"
+    ],
+    "empreinte": "af676671129f99da"
   }
 ]
