@@ -20,7 +20,7 @@
       "blocs": [
         {
           "type": "paragraphe",
-          "texte": "On lit souvent qu'environ 10 % des réservations ne sont pas honorées en France [1]. Europe 1 évoquait de son côté 5 % à 10 % de réservations perdues [3]. Ce sont des estimations de professionnels et de plateformes, pas une mesure officielle. Votre chiffre à vous peut être très différent selon le quartier, le jour et la part de touristes.",
+          "texte": "On lit souvent qu'environ 10 % des réservations ne sont pas honorées en France [1]. C'est une estimation de la profession, pas une mesure officielle. Votre chiffre à vous peut être très différent selon le quartier, le jour et la part de touristes.",
           "elements": [],
           "entetes": [],
           "lignes": []
@@ -57,7 +57,7 @@
         },
         {
           "type": "paragraphe",
-          "texte": "TheFork affirme que ses rappels réduisent les absences de 30 % [1]. C'est le chiffre d'un vendeur, à prendre comme tel. Du côté de la recherche indépendante, les données les plus solides viennent de la santé : la revue Cochrane a conclu que les rappels par SMS améliorent la présence aux rendez-vous médicaux [4]. Un dîner n'est pas une consultation, mais le mécanisme, l'oubli, est le même.",
+          "texte": "TheFork affirme que ses rappels réduisent les absences de 30 % [1]. C'est le chiffre d'un vendeur, à prendre comme tel. Du côté de la recherche indépendante, les données les plus solides viennent de la santé : la revue Cochrane a conclu que les rappels par SMS améliorent la présence aux rendez-vous médicaux [3]. Un dîner n'est pas une consultation, mais le mécanisme, l'oubli, est le même.",
           "elements": [],
           "entetes": [],
           "lignes": []
@@ -248,17 +248,6 @@
         {
           "affirmation": "Définition de l'acompte.",
           "citation": "L'acompte est une avance sur le montant total de la prestation sans possibilité de se dédire."
-        }
-      ]
-    },
-    {
-      "url": "https://www.europe1.fr/economie/reservations-non-honorees-les-restaurateurs-redoublent-dingeniosite-face-a-la-pratique-du-no-show-4197877",
-      "titre": "Réservations non honorées : comment les restaurateurs redoublent d'ingéniosité face aux no-show",
-      "editeur": "Europe 1",
-      "extraits": [
-        {
-          "affirmation": "Ordre de grandeur évoqué par Europe 1.",
-          "citation": "5 % à 10% de réservations perdues"
         }
       ]
     },

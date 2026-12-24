@@ -1,4 +1,5 @@
 // Dernier contrôle et publication. Lancé par .github/workflows/blog.yml, sans IA.
+// Un article écarté n'est pas une panne : la raison va au journal et le script se termine normalement.
 //   node publier.mjs <dossier>      → publie les propositions qui passent tous les contrôles
 //   node publier.mjs --verifier     → rouvre les sources des articles en ligne, sans rien écrire
 import { createHash } from "node:crypto";
@@ -39,7 +40,7 @@ async function publier(dossier) {
   const fichiers = fs.readdirSync(dossier).filter((f) => f.endsWith(".json")).sort();
 
   for (const f of fichiers.filter((f) => f !== FICHIER_SUJETS)) {
-    if (journal.filter((l) => l.date === date && l.statut === "publié").length >= config.articles_par_jour) {
+    if (journal.filter((l) => l.date === date && l.statut === "publié" && l.empreinte).length >= config.articles_par_jour) {
       alerte("notice", `Rythme du jour atteint : ${f} n'est pas publié.`);
       break;
     }
@@ -47,13 +48,11 @@ async function publier(dossier) {
     const empreinte = createHash("sha256").update(fs.readFileSync(path.join(dossier, f))).digest("hex").slice(0, 16);
     if (journal.some((l) => l.empreinte === empreinte)) continue;
 
-    let proposition;
+    let proposition = null;
     try {
       proposition = lireJson(f);
     } catch {
-      alerte("error", `${f} n'est pas un JSON valide.`);
-      process.exitCode = 1;
-      continue;
+      // Écarté plus bas, comme toute proposition mal formée.
     }
     const { problemes, illisibles } = await examiner(proposition, {
       existants: [...lireArticles(), ...lireAnciens()],
@@ -62,8 +61,7 @@ async function publier(dossier) {
     const sujet = typeof proposition?.requete === "string" ? idSujet(proposition) : f;
     if (problemes.length) {
       journal.push({ date, sujet, statut: "écarté", raison: problemes.join(" / "), ...(illisibles.length && { illisibles }), empreinte });
-      alerte("error", `Article écarté (${f}) : ${problemes.join(" / ")}`);
-      process.exitCode = 1;
+      alerte("warning", `Article écarté (${f}) : ${problemes.join(" / ")}`);
     } else {
       ecrireArticle({ ...nettoyer(proposition), publie_le: date });
       journal.push({ date, sujet, statut: "publié", slug: proposition.slug, empreinte });

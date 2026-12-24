@@ -22,7 +22,7 @@ if (commande === "controler") {
   const config = lireConfig();
   const journal = lireJournal();
   const restants = sujetsRestants(lireSujets(), journal);
-  const publiesCeJour = journal.filter((l) => l.date === aujourdhui() && l.statut === "publié").length;
+  const publiesCeJour = journal.filter((l) => l.date === aujourdhui() && l.statut === "publié" && l.empreinte).length;
   const aEcrire = config.actif ? Math.max(0, config.articles_par_jour - publiesCeJour) : 0;
   console.log(JSON.stringify({
     date: aujourdhui(),
