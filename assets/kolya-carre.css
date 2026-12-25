@@ -225,9 +225,11 @@ h3 { font-size: clamp(21px, 1.7vw, 25px); line-height: 1.2; letter-spacing: -0.0
 .cases > * { border-right: 1px solid var(--trait); border-bottom: 1px solid var(--trait); background: var(--blanc); }
 
 .services .cases { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-.srv { padding: clamp(26px, 3.4vw, 52px); display: flex; flex-direction: column; }
+.srv { --marge: clamp(24px, 2.8vw, 44px); padding-bottom: var(--marge); display: flex; flex-direction: column; }
+.srv > :not(.srv-photo) { margin-inline: var(--marge); }
+.srv-photo { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; margin-bottom: var(--marge); }
 .srv h3 { font-size: clamp(25px, 2.5vw, 36px); letter-spacing: -0.025em; }
-.srv p { margin: 16px 0 32px; max-width: 34em; }
+.srv p { margin-block: 14px 28px; max-width: 34em; }
 .srv ul { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; }
 .srv li { border: 1px solid var(--trait); padding: 6px 12px; font-size: 14px; color: var(--encre); }
 @media (max-width: 760px) { .services .cases { grid-template-columns: minmax(0, 1fr); } }
