@@ -25,6 +25,7 @@ export function textes(a) {
   const t = (texte, exemple = false) => ({ texte, exemple });
   return [
     t(a.titre_seo), t(a.h1), t(a.description), t(a.chapo), t(a.reponse_courte),
+    ...(a.description_google ? [t(a.description_google)] : []),
     ...a.a_retenir.map((x) => t(x)),
     ...a.sections.flatMap((s) => [t(s.titre), ...s.blocs.flatMap((b) => textesBloc(b).map((x) => t(x, b.type === "exemple")))]),
     ...a.faq.flatMap((q) => [t(q.question), t(q.reponse)]),
@@ -57,6 +58,7 @@ export function controler(a, { existants }) {
 
   entre("Longueur du titre SEO", a.titre_seo.length, 25, 62);
   entre("Longueur de la meta description", a.description.length, 110, 160);
+  if (a.description_google) entre("Longueur de la description Google", a.description_google.length, 110, 160);
   entre("Nombre de mots", nombreDeMots(a), 900, 2300);
   entre("Nombre de sections", a.sections.length, 4, 8);
   entre("Nombre de questions en FAQ", a.faq.length, 3, 6);

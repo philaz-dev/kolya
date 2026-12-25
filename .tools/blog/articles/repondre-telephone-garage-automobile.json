@@ -185,7 +185,7 @@
         },
         {
           "type": "paragraphe",
-          "texte": "Enfin, le règlement européen sur l'IA prévoit que les personnes soient informées qu'elles interagissent avec un système d'IA [5]. Vérifiez que votre prestataire l'a prévu, par une phrase d'accueil comme : « Bonjour, je suis l'assistant automatique du garage. » Pour le reste, notre article sur [le RGPD et l'IA en PME](/blog/rgpd-ia-pme/) détaille les réflexes à prendre.",
+          "texte": "Enfin, le règlement européen sur l'IA prévoit que les personnes soient informées qu'elles interagissent avec un système d'IA [5]. Vérifiez que votre prestataire l'a prévu, par une phrase d'accueil comme : « Bonjour, je suis l'assistant automatique du garage. » Pour le reste, notre article sur [le RGPD et l'IA en entreprise](/blog/rgpd-ia-pme/) détaille les réflexes à prendre.",
           "elements": [],
           "entetes": [],
           "lignes": []

@@ -35,7 +35,7 @@ const riche = (s, racine) =>
 const FLECHE = '<span class="btn-icon" aria-hidden="true"><svg><use href="#arr"/></svg></span>';
 const POLICES = "https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;1,300;1,400&family=Plus+Jakarta+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap";
 
-function page({ racine, titre, description, chemin, type = "website", img = IMAGE_DEFAUT, tete = "", fil, corps, script = "" }) {
+function page({ racine, titre, description, titrePartage = titre, descriptionPartage = description, chemin, type = "website", img = IMAGE_DEFAUT, tete = "", fil, corps, script = "" }) {
   const url = SITE + chemin;
   return `<!doctype html>
 <html lang="fr">
@@ -49,8 +49,8 @@ function page({ racine, titre, description, chemin, type = "website", img = IMAG
 <meta property="og:type" content="${type}" />
 <meta property="og:locale" content="fr_FR" />
 <meta property="og:site_name" content="Kolya" />
-<meta property="og:title" content="${ech(titre)}" />
-<meta property="og:description" content="${ech(description)}" />
+<meta property="og:title" content="${ech(titrePartage)}" />
+<meta property="og:description" content="${ech(descriptionPartage)}" />
 <meta property="og:url" content="${url}" />
 <meta property="og:image" content="${SITE}/${img}" />
 <meta name="twitter:card" content="summary_large_image" />
@@ -99,10 +99,10 @@ ${corps}
     <div class="foot-grid">
       <div>
         <div class="foot-brand"><img src="${racine}assets/kolya-logo-white.png" width="800" height="339" alt="Kolya · Agence d'intégration IA" loading="lazy" /></div>
-        <p class="foot-blurb">Agence d'intégration IA pour les PME, à Paris et partout en France. Des solutions simples, des résultats concrets.</p>
+        <p class="foot-blurb">Agence d'intégration IA pour les entreprises, à Paris et partout en France. Des solutions simples, des résultats concrets.</p>
       </div>
       <div class="foot-col"><h6>Agence</h6><ul><li><a href="${racine}">Accueil</a></li><li><a href="${racine}#services">Services</a></li><li><a href="${racine}#methode">Méthode</a></li><li><a href="${racine}#resultats">Résultats</a></li></ul></div>
-      <div class="foot-col"><h6>Pages clés</h6><ul><li><a href="${racine}agence-ia-paris/">Agence IA à Paris</a></li><li><a href="${racine}agence-ia-pme/">Agence IA pour PME</a></li><li><a href="${racine}metiers/">Tous les métiers</a></li><li><a href="${racine}blog/">Blog</a></li></ul></div>
+      <div class="foot-col"><h6>Pages clés</h6><ul><li><a href="${racine}agence-ia-paris/">Agence IA à Paris</a></li><li><a href="${racine}agence-ia-pme/">Agence IA en France</a></li><li><a href="${racine}metiers/">Tous les métiers</a></li><li><a href="${racine}blog/">Blog</a></li></ul></div>
       <div class="foot-col"><h6>Contact</h6><ul><li><a href="${racine}audit-ia-gratuit/">Réserver un audit</a></li><li><a href="https://www.linkedin.com/company/kolyaparis/" target="_blank" rel="noopener">LinkedIn ↗</a></li></ul></div>
     </div>
     <div class="foot-word serif">Kolya<span class="dot">.</span></div>
@@ -273,7 +273,8 @@ ${formulaire(a, racine)}
   return page({
     racine, chemin, corps, tete, type: "article",
     titre: `${a.titre_seo} | Kolya`,
-    description: a.description,
+    description: a.description_google ?? a.description,
+    descriptionPartage: a.description,
     img: img ?? IMAGE_DEFAUT,
     fil: [{ nom: "Accueil", chemin: "/" }, { nom: "Blog", chemin: "/blog/" }, { nom: brut(a.h1), court: a.metier_label }],
     script: SCRIPT_FORMULAIRE,
@@ -290,14 +291,14 @@ function carte(a, racine, vedette = false) {
       </a></li>`;
 }
 
-function liste({ racine, chemin, articles, titre, h1, lede, eyebrow, description, fil, metiers, actif, pagination = "", vedette }) {
+function liste({ racine, chemin, articles, titre, titrePartage, h1, lede, eyebrow, description, descriptionPartage, fil, metiers, actif, pagination = "", vedette }) {
   const filtres = metiers.length
     ? `<nav class="filtres" aria-label="Articles par métier"><a href="${racine}blog/"${actif ? "" : ' aria-current="page"'}>Tous</a>${metiers
         .map((m) => `<a href="${racine}blog/metier/${m.slug}/"${m.slug === actif ? ' aria-current="page"' : ""}>${ech(m.label)}</a>`)
         .join("")}</nav>`
     : "";
   return page({
-    racine, chemin, titre, description, fil,
+    racine, chemin, titre, titrePartage, description, descriptionPartage, fil,
     tete: `${jsonLd({ "@type": "CollectionPage", name: titre, url: SITE + chemin, inLanguage: "fr-FR", mainEntity: { "@type": "ItemList", itemListElement: articles.map((a, i) => ({ "@type": "ListItem", position: i + 1, url: `${SITE}/blog/${a.slug}/` })) } })}\n`,
     corps: `<header class="liste-tete">
   <div class="wrap">
@@ -329,7 +330,7 @@ const ecrire = (chemin, contenu) => {
 const rss = (articles) => `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"><channel>
 <title>Blog Kolya</title><link>${SITE}/blog/</link><language>fr</language>
-<description>L'IA expliquée métier par métier, pour les dirigeants de TPE et PME.</description>
+<description>L'IA expliquée métier par métier, pour les dirigeants.</description>
 ${articles.slice(0, 30).map((a) => `<item><title>${ech(a.titre_seo)}</title><link>${SITE}/blog/${a.slug}/</link><guid>${SITE}/blog/${a.slug}/</guid><pubDate>${new Date(a.publie_le).toUTCString()}</pubDate><description>${ech(a.description)}</description></item>`).join("\n")}
 </channel></rss>
 `;
@@ -365,10 +366,12 @@ export function rendreTout() {
       chemin: n === 1 ? "/blog/" : `/blog/page/${n}/`,
       articles: tous.slice((n - 1) * PAR_PAGE, n * PAR_PAGE),
       titre: `L'IA dans les PME, métier par métier${n > 1 ? `, page ${n}` : ""} | Blog Kolya`,
+      titrePartage: `L'IA en entreprise, métier par métier${n > 1 ? `, page ${n}` : ""} | Blog Kolya`,
       description: `Articles concrets et sourcés sur l'IA en TPE et PME : un métier, un problème du quotidien, une solution réaliste.${n > 1 ? ` Page ${n}.` : ""}`,
-      eyebrow: "Blog · IA pour PME",
+      descriptionPartage: `Articles concrets et sourcés : un métier, un problème du quotidien, une solution réaliste.${n > 1 ? ` Page ${n}.` : ""}`,
+      eyebrow: "Blog · L'IA par métier",
       h1: "Un métier, un problème, <em>une réponse.</em>",
-      lede: "Ce que l'IA change vraiment dans une petite entreprise, ce qu'elle ne règle pas, et par où commencer. Avec les sources.",
+      lede: "Ce que l'IA change vraiment dans une entreprise, ce qu'elle ne règle pas, et par où commencer. Avec les sources.",
       fil: [{ nom: "Accueil", chemin: "/" }, { nom: "Blog" }],
       pagination: nbPages > 1
         ? `<nav class="pagination" aria-label="Pages">${Array.from({ length: nbPages }, (_, i) => `<a href="${lien(i + 1)}"${i + 1 === n ? ' aria-current="page"' : ""}>${i + 1}</a>`).join("")}</nav>`

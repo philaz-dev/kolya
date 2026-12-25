@@ -40,16 +40,20 @@ const CHAMPS = {
   ),
 };
 
+const FACULTATIFS = { description_google: texte };
+
 /** Liste des champs absents ou mal formés ; vide si la proposition est exploitable. */
 export function defautsDeForme(a) {
   if (!a || typeof a !== "object") return ["Le fichier ne contient pas un article."];
-  return Object.entries(CHAMPS)
+  return [...Object.entries(CHAMPS), ...Object.entries(FACULTATIFS).filter(([nom]) => nom in a)]
     .filter(([nom, valide]) => !valide(a[nom]))
     .map(([nom]) => `Champ absent ou mal formé : ${nom}.`);
 }
 
 /** Ne garde que les champs connus : rien d'autre n'entre dans le site. */
-export const nettoyer = (a) => Object.fromEntries(Object.keys(CHAMPS).map((nom) => [nom, a[nom]]));
+export const nettoyer = (a) => Object.fromEntries(
+  [...Object.keys(CHAMPS), ...Object.keys(FACULTATIFS).filter((nom) => nom in a)].map((nom) => [nom, a[nom]]),
+);
 
 const SUJET = objet({ metier: (v) => /^[a-z0-9-]+$/.test(v), metier_label: texte, probleme: texte, requete: texte });
 export const sujetValide = (s) => SUJET(s);

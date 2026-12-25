@@ -27,7 +27,8 @@ Une seule nouvelle tentative le jour même : corriger la proposition et pousser 
 
 ## Voix
 
-Kolya (kolya.fr) conçoit des outils IA sur mesure pour les TPE et PME françaises. Le lecteur dirige une entreprise de 3 à 30 personnes. Il n'est pas technicien, il manque de temps, il a tapé son problème dans Google.
+Kolya (kolya.fr) intègre l'IA dans les entreprises, à Paris et partout en France. Le lecteur dirige une entreprise de 3 à 30 personnes. Il n'est pas technicien, il manque de temps, il a tapé son problème dans Google.
+Écrire « entreprise », jamais « PME » ni « TPE », sauf citation, statistique, règle de droit ou terminal de paiement. « PME » n'est permis que dans `description_google`. Pour l'IA, dire « intégrer », jamais « installer ». Ne pas répéter « entreprise » dans une même phrase.
 Voix calme, concrète, confiante. Phrases courtes, mots du métier, vouvoiement. On nomme les problèmes comme on les dit au comptoir ou à l'atelier.
 L'article rend service même à quelqu'un qui n'appellera jamais Kolya : il dit aussi quand l'IA ne sert à rien et quelle solution simple essayer d'abord.
 
@@ -57,6 +58,7 @@ L'article rend service même à quelqu'un qui n'appellera jamais Kolya : il dit 
 | `titre_seo` | 60 caractères au plus, sans le nom Kolya |
 | `h1` | titre affiché, un fragment peut être en `*italique*` |
 | `description` | 120 à 155 caractères |
+| `description_google` | facultatif : la même description avec « PME », si cela reste naturel. Lue par Google seulement, 120 à 155 caractères |
 | `chapo` | deux ou trois phrases d'accroche, sans chiffre |
 | `reponse_courte` | réponse directe, 40 à 70 mots, compréhensible seule |
 | `a_retenir` | 3 ou 4 points |
