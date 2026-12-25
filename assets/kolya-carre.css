@@ -18,12 +18,13 @@
 
   --marge: clamp(20px, 4vw, 56px);
   --espace: clamp(80px, 10vw, 144px);
-  --nav: 80px;
+  --nav: 108px; /* place réservée sous la barre flottante */
 }
 
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; border-radius: 0; }
 html { scroll-behavior: smooth; scroll-padding-top: calc(var(--nav) + 24px); }
 body {
+  padding-top: var(--nav);
   background: var(--blanc); color: var(--texte);
   font-family: var(--courant); font-size: 16px; line-height: 1.6;
   -webkit-font-smoothing: antialiased;
@@ -64,37 +65,80 @@ h3 { font-size: clamp(21px, 1.7vw, 25px); line-height: 1.2; letter-spacing: -0.0
 .btn-dark:hover { background: var(--blanc); color: var(--encre); }
 .btn-sm { min-height: 46px; padding: 0 22px; font-size: 15px; }
 
-/* --- Navigation --- */
-.nav { position: sticky; top: 0; z-index: 50; background: var(--blanc); border-bottom: 1px solid var(--trait); }
-.nav-inner { display: flex; align-items: center; gap: 32px; height: var(--nav); }
-.brand { margin-right: auto; }
-.brand img { height: 58px; width: auto; margin-left: -8px; }
-.nav-min { display: flex; align-self: stretch; }
+/* --- Navigation : la barre commune à tout le site ---
+   Copie de la barre de kolya.css. Toute retouche se fait dans les deux feuilles. */
+.nav {
+  --ink: #0E0E0C; --ink-2: #1A1A18; --accent: #C5F548;
+  --ease: cubic-bezier(0.32, 0.72, 0, 1); --dur: 700ms; --dur-fast: 380ms;
+  line-height: 1.55;
+}
+.nav {
+  position: fixed; top: 0; left: 0; right: 0;
+  z-index: 50; padding: 18px 20px;
+  pointer-events: none;
+  transition: padding var(--dur) var(--ease);
+}
+.nav.scrolled { padding: 12px 20px; }
+.nav-inner {
+  pointer-events: auto;
+  max-width: 1280px; margin: 0 auto;
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 16px;
+  padding: 8px 8px 8px 22px;
+  background: rgba(255,255,255,0.62);
+  backdrop-filter: blur(28px) saturate(180%);
+  -webkit-backdrop-filter: blur(28px) saturate(180%);
+  border-radius: 999px;
+  box-shadow:
+    inset 0 1px 0 rgba(255,255,255,0.7),
+    inset 0 0 0 1px rgba(14,14,12,0.06),
+    0 14px 40px -16px rgba(14,14,12,0.18);
+  transition: background var(--dur) var(--ease), box-shadow var(--dur) var(--ease);
+}
+.nav.scrolled .nav-inner {
+  background: rgba(255,255,255,0.82);
+  box-shadow:
+    inset 0 1px 0 rgba(255,255,255,0.8),
+    inset 0 0 0 1px rgba(14,14,12,0.08),
+    0 18px 48px -16px rgba(14,14,12,0.22);
+}
+.brand { display: flex; align-items: center; gap: 10px; }
+.brand img { height: 56px; width: auto; object-fit: contain; }
+.nav-min {
+  display: flex; gap: 2px; padding: 4px;
+  background: rgba(14,14,12,0.04);
+  box-shadow: inset 0 0 0 1px rgba(14,14,12,0.05);
+  border-radius: 999px;
+}
 .nav-min a {
-  display: flex; align-items: center; padding: 0 16px;
-  font-size: 15px; font-weight: 500; color: var(--encre);
-  border-bottom: 3px solid transparent; border-top: 3px solid transparent;
+  padding: 8px 16px; font-size: 13px; font-weight: 500; color: var(--ink-2);
+  border-radius: 999px;
+  transition: background var(--dur-fast) var(--ease), color var(--dur-fast) var(--ease);
 }
-.nav-min a:hover, .nav-min a.active { border-bottom-color: var(--citron); }
-.menu { display: none; }
-@media (max-width: 980px) {
-  :root { --nav: 68px; }
-  .nav-min { display: none; }
-  .nav-inner { gap: 10px; }
-  .brand img { height: 48px; }
-  .menu { display: block; }
-  .menu summary { list-style: none; }
-  .menu summary::-webkit-details-marker { display: none; }
-  .menu[open] summary { background: var(--encre); color: var(--blanc); }
-  .menu-liens {
-    position: absolute; left: 0; right: 0; top: 100%;
-    background: var(--blanc); border-block: 1px solid var(--trait);
-    padding: 8px var(--marge) 16px;
-  }
-  .menu-liens a { display: block; padding: 15px 0; font-size: 18px; font-weight: 500; color: var(--encre); }
-  .menu-liens a + a { border-top: 1px solid var(--trait); }
+.nav-min a:hover { background: rgba(255,255,255,0.7); color: var(--ink); }
+.nav-min a.active {
+  background: white; color: var(--ink);
+  box-shadow: 0 1px 2px rgba(14,14,12,0.06), inset 0 0 0 1px rgba(14,14,12,0.04);
 }
-@media (max-width: 420px) { .btn-sm { padding: 0 14px; font-size: 14px; } }
+@media (max-width: 980px) { .nav-min { display: none; } }
+@media (max-width: 540px) {
+  .nav-cta .btn-label { display: none; }
+  .nav-cta { padding: 4px; }
+}
+.nav .nav-cta {
+  gap: 10px; min-height: 0; padding: 5px 5px 5px 16px; border: 0; border-radius: 999px;
+  font-size: 13px; line-height: 1.55; color: var(--ink); white-space: nowrap; user-select: none;
+}
+.nav .nav-cta:hover { background: #D2FA60; }
+.nav .nav-cta:active { transform: scale(0.98); }
+.nav-cta .btn-icon {
+  width: 30px; height: 30px; border-radius: 999px; background: rgba(14,14,12,0.10);
+  display: inline-flex; align-items: center; justify-content: center;
+  transition: transform var(--dur-fast) var(--ease), background var(--dur-fast) var(--ease);
+}
+.nav-cta .btn-icon svg { width: 11px; height: 11px; }
+.nav-cta:hover .btn-icon { background: rgba(14,14,12,0.18); transform: translate(2px, -1px) scale(1.04); }
+@media (max-width: 540px) { .nav .nav-cta { padding: 4px; } }
 
 /* --- Accueil : du désordre à l'ordre ---
    La mise en page ci-dessous est l'état final, rangé. Sans script ou avec
