@@ -34,5 +34,22 @@
     "statut": "publié",
     "slug": "repondre-telephone-garage-automobile",
     "empreinte": "6a1f19a3ec128525"
+  },
+  {
+    "date": "2026-12-25",
+    "sujet": "veterinaires|rappel vaccin chien clinique vétérinaire automatique",
+    "statut": "écarté",
+    "raison": "Page source illisible (fetch failed) : https://qualif.avf.educagri.fr/fileadmin/user_upload/DossiersThematiques/Coronavirus/Corona_Biblio/2020-04-27_RepriseVaccin-PostDeconfinement.pdf",
+    "illisibles": [
+      "qualif.avf.educagri.fr"
+    ],
+    "empreinte": "5d71235dfcbd0a1d"
+  },
+  {
+    "date": "2026-12-25",
+    "sujet": "boulangerie|réduire les invendus en boulangerie",
+    "statut": "écarté",
+    "raison": "Citation absente de https://boulangerie.org/wp-content/uploads/Guide_RSE_boulangerie-artisanale_web.pdf : « sous forme de panier anti-gaspi disponibles en magasin ».",
+    "empreinte": "1653e671820b4ae3"
   }
 ]
