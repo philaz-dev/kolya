@@ -225,7 +225,12 @@ h3 { font-size: clamp(21px, 1.7vw, 25px); line-height: 1.2; letter-spacing: -0.0
 .cases > * { border-right: 1px solid var(--trait); border-bottom: 1px solid var(--trait); background: var(--blanc); }
 
 .services .cases { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-.srv { padding: clamp(26px, 3.4vw, 52px); display: flex; flex-direction: column; }
+.srv { --pad: clamp(24px, 2.8vw, 42px); padding: 0 var(--pad) var(--pad); display: flex; flex-direction: column; }
+.srv-illu { margin: 0 calc(-1 * var(--pad)) var(--pad); overflow: hidden; }
+.srv-illu.lime { background: var(--citron); }
+.srv-illu.noir { background: var(--encre); }
+.srv-illu svg { width: 100%; height: auto; }
+.srv-illu text { font-family: var(--titres); font-weight: 500; }
 .srv h3 { font-size: clamp(25px, 2.5vw, 36px); letter-spacing: -0.025em; }
 .srv p { margin: 16px 0 32px; max-width: 34em; }
 .srv ul { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; }
