@@ -1,0 +1,390 @@
+{
+  "slug": "reduire-invendus-boulangerie-ruptures",
+  "metier": "boulangerie",
+  "metier_label": "Boulangerie",
+  "requete": "réduire les invendus en boulangerie",
+  "titre_seo": "Réduire les invendus en boulangerie sans rupture",
+  "h1": "Réduire les invendus en boulangerie *sans vider les étagères à 17 h*",
+  "description": "Trop de pain jeté le mardi, rupture de baguettes le mercredi : comment mesurer, prévoir et étaler vos fournées pour réduire les invendus en boulangerie.",
+  "chapo": "Mardi soir, vous remplissez deux sacs de pain. Mercredi, vous cuisez moins, et à 17 h 30 il n'y a plus une tradition pour la sortie des bureaux. Réduire les invendus en boulangerie, ce n'est pas cuire moins partout : c'est savoir quel produit, quel jour et à quelle heure.",
+  "reponse_courte": "Pour réduire les invendus en boulangerie, notez chaque soir ce qui reste et l'heure des ruptures, produit par produit. Calculez ensuite la production à partir des quatre derniers jours identiques, puis gardez une partie de la cuisson pour l'après-midi. Une prévision par IA peut affiner les quantités quand votre caisse enregistre des ventes détaillées. Elle ne remplace pas l'œil du boulanger.",
+  "a_retenir": [
+    "Une vente enregistrée n'est pas la demande : après une rupture, la caisse ne voit plus les clients repartis.",
+    "Le pain pèse le plus lourd dans la poubelle, la pâtisserie coûte le plus cher.",
+    "Décaler une partie de la cuisson agit sur les pertes et sur les ruptures en même temps.",
+    "Une prévision par IA propose une quantité. Le chef de production garde le dernier mot."
+  ],
+  "sections": [
+    {
+      "titre": "Ce que coûtent vraiment les invendus",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Selon une étude de l'ADEME reprise par la Confédération, le gaspillage représente 1 204 kg par an et 1,9 % du chiffre d'affaires d'une boulangerie, en valeur médiane [1]. Elle porte sur 19 boulangeries artisanales [1] : c'est un repère, pas une norme. Une étude plus ancienne, extrapolée à partir de 12 répondants, estimait les produits écartés et déclassés à 10,6 % de la production [2].",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Le détail le plus utile est ailleurs. En poids, le pain est le produit le plus gaspillé, mais en coût, les plus grosses pertes sont en pâtisserie [1]. Le sac de baguettes se voit. Les quatre éclairs et l'entremets retirés de la vitrine, beaucoup moins. Si vous ne pesez que le pain, vous travaillez sur la mauvaise ligne.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "exemple",
+          "texte": "Comparez ce que coûte une pièce en trop et une pièce manquante. Prix et coûts matière sont inventés, mettez les vôtres.",
+          "elements": [
+            "Baguette vendue 1,20 €, matière 0,30 € : une invendue coûte 0,30 €, une vente manquée fait perdre 0,90 € de marge.",
+            "Part d'entremets vendue 4,50 €, matière 1,80 € : une invendue coûte 1,80 €, une vente manquée fait perdre 2,70 €.",
+            "La baguette de plus se justifie dès qu'elle a plus d'une chance sur quatre de partir. Pour l'entremets, il en faut plus de deux sur cinq.",
+            "Le calcul laisse de côté la main-d'œuvre, l'énergie et le client déçu."
+          ],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "La conclusion surprend souvent : quelques baguettes en trop chaque soir peuvent être un bon choix. Viser zéro invendu sur le pain courant, c'est accepter des ruptures.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Pourquoi vous passez du trop au pas assez",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Le scénario est classique. Lundi soir, il reste trente pains. Le lendemain, on réduit la fournée. Une classe commande des sandwichs, il fait beau, et tout est parti avant 17 h. On augmente donc le jour d'après. Chaque décision corrige la veille, alors que mardi ne ressemble pas à lundi.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "La caisse aggrave l'erreur. Si la dernière tradition part à 16 h 45, elle affiche un joli total et rien de plus. Les clients entrés ensuite n'apparaissent nulle part. Une prévision bâtie sur ces seules ventes reproduit la rupture chaque semaine. **Notez l'heure de la dernière pièce vendue** : la caisse ne vous la signalera pas d'elle-même.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Prévoir la fournée avec une feuille et quatre semaines",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Avant tout logiciel, prenez vos dix produits principaux. Pour chacun, relevez les quantités sorties du four, le reste à la fermeture et l'heure de rupture. Comparez toujours un mardi à des mardis.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "exemple",
+          "texte": "Les traditions vendues sur les quatre derniers mardis : 82, 78, 86 et 78.",
+          "elements": [
+            "Total : 324. Moyenne : 81 pièces.",
+            "Un de ces mardis a fini en rupture à 17 h 30 : ajoutez une marge de 6 pièces, soit 87.",
+            "Répartition possible : 60 pour le matin et le midi, 27 à cuire dans l'après-midi."
+          ],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Corrigez ensuite à la main selon ce que vous savez déjà. Les vacances scolaires vident la rue près d'une école et la remplissent en bord de mer. Un jour férié déplace les achats sur la veille. La fermeture du confrère d'en face vaut plus que n'importe quelle moyenne. Écrivez ces événements sur la feuille, à côté des chiffres : ils serviront l'an prochain.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Quatre leviers, à choisir selon le produit",
+      "blocs": [
+        {
+          "type": "tableau",
+          "texte": "",
+          "elements": [],
+          "entetes": [
+            "Produit",
+            "Levier principal",
+            "Ce qu'il faut surveiller"
+          ],
+          "lignes": [
+            [
+              "Baguette et tradition",
+              "Garder des pâtons au froid et cuire en petites fournées l'après-midi",
+              "Une personne disponible au four, une heure limite pour la dernière cuisson"
+            ],
+            [
+              "Pains spéciaux",
+              "Les proposer certains jours seulement, affichés en boutique",
+              "Les habitués à prévenir avant de changer"
+            ],
+            [
+              "Viennoiseries",
+              "Cuire le gros du volume pour l'ouverture, puis compléter au vu du stock",
+              "Les plaques remises au four par habitude à 11 h"
+            ],
+            [
+              "Entremets et gâteaux",
+              "Réduire la vitrine et pousser la commande la veille",
+              "L'heure limite de commande et l'acompte"
+            ],
+            [
+              "Sandwichs",
+              "Monter en deux temps, avant et pendant le service",
+              "La chaîne du froid et la durée de vie fixée dans votre plan sanitaire"
+            ]
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "La cuisson étalée est le levier à essayer d'abord sur le pain, car elle retarde la décision. À 15 h, vous savez déjà comment s'est passée la matinée. À 4 h, vous pariez.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Reste la vitrine de fin de journée. Des étagères pleines à 19 h rassurent, mais elles ont un prix. Regroupez les pains sur un seul meuble, dites « la dernière fournée sort à 17 h », et demandez à vos vendeurs de proposer un pain proche quand le premier choix est parti.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Ce que l'IA change dans la prévision, et ses limites",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Le principe est le même que votre feuille, avec plus de mémoire. Un outil présenté par la presse suisse, utilisé principalement dans des boulangeries, s'appuie sur les ventes actuelles et passées, la météo, les jours fériés et les vacances [3]. Il établit des prévisions quotidiennes pour chaque produit [3].",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Les résultats publiés invitent à la mesure. Le groupe allemand Geiping a testé pendant 6 mois un logiciel de prévision dont les suggestions reposent sur l'intelligence artificielle : les invendus ont baissé de 12 % sur certains pains et de 25 % sur d'autres produits [2]. Le groupe compte 50 boulangeries [2], donc bien plus de données qu'une boutique seule. En Suisse, l'article cité reconnaît que la qualité des prévisions varie encore [3].",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Un outil se trompe quand la caisse regroupe tout sous « pain divers », quand les ruptures ne sont pas notées, ou quand un chantier coupe la rue. Il ne sent pas non plus une farine qui pousse mal. Laissez toujours le chef de production modifier la quantité, et gardez la trace de l'écart : c'est ainsi que l'on sait qui avait raison.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Si vous vendez une petite gamme à une clientèle d'habitués, la feuille suffira longtemps. L'outil se discute à partir du moment où les produits, les points de vente ou les livraisons deviennent trop nombreux pour être suivis de tête. Nous avons décrit [d'autres usages de l'IA en boulangerie](/blog/ia-boulangerie-cas-usage/) si vous voulez comparer.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Que faire des invendus qui restent",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Il en restera. Première règle : il est interdit de rendre volontairement impropres à la consommation des invendus alimentaires encore consommables [4]. La javel sur les sacs est donc à proscrire. Pour un don encadré, le bénéficiaire doit être une association habilitée à l'aide alimentaire [4]. L'obligation de don vise notamment les commerces de détail alimentaire de plus de 400 m² [4].",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Le guide de la profession cite aussi le don et les recettes à base d'invendus, comme le pudding ou la chapelure [1]. Vous pouvez également vendre un panier à prix réduit en fin de journée. Écartez de ces circuits tout ce qui contient de la crème, de la viande ou du poisson dont la température n'a pas été maîtrisée ou dont la durée de vie est dépassée. Vérifiez vos recettes de réemploi avec votre plan de maîtrise sanitaire, allergènes compris.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Gardez l'ordre en tête : un panier soldé limite la perte, il ne la supprime pas. S'il part plein tous les soirs, c'est la fournée qu'il faut revoir.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Réduire les invendus de votre boulangerie : le plan sur un mois",
+      "blocs": [
+        {
+          "type": "etapes",
+          "texte": "",
+          "elements": [
+            "**Semaine 1 : relevez.** Dix produits, le reste du soir et l'heure de rupture, sans rien changer.",
+            "**Chiffrez** chaque reste au coût matière et classez les produits par perte en euros.",
+            "**Semaine 2 : traitez les trois premiers.** Un levier par produit, pas davantage.",
+            "**Semaine 3 : décalez** une partie de la cuisson du pain vers l'après-midi.",
+            "**Semaine 4 : comparez** les pertes et aussi les ruptures. Si les unes baissent quand les autres montent, vous avez seulement déplacé le problème.",
+            "**Décidez** ensuite si un outil de prévision vaut son prix."
+          ],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Pour cette dernière étape, comparez la perte mesurée au coût de l'outil avec notre [calculateur](/calculateur-roi-ia/). Notre page [boulangerie](/metiers/boulangerie/) montre comment nous abordons la fournée et les commandes.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Quel est le taux d'invendus normal en boulangerie ?",
+      "reponse": "Il n'existe pas de norme. Une étude ADEME sur 19 boulangeries artisanales donne une perte médiane de 1,9 % du chiffre d'affaires [1]. Comparez-vous surtout à vous-même, produit par produit et d'un mois à l'autre."
+    },
+    {
+      "question": "Peut-on jeter le pain invendu ?",
+      "reponse": "Le rendre volontairement impropre à la consommation alors qu'il est encore consommable est interdit [4]. Cherchez d'abord à le vendre moins cher, à le transformer ou à le donner. Pour le reste, renseignez-vous auprès de votre commune sur la collecte."
+    },
+    {
+      "question": "Comment éviter les ruptures en fin de journée sans jeter davantage ?",
+      "reponse": "Gardez une part de la production à cuire dans l'après-midi et décidez de la quantité au vu des ventes du matin. Affichez l'heure de la dernière fournée. Vos clients du soir sauront quand passer."
+    },
+    {
+      "question": "Quelles données faut-il pour une prévision par IA ?",
+      "reponse": "Des ventes par produit et par heure, les quantités produites, les restes et les ruptures. Plus l'historique couvre de saisons, mieux c'est. Si la caisse regroupe plusieurs pains sous une même touche, commencez par corriger cela."
+    }
+  ],
+  "cta_titre": "Que reste-t-il *ce soir* sur vos étagères ?",
+  "cta_texte": "Pendant un audit gratuit de 45 minutes, on regarde vos ventes et vos restes avec vous, et on vous dit si une feuille suffit ou si une prévision a du sens. Sans engagement.",
+  "sources": [
+    {
+      "url": "https://boulangerie.org/wp-content/uploads/Guide_RSE_boulangerie-artisanale_web.pdf",
+      "titre": "Guide des bonnes pratiques RSE à destination des artisans boulangers-pâtissiers",
+      "editeur": "Confédération nationale de la boulangerie-pâtisserie française",
+      "extraits": [
+        {
+          "affirmation": "Poids et coût médians du gaspillage.",
+          "citation": "1 204 kg/an et 1,9 % du chiffre d’affaires"
+        },
+        {
+          "affirmation": "Le pain domine en poids, la pâtisserie en coût.",
+          "citation": "En poids, le pain est le produit le plus gaspillé, mais en coût les plus grosses pertes sont en pâtisserie."
+        },
+        {
+          "affirmation": "Étude ADEME de 2023.",
+          "citation": "gaspillage alimentaire et métiers de bouche » de septembre 2023"
+        },
+        {
+          "affirmation": "Taille de l'échantillon.",
+          "citation": "à laquelle 19 boulangeries artisanales ont participé"
+        },
+        {
+          "affirmation": "Valeurs médianes.",
+          "citation": "1,9 % du chiffre d’affaires pour les boulangeries-pâtisseries (ratios médians)"
+        },
+        {
+          "affirmation": "Exemples de recettes.",
+          "citation": "(pudding, pain grillé, cookies à base de pain, chapelure, pain perdu, etc.)"
+        },
+        {
+          "affirmation": "Réemploi des invendus.",
+          "citation": "La conception de recettes basées sur la réutilisation des invendus quand c'est possible"
+        },
+        {
+          "affirmation": "Don des invendus.",
+          "citation": "Le don des invendus à des associations d'aide alimentaire"
+        }
+      ]
+    },
+    {
+      "url": "https://www.farinez-vous.com/wp-content/uploads/2021/09/Guide-des-solutions-pour-les-invendus-en-boulangerie-Mars-2021.pdf",
+      "titre": "Guide des solutions pour les invendus en Boulangerie Artisanale",
+      "editeur": "Farinez'vous",
+      "extraits": [
+        {
+          "affirmation": "Part de la production écartée ou déclassée, 12 boulangeries.",
+          "citation": "la masse des produits écartés et déclassés est estimée à 10,6% de la production"
+        },
+        {
+          "affirmation": "Échantillon et date de l'étude.",
+          "citation": "les chiffres sont extrapolés à partir de 12 répondants et depuis 2016"
+        },
+        {
+          "affirmation": "Taille du groupe et durée de l'essai.",
+          "citation": "le groupe Geiping en Allemagne (50 boulangeries) a mené une expérimentation pendant 6 mois."
+        },
+        {
+          "affirmation": "L'outil testé suggère des quantités grâce à l'IA.",
+          "citation": "des algorithmes basés sur l’intelligence artificielle pour suggérer"
+        },
+        {
+          "affirmation": "Essai de prévision chez Geiping, sur certains pains.",
+          "citation": "sur certains types de pains, les invendus ont été réduits de 12%"
+        },
+        {
+          "affirmation": "Même essai, sur d'autres produits.",
+          "citation": "sur d’autres produits de boulangerie, ils ont été réduits de 25%"
+        }
+      ]
+    },
+    {
+      "url": "https://www.swissinfo.ch/fre/le-meilleur-du-contenu-ssr/une-ia-r%c3%a9duit-le-gaspillage-alimentaire-dans-les-boulangeries-suisses/91230416",
+      "titre": "Une IA réduit le gaspillage alimentaire dans les boulangeries suisses",
+      "editeur": "SWI swissinfo.ch",
+      "extraits": [
+        {
+          "affirmation": "Surtout des boulangeries.",
+          "citation": "il est utilisé dans environ 60 entreprises, principalement dans des boulangeries"
+        },
+        {
+          "affirmation": "Prévisions quotidiennes par produit.",
+          "citation": "elle établit pour chaque produit des prévisions quotidiennes"
+        },
+        {
+          "affirmation": "Données de vente utilisées.",
+          "citation": "elle s’appuie sur les données de vente actuelles et passées."
+        },
+        {
+          "affirmation": "Météo, jours fériés, vacances.",
+          "citation": "tient également compte d’autres facteurs comme la météo, les jours fériés ou les vacances"
+        },
+        {
+          "affirmation": "Qualité variable.",
+          "citation": "La qualité des prévisions varie toutefois encore."
+        }
+      ]
+    },
+    {
+      "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F37829?quest0=1&quest1=0",
+      "titre": "Gestion des invendus non alimentaires et alimentaires",
+      "editeur": "Entreprendre.Service-Public.gouv.fr",
+      "extraits": [
+        {
+          "affirmation": "Interdiction de rendre impropres des invendus consommables.",
+          "citation": "Il est interdit de délibérément rendre des invendus alimentaires encore consommables impropres à la consommation humaine"
+        },
+        {
+          "affirmation": "Bénéficiaires du don.",
+          "citation": "Le don doit obligatoirement bénéficier à une ou plusieurs associations habilitées à fournir de l’aide alimentaire."
+        },
+        {
+          "affirmation": "Des entreprises sont soumises à une obligation de don.",
+          "citation": "Les entreprises soumises à une obligation de don de denrées alimentaires sont celles qui"
+        },
+        {
+          "affirmation": "Seuil de surface.",
+          "citation": "Commerce de détail alimentaire dont la surface de vente est supérieure à 400 m²"
+        }
+      ]
+    }
+  ],
+  "publie_le": "2026-12-25"
+}

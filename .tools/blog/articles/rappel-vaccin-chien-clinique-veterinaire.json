@@ -1,0 +1,361 @@
+{
+  "slug": "rappel-vaccin-chien-clinique-veterinaire",
+  "metier": "veterinaires",
+  "metier_label": "Vétérinaire",
+  "requete": "rappel vaccin chien clinique vétérinaire automatique",
+  "titre_seo": "Rappel de vaccin chien : l'automatiser en clinique",
+  "h1": "Rappel de vaccin du chien : l'automatiser *sans se tromper de date*",
+  "description": "Rappels de vaccins oubliés ou trop tardifs : quelles dates suivre par valence, quoi écrire au propriétaire, quand automatiser en clinique vétérinaire.",
+  "chapo": "Un propriétaire appelle : il part en Espagne avec son chien dans dix jours. Vous ouvrez la fiche : la rage est périmée depuis un mois, et personne ne l'a prévenu. Le logiciel savait, pourtant. Voici comment remettre les rappels d'aplomb, du fichier au message.",
+  "reponse_courte": "Un rappel de vaccin automatique pour chien fonctionne si la clinique enregistre une échéance par valence, et non une seule date « vaccin ». Nettoyez d'abord les fiches, puis programmez un premier message environ un mois avant l'échéance, une relance, et un appel pour les cas sensibles. Commencez avec votre logiciel de gestion : l'IA n'est utile qu'ensuite, surtout pour traiter les réponses.",
+  "a_retenir": [
+    "Une échéance par valence : rage, leptospirose et valences de base ne suivent pas le même rythme.",
+    "Un retard de rappel antirabique peut bloquer un voyage : c'est la date à surveiller en premier.",
+    "Un fichier plein d'animaux décédés ou de vieux numéros rend tout automate blessant ou inutile.",
+    "Le message informe et propose un rendez-vous. La décision vaccinale reste au vétérinaire."
+  ],
+  "sections": [
+    {
+      "titre": "Pourquoi les rappels se perdent dans une clinique",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Le rappel dépend souvent d'une seule personne à l'accueil. Elle sort la liste du mois quand le téléphone se calme. Une semaine d'urgences, un congé, et la liste attend. Les propriétaires, eux, pensent que la clinique les préviendra.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "La deuxième cause est dans la fiche. Une injection saisie en texte libre dans le compte rendu ne crée aucune échéance. Un chien suivi un temps chez un confrère a parfois été vacciné là-bas, et vous l'ignorez. Un chiot dont la deuxième injection n'est pas venue reste noté « vacciné », alors que son protocole s'est arrêté en route.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "La troisième est la plus délicate : l'animal est mort et la fiche est restée active. Recevoir un joyeux « Rex a besoin de son vaccin » deux mois après une euthanasie, aucun propriétaire ne l'oublie.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Un retard n'a pas la même portée selon la valence",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "C'est ce qui distingue ce rappel d'un simple rappel de rendez-vous. Pour voyager dans l'Union européenne, le rappel antirabique doit être fait avant l'expiration de la vaccination précédente [1]. Sinon, l'injection suivante compte comme une primovaccination [1], et le propriétaire doit de nouveau attendre au moins 21 jours avant de partir [1].",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Pour les valences essentielles, un résumé des recommandations WSAVA de 2016 admet un rappel tous les 3 ans, si la primovaccination a été complète et correcte [2]. Le même document demande un rappel annuel contre la leptospirose [2]. Ces recommandations ont été mises à jour en 2024 : partez de la version en vigueur. En cas de retard, c'est le vétérinaire qui décide s'il faut une seule injection ou une reprise du protocole, selon le vaccin et le délai écoulé.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "tableau",
+          "texte": "",
+          "elements": [],
+          "entetes": [
+            "Valence",
+            "Rythme à suivre",
+            "Si la date est dépassée",
+            "Réglage du rappel"
+          ],
+          "lignes": [
+            [
+              "Rage",
+              "Avant l'expiration de la vaccination précédente [1]",
+              "Nouvelle primovaccination pour voyager, avec attente de 21 jours [1]",
+              "Premier message très en avance, appel si un voyage est noté"
+            ],
+            [
+              "Leptospirose",
+              "Tous les ans [2]",
+              "À apprécier vite par le vétérinaire : une reprise du protocole peut se poser",
+              "Premier message avant la date annuelle, relance dès qu'elle est dépassée"
+            ],
+            [
+              "Valences essentielles",
+              "Possible tous les 3 ans après une primovaccination complète [2]",
+              "À apprécier par le vétérinaire selon le vaccin",
+              "Échéance propre, à ne pas confondre avec la visite annuelle"
+            ],
+            [
+              "Primovaccination du chiot",
+              "Selon le protocole de la clinique",
+              "À apprécier par le vétérinaire",
+              "Rendez-vous suivant pris avant de quitter la clinique"
+            ]
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Ces repères ne remplacent ni la notice du vaccin utilisé ni votre protocole. Ils montrent surtout qu'une date unique, « vaccin dans un an », fabrique des erreurs. Faites valider vos échéances par un vétérinaire de l'équipe avant de brancher le moindre envoi.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Nettoyer le fichier avant d'automatiser quoi que ce soit",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Un automate envoie vite, y compris les bêtises. Prenez les chiens vus depuis deux ans et sortez quatre listes :",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "liste",
+          "texte": "",
+          "elements": [
+            "les animaux décédés ou cédés, à désactiver, et les perdus de vue, à vérifier ;",
+            "les fiches sans portable ni adresse e-mail valide, à compléter au prochain passage ;",
+            "les chiens sans aucune échéance vaccinale, dont il faut relire l'historique ;",
+            "les dossiers où la rage et les autres valences partagent la même date par défaut, à vérifier."
+          ],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Ajoutez ensuite un geste au comptoir : à chaque vaccin, l'auxiliaire relit le numéro à voix haute et demande si un voyage est prévu. Et lors d'une euthanasie, quelqu'un coupe les rappels le jour même. Cette règle doit avoir un responsable nommé.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Quel message envoyer, et combien de fois",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Aucune des sources citées ici ne mesure l'effet des rappels dans une clinique vétérinaire française. En médecine humaine, la revue Cochrane conclut que les rappels par SMS améliorent la présence aux rendez-vous [3]. L'oubli est le même, mais la comparaison s'arrête là : ici, le propriétaire n'a pas encore de rendez-vous, il doit en prendre un.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Votre message doit donc contenir de quoi agir. Le nom du chien, le vaccin concerné, la date limite, et un moyen direct de réserver. Par exemple : « Bonjour, le rappel leptospirose de Nala est à faire avant le 14 mars. Pour choisir un créneau : [lien], ou répondez à ce message. La clinique. »",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "exemple",
+          "texte": "Une clinique qui suit 1 200 chiens, avec une échéance par an et par chien. Remplacez par vos nombres.",
+          "elements": [
+            "1 200 échéances sur 12 mois : 100 rappels à faire par mois.",
+            "Si 40 propriétaires réservent au premier message, il en reste 60 à relancer.",
+            "Si 25 réservent à la relance, il reste 35 appels, à 4 minutes chacun : 140 minutes, soit 2 h 20 par mois."
+          ],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Deux messages puis un appel suffisent. Au-delà, vous agacez. Réservez le téléphone aux chiens qui voyagent, aux chiots en cours de protocole et aux propriétaires qui n'ont pas de portable.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Rappel ou publicité : la limite posée par la CNIL",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "La CNIL distingue les messages nécessaires à un service demandé par la personne, les messages relationnels « sans finalité promotionnelle directe », et la prospection [4]. Sa page ne cite pas les rappels de vaccins. Un rappel sobre, qui informe sur l'échéance d'un animal suivi, semble proche des messages relationnels. Faites confirmer cette lecture par votre conseil.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Le risque vient des ajouts. Glissez une remise sur les antiparasitaires ou une offre de croquettes, et le message peut être requalifié en prospection commerciale [4]. Gardez donc deux envois séparés. La prospection repose en principe sur le recueil préalable du consentement, avec une exception pour le client existant et les produits ou services similaires à ceux déjà achetés [4]. Encore faut-il l'avoir informé et lui permettre de refuser, à la collecte puis à chaque envoi [4]. Pour le rappel sobre, prévenez le propriétaire quand il vous donne son numéro et laissez-lui un moyen simple de dire stop.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Rappel de vaccin automatique : ce que l'IA ajoute vraiment",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Calculer une date et envoyer un SMS ne demande aucune intelligence artificielle. Votre logiciel de gestion a peut-être déjà une fonction de relance. Vérifiez si elle est activée et réglée par valence avant d'acheter autre chose.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "L'IA devient intéressante sur ce qui déborde. Elle peut relire des comptes rendus en texte libre et signaler les injections sans échéance. Elle peut trier les réponses : « on a déménagé », « il est mort en mai », « c'est quand déjà ? ». Elle peut enfin proposer un créneau au propriétaire qui répond le soir.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Trois garde-fous. Une date retrouvée par l'outil est vérifiée par une personne avant d'entrer dans le dossier. Toute question de santé, comme une réaction après une injection, un chien malade ou une chienne gestante, part vers l'équipe sans réponse automatique. Et si le message évoque une urgence, l'outil donne le numéro à appeler, rien d'autre.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Une petite clinique dont le fichier est propre peut très bien s'en passer : une liste sortie chaque lundi et une heure bloquée font le travail. Pour voir les autres tâches concernées, consultez [notre page pour les vétérinaires](/metiers/veterinaires/).",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Par où commencer ce mois-ci",
+      "blocs": [
+        {
+          "type": "etapes",
+          "texte": "",
+          "elements": [
+            "**Comptez.** Combien de chiens ont une échéance dépassée aujourd'hui, valence par valence ?",
+            "**Désactivez** les fiches des animaux décédés et nommez la personne qui s'en charge.",
+            "**Validez les échéances** avec un vétérinaire : rage, leptospirose, valences essentielles, chiots.",
+            "**Écrivez deux messages**, un premier et une relance, sans promotion.",
+            "**Testez sur la rage seule** pendant un mois, en relisant la liste avant chaque envoi.",
+            "**Mesurez** les rendez-vous pris, les numéros faux et les plaintes, puis étendez aux autres valences."
+          ],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Si les réponses et les appels vous débordent encore après cela, chiffrez le temps passé avec le [calculateur](/calculateur-roi-ia/) et relisez [les règles sur l'IA et les données personnelles](/blog/rgpd-ia-pme/) avant de choisir un outil.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Combien de temps avant l'échéance envoyer un rappel de vaccin ?",
+      "reponse": "Un mois laisse le temps de trouver un créneau. Pour la rage, partez plus tôt si un voyage est prévu : un rappel fait après l'expiration compte comme une primovaccination, avec au moins 21 jours d'attente avant de voyager [1]."
+    },
+    {
+      "question": "Faut-il l'accord du propriétaire pour lui envoyer un rappel par SMS ?",
+      "reponse": "La CNIL sépare les messages de service ou relationnels de la prospection, mais sa page ne parle pas des rappels de vaccins [4]. Informez le propriétaire dès la collecte du numéro, restez sans promotion et permettez-lui de refuser. En cas de doute, demandez à votre conseil."
+    },
+    {
+      "question": "Que faire si le rappel de vaccin du chien est en retard ?",
+      "reponse": "Proposer un rendez-vous rapide et laisser le vétérinaire décider. La conduite dépend de la valence, du vaccin utilisé et du retard. Pour la rage, un rappel fait après l'expiration compte comme une primovaccination si l'animal doit voyager [1]."
+    },
+    {
+      "question": "Un assistant automatique peut-il répondre aux questions sur les vaccins ?",
+      "reponse": "Il peut donner une date, un horaire ou un créneau. Il ne doit pas dire si un chien malade, une chienne gestante ou un animal ayant déjà réagi à une injection peut être vacciné. Ces questions vont à l'équipe soignante."
+    }
+  ],
+  "cta_titre": "Combien de rappels *en retard* dans votre logiciel ?",
+  "cta_texte": "Pendant un audit gratuit de 45 minutes, on regarde avec vous comment vos rappels partent aujourd'hui et si votre logiciel suffit. Sans engagement.",
+  "sources": [
+    {
+      "url": "https://europa.eu/youreurope/citizens/travel/carry/pets-and-other-animals/index_fr.htm",
+      "titre": "Voyager avec des animaux de compagnie et d'autres animaux dans l'UE",
+      "editeur": "L'Europe est à vous, Union européenne",
+      "extraits": [
+        {
+          "affirmation": "Le rappel antirabique se fait avant l'expiration.",
+          "citation": "Les doses de rappel doivent être administrées avant l’expiration de la vaccination précédente"
+        },
+        {
+          "affirmation": "Un rappel en retard compte comme une primovaccination.",
+          "citation": "Si ce n’est pas le cas, la vaccination suivante est considérée comme une primovaccination"
+        },
+        {
+          "affirmation": "Délai d'attente avant de voyager.",
+          "citation": "vous devez attendre au moins 21 jours avant de voyager avec lui"
+        }
+      ]
+    },
+    {
+      "url": "https://asv.fr.virbac.com/files/live/sites/virbac-b2b-fr/files/ressources/wsava-guidelines-2016-resume.pdf",
+      "titre": "Résumé des recommandations WSAVA 2016 pour la vaccination des chiens et des chats",
+      "editeur": "Virbac",
+      "extraits": [
+        {
+          "affirmation": "Valences essentielles : rappel possible tous les 3 ans.",
+          "citation": "peuvent être faites tous les 3 ans sous réserve d'une primo-vaccination complète et correcte"
+        },
+        {
+          "affirmation": "Leptospirose : rappel annuel.",
+          "citation": "Les rappels doivent être faits tous les ans"
+        }
+      ]
+    },
+    {
+      "url": "https://www.cochrane.org/fr/CD007458/rappels-envoyes-sur-le-telephone-portable-pour-se-presenter-aux-rendez-vous-de-soins-medicaux",
+      "titre": "Rappels envoyés sur le téléphone portable pour se présenter aux rendez-vous de soins médicaux",
+      "editeur": "Cochrane",
+      "extraits": [
+        {
+          "affirmation": "Les SMS améliorent la présence aux rendez-vous médicaux.",
+          "citation": "les rappels envoyés par SMS sur le téléphone portable amélioraient la fréquence de présentation"
+        }
+      ]
+    },
+    {
+      "url": "https://www.cnil.fr/fr/communication-electronique-quelles-regles",
+      "titre": "Communications par voie électronique aux prospects et clients : quelles règles respecter ?",
+      "editeur": "CNIL",
+      "extraits": [
+        {
+          "affirmation": "Messages liés à un service demandé.",
+          "citation": "nécessaires à la gestion ou l’exécution d’un contrat ou d’un service demandé par la personne"
+        },
+        {
+          "affirmation": "Consentement préalable pour la prospection.",
+          "citation": "repose, en principe, sur le recueil préalable du consentement"
+        },
+        {
+          "affirmation": "Exception pour les clients existants.",
+          "citation": "Une exception existe lorsque la personne est déjà cliente"
+        },
+        {
+          "affirmation": "Produits ou services similaires.",
+          "citation": "la prospection concerne des produits ou services similaires à ceux déjà achetés"
+        },
+        {
+          "affirmation": "Information et droit de refus du client existant.",
+          "citation": "la personne doit être informée de cette utilisation et mis en mesure de s’opposer facilement"
+        },
+        {
+          "affirmation": "À la collecte puis à chaque message.",
+          "citation": "au moment de la collecte et lors de chaque communication"
+        },
+        {
+          "affirmation": "Messages relationnels.",
+          "citation": "sans finalité promotionnelle directe, qui accompagnent l’utilisation d’un produit ou d’un service."
+        },
+        {
+          "affirmation": "Requalification en prospection.",
+          "citation": "il peut être requalifié en prospection commerciale et soumis aux règles correspondantes"
+        }
+      ]
+    }
+  ],
+  "publie_le": "2026-12-25"
+}

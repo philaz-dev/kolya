@@ -51,5 +51,19 @@
     "statut": "écarté",
     "raison": "Citation absente de https://boulangerie.org/wp-content/uploads/Guide_RSE_boulangerie-artisanale_web.pdf : « sous forme de panier anti-gaspi disponibles en magasin ».",
     "empreinte": "1653e671820b4ae3"
+  },
+  {
+    "date": "2026-12-25",
+    "sujet": "veterinaires|rappel vaccin chien clinique vétérinaire automatique",
+    "statut": "publié",
+    "slug": "rappel-vaccin-chien-clinique-veterinaire",
+    "empreinte": "0bac1c2fa69e993a"
+  },
+  {
+    "date": "2026-12-25",
+    "sujet": "boulangerie|réduire les invendus en boulangerie",
+    "statut": "publié",
+    "slug": "reduire-invendus-boulangerie-ruptures",
+    "empreinte": "1f369d2b348505d3"
   }
 ]
