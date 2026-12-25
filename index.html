@@ -36,6 +36,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500&display=swap" />
+<script>if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('anime');</script>
 <link rel="stylesheet" href="assets/kolya-carre.css?v=1" />
 </head>
 <body>
@@ -69,32 +70,77 @@
 
 <main id="contenu">
 
-<!-- ============== ACCUEIL ============== -->
-<section class="hero">
-  <div class="wrap">
-    <div>
-      <h1>
-        <span class="hero-kicker">Agence d'intégration IA pour PME, à Paris et partout en France.</span>
-        <span class="hero-ligne">Des solutions simples.</span>
-        <span class="hero-ligne">Des résultats concrets.</span>
-      </h1>
-      <p class="lede">Nous aidons les entreprises à gagner du temps, automatiser leurs opérations et augmenter leur chiffre d'affaires grâce à des outils intelligents.</p>
-      <div class="ctas">
-        <a href="audit-ia-gratuit/" class="btn btn-lime">Audit gratuit</a>
-        <a href="#services" class="btn btn-ghost">Découvrir nos solutions</a>
+<!-- ============== ACCUEIL : du désordre à l'ordre ============== -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="check" viewBox="0 0 16 16"><path d="M3 8.5L6.5 12L13 4.5" stroke="currentColor" stroke-width="2" fill="none"/></symbol>
+</svg>
+<section class="hero" id="accueil">
+  <div class="scene">
+    <div class="wrap scene-grille">
+      <div class="hero-texte">
+        <h1>
+          <span class="hero-kicker">Agence d'intégration IA pour PME, à Paris et partout en France.</span>
+          <span class="hero-ligne">Des solutions simples.</span>
+          <span class="hero-ligne">Des résultats concrets.</span>
+        </h1>
+        <p class="lede">Nous aidons les entreprises à gagner du temps, automatiser leurs opérations et augmenter leur chiffre d'affaires grâce à des outils intelligents.</p>
+        <div class="ctas">
+          <a href="audit-ia-gratuit/" class="btn btn-lime">Audit gratuit</a>
+          <a href="#services" class="btn btn-ghost">Découvrir nos solutions</a>
+        </div>
+        <p class="hero-note">45 minutes, sans engagement.</p>
       </div>
-      <p class="hero-note">45 minutes, sans engagement.</p>
+      <div class="mosaique">
+      <a class="carte photo grande" href="metiers/boulangerie/"><img src="assets/carre/boulangerie-grand.webp" width="1000" height="1000" fetchpriority="high" alt="Boulangère consultant ses commandes sur son téléphone" /></a>
+      <a class="carte photo p1" href="metiers/artisans/"><img src="assets/carre/artisans.webp" width="640" height="640" decoding="async" alt="Menuisier dans son atelier" /></a>
+      <a class="carte photo p2" href="metiers/restaurants/"><img src="assets/carre/restaurants.webp" width="640" height="640" decoding="async" alt="Restaurateur dans son bistrot" /></a>
+      <div class="carte tache t1">
+        <div class="avant" aria-hidden="true"><strong>Devis à relancer</strong><span>Mme Roche, il y a 12 jours</span><i></i></div>
+        <div class="apres"><strong>Devis relancé</strong><span>Mme Roche a répondu</span><i><svg viewBox="0 0 16 16" aria-hidden="true"><use href="#check"/></svg></i></div>
+      </div>
+      <div class="carte tache t2">
+        <div class="avant" aria-hidden="true"><strong>Appel manqué</strong><span>8 h 42, numéro inconnu</span><i></i></div>
+        <div class="apres"><strong>Client rappelé</strong><span>Rendez-vous pris mardi</span><i><svg viewBox="0 0 16 16" aria-hidden="true"><use href="#check"/></svg></i></div>
+      </div>
+      <div class="carte tache t3">
+        <div class="avant" aria-hidden="true"><strong>Facture à saisir</strong><span>Fournisseur, 3 pages</span><i></i></div>
+        <div class="apres"><strong>Facture saisie</strong><span>Classée et rapprochée</span><i><svg viewBox="0 0 16 16" aria-hidden="true"><use href="#check"/></svg></i></div>
+      </div>
+      <div class="carte tache t4">
+        <div class="avant" aria-hidden="true"><strong>Planning à refaire</strong><span>Deux absents demain</span><i></i></div>
+        <div class="apres"><strong>Planning à jour</strong><span>Équipe prévenue</span><i><svg viewBox="0 0 16 16" aria-hidden="true"><use href="#check"/></svg></i></div>
+      </div>
+      <div class="carte tache t5">
+        <div class="avant" aria-hidden="true"><strong>Mail sans réponse</strong><span>Reçu vendredi soir</span><i></i></div>
+        <div class="apres"><strong>Réponse envoyée</strong><span>En 2 minutes</span><i><svg viewBox="0 0 16 16" aria-hidden="true"><use href="#check"/></svg></i></div>
+      </div>
+      <div class="carte tache t6">
+        <div class="avant" aria-hidden="true"><strong>Rendez&#8209;vous à confirmer</strong><span>Jeudi, 14 h</span><i></i></div>
+        <div class="apres"><strong>Rendez&#8209;vous confirmé</strong><span>Rappel la veille</span><i><svg viewBox="0 0 16 16" aria-hidden="true"><use href="#check"/></svg></i></div>
+      </div>
+      <div class="carte tache t7">
+        <div class="avant" aria-hidden="true"><strong>Commande à noter</strong><span>Sur un coin de carnet</span><i></i></div>
+        <div class="apres"><strong>Commande notée</strong><span>Prête pour samedi</span><i><svg viewBox="0 0 16 16" aria-hidden="true"><use href="#check"/></svg></i></div>
+      </div>
+      <div class="carte tache t8">
+        <div class="avant" aria-hidden="true"><strong>Stock à vérifier</strong><span>Avant ce soir</span><i></i></div>
+        <div class="apres"><strong>Stock vérifié</strong><span>Rien ne manque</span><i><svg viewBox="0 0 16 16" aria-hidden="true"><use href="#check"/></svg></i></div>
+      </div>
+      <div class="carte tache t9">
+        <div class="avant" aria-hidden="true"><strong>Avis à demander</strong><span>Client ravi, jamais relancé</span><i></i></div>
+        <div class="apres"><strong>Avis demandé</strong><span>Message envoyé</span><i><svg viewBox="0 0 16 16" aria-hidden="true"><use href="#check"/></svg></i></div>
+      </div>
+      <div class="carte tache t10">
+        <div class="avant" aria-hidden="true"><strong>Relance à faire</strong><span>Facture de novembre</span><i></i></div>
+        <div class="apres"><strong>Relance faite</strong><span>Paiement reçu</span><i><svg viewBox="0 0 16 16" aria-hidden="true"><use href="#check"/></svg></i></div>
+      </div>
+      </div>
     </div>
-    <div class="mosaique">
-      <a href="metiers/boulangerie/"><img src="assets/carre/boulangerie-grand.webp" width="1000" height="1000" fetchpriority="high" alt="Boulangère consultant ses commandes sur son téléphone" /><span>Boulangerie</span></a>
-      <a href="metiers/artisans/"><img src="assets/carre/artisans.webp" width="640" height="640" decoding="async" alt="Menuisier dans son atelier" /><span>Artisans</span></a>
-      <a href="metiers/restaurants/"><img src="assets/carre/restaurants.webp" width="640" height="640" decoding="async" alt="Restaurateur dans son bistrot" /><span>Restaurants</span></a>
-      <a href="metiers/auto-ecole/"><img src="assets/carre/auto-ecole.webp" width="640" height="640" decoding="async" alt="Moniteur et élève en voiture" /><span>Auto-école</span></a>
-      <a href="metiers/marches/"><img src="assets/carre/marches.webp" width="640" height="640" decoding="async" alt="Commerçant sur son étal" /><span>Marchés</span></a>
-      <a href="metiers/institut-beaute/"><img src="assets/carre/institut-beaute.webp" width="640" height="640" decoding="async" alt="Gérante d'un institut de beauté" /><span>Institut de beauté</span></a>
-    </div>
+    <div class="ligne" aria-hidden="true"></div>
+    <p class="indice" aria-hidden="true">Faites défiler pour ranger</p>
   </div>
 </section>
+<script src="assets/desordre-ordre.js?v=1"></script>
 
 <!-- ============== PROBLÈME ============== -->
 <section id="probleme" class="bloc probleme">

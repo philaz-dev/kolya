@@ -96,31 +96,67 @@ h3 { font-size: clamp(21px, 1.7vw, 25px); line-height: 1.2; letter-spacing: -0.0
 }
 @media (max-width: 420px) { .btn-sm { padding: 0 14px; font-size: 14px; } }
 
-/* --- Accueil --- */
-.hero { padding-top: clamp(28px, 3.4vw, 48px); }
-.hero > .wrap { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.02fr); gap: clamp(32px, 5vw, 80px); align-items: center; }
-.hero-kicker { display: block; font: 500 17px/1.4 var(--courant); letter-spacing: 0; color: var(--texte); margin-bottom: 22px; }
+/* --- Accueil : du désordre à l'ordre ---
+   La mise en page ci-dessous est l'état final, rangé. Sans script ou avec
+   « réduire les animations », c'est ce qui s'affiche. assets/desordre-ordre.js
+   part du désordre et ramène chaque boîte ici. */
+.scene { position: relative; overflow: hidden; overflow: clip; }
+.scene-grille { display: grid; grid-template-columns: minmax(0, 1fr); gap: 40px; padding-top: 32px; padding-bottom: 24px; }
+.hero-kicker { display: block; font: 500 17px/1.4 var(--courant); letter-spacing: 0; color: var(--texte); margin-bottom: 20px; }
 .hero-ligne { display: block; }
-.hero h1 { font-size: clamp(40px, 5vw, 76px); line-height: 1.02; letter-spacing: -0.04em; }
-.hero .lede { font-size: clamp(17px, 1.35vw, 20px); max-width: 32em; margin-top: 28px; }
-.ctas { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 36px; }
-.hero-note { font-size: 15px; margin-top: 18px; }
+.hero h1 { font-size: clamp(33px, 9.2vw, 60px); line-height: 1.05; letter-spacing: -0.04em; }
+.hero .lede { font-size: clamp(17px, 1.3vw, 20px); max-width: 30em; margin-top: 26px; }
+.ctas { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
+.hero-note { font-size: 15px; margin-top: 16px; }
+@media (max-width: 560px) { .ctas .btn { flex: 1 1 100%; } }
 
-/* La mosaïque : des carrés, un par métier, chacun mène à sa page. */
-.mosaique { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
-.mosaique a { position: relative; aspect-ratio: 1; overflow: hidden; }
-.mosaique a:first-child { grid-column: span 2; grid-row: span 2; }
-.mosaique img { width: 100%; height: 100%; object-fit: cover; }
-.mosaique span {
-  position: absolute; left: 0; bottom: 0; padding: 7px 12px;
-  background: var(--blanc); color: var(--encre); font-size: 14px; font-weight: 500; line-height: 1.3;
+.mosaique { position: relative; display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; width: 100%; max-width: 620px; }
+.carte { position: relative; aspect-ratio: 1; background: var(--blanc); container-type: inline-size; }
+.photo img { width: 100%; height: 100%; object-fit: cover; }
+.photo:focus-visible { z-index: 5; }
+.tache::after { content: ""; position: absolute; inset: 0; border: 1px solid var(--trait); pointer-events: none; }
+.avant, .apres { position: absolute; inset: 0; display: flex; flex-direction: column; padding: 9cqw; background: var(--blanc); }
+.avant { clip-path: inset(0 0 0 var(--passe, 100%)); }
+.apres { clip-path: inset(0 calc(100% - var(--passe, 100%)) 0 0); }
+.tache strong { font: 500 clamp(13px, 12.2cqw, 24px)/1.15 var(--titres); letter-spacing: -0.015em; color: var(--encre); }
+.tache span { font-size: clamp(12px, 7.6cqw, 15px); line-height: 1.35; margin-top: 4cqw; }
+.tache i { width: 16cqw; min-width: 18px; aspect-ratio: 1; margin-top: auto; border: 1.5px solid #8A8A84; display: grid; place-items: center; }
+.apres i { background: var(--citron); border-color: var(--citron); color: var(--encre); }
+.apres svg { width: 66%; }
+@container (max-width: 145px) { .tache span { display: none; } }
+
+.grande { grid-area: 1 / 1 / 3 / 3; }
+.t1 { grid-area: 1 / 3; } .t2 { grid-area: 2 / 3; }
+.p1 { grid-area: 3 / 1; } .t3 { grid-area: 3 / 2; } .t4 { grid-area: 3 / 3; }
+.t5 { grid-area: 4 / 1; } .t6 { grid-area: 4 / 2; } .p2 { grid-area: 4 / 3; }
+.t7, .t8, .t9, .t10 { display: none; }
+
+.ligne { position: absolute; left: 0; width: 4px; background: var(--encre); opacity: 0; pointer-events: none; z-index: 40; }
+.ligne::before { content: ""; position: absolute; top: 0; bottom: 0; right: 100%; width: 110px; background: linear-gradient(90deg, rgba(197,245,72,0), rgba(197,245,72,.6)); }
+.indice { display: none; }
+
+@media (min-width: 981px) {
+  .scene-grille { grid-template-columns: minmax(0, 1fr) auto; gap: clamp(28px, 3.6vw, 64px); align-items: center; min-height: calc(100vh - var(--nav)); min-height: calc(100svh - var(--nav)); padding-block: 32px; }
+  .hero h1 { font-size: clamp(36px, 3.75vw, 54px); white-space: nowrap; }
+  .hero-kicker { white-space: normal; }
+  .mosaique {
+    grid-template-columns: repeat(4, 1fr); gap: 8px; max-width: none;
+    width: max(420px, min(50vw, 740px, calc(100vh - var(--nav) - 64px)));
+  }
+  .grande { grid-area: 2 / 2 / 4 / 4; }
+  .p1 { grid-area: 1 / 1; } .t1 { grid-area: 1 / 2; } .t2 { grid-area: 1 / 3; } .t3 { grid-area: 1 / 4; }
+  .t4 { grid-area: 2 / 1; } .t5 { grid-area: 2 / 4; } .t6 { grid-area: 3 / 1; } .t7 { grid-area: 3 / 4; }
+  .t8 { grid-area: 4 / 1; } .t9 { grid-area: 4 / 2; } .t10 { grid-area: 4 / 3; } .p2 { grid-area: 4 / 4; }
+  .t7, .t8, .t9, .t10 { display: block; }
 }
-.mosaique a:hover span, .mosaique a:focus-visible span { background: var(--citron); }
-@media (max-width: 980px) { .hero > .wrap { grid-template-columns: minmax(0, 1fr); } }
-@media (max-width: 560px) {
-  .ctas .btn { flex: 1 1 100%; }
-  .mosaique { gap: 5px; }
-  .mosaique span { font-size: 11px; padding: 4px 6px; white-space: nowrap; }
+/* La page se fige pendant le rangement (écrans assez grands seulement). */
+@media (min-width: 981px) and (min-height: 620px) {
+  .anime .hero { height: 320vh; }
+  .anime .scene { position: sticky; top: var(--nav); height: calc(100vh - var(--nav)); height: calc(100svh - var(--nav)); }
+  .anime .indice {
+    display: block; position: absolute; left: 50%; bottom: 20px; transform: translateX(-50%); z-index: 30;
+    background: var(--blanc); color: var(--encre); padding: 6px 14px; font-size: 15px; font-weight: 500;
+  }
 }
 
 /* --- Problème --- */
