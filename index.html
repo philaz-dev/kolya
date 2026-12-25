@@ -31,889 +31,406 @@
 <!-- ProfessionalService (local SEO signal) -->
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Kolya · Agence d'intégration IA","url":"https://www.kolya.fr","image":"https://www.kolya.fr/assets/hero-photo.jpg","priceRange":"€€","serviceType":"Intégration de solutions d'intelligence artificielle pour PME et TPE","areaServed":[{"@type":"Country","name":"France"},{"@type":"AdministrativeArea","name":"Paris"}],"description":"Agence d'intégration IA pour PME à Paris et partout en France. Audit gratuit 45 minutes.","provider":{"@type":"Organization","name":"Kolya","url":"https://www.kolya.fr","logo":"https://www.kolya.fr/assets/kolya-logo.png"}}</script>
 
-<!-- Preload the LCP hero image so the browser starts fetching it in parallel -->
-<link rel="preload" as="image" href="assets/hero-photo.jpg" fetchpriority="high" />
+<link rel="preload" as="image" href="assets/carre/boulangerie-grand.webp" type="image/webp" fetchpriority="high" />
 
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<!-- Non-blocking font load: preload as style, swap to stylesheet when ready -->
-<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;1,300;1,400&family=Plus+Jakarta+Sans:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap" onload="this.onload=null;this.rel='stylesheet'" />
-<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;1,300;1,400&family=Plus+Jakarta+Sans:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap" /></noscript>
-
-<!-- Critical CSS inline (above-the-fold: nav + hero) — full sheet loads async below -->
-<style>
-:root{--bg:#fff;--soft:#F5F4EF;--ink:#0E0E0C;--ink-2:#1A1A18;--muted:#6B6B66;--accent:#C5F548;--accent-deep:#1F2D0A;--ease:cubic-bezier(.32,.72,0,1);--ease-out:cubic-bezier(.16,1,.3,1);--dur:700ms;--dur-fast:380ms}
-*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--ink);font-family:'Plus Jakarta Sans',system-ui,sans-serif;font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
-img,svg{display:block;max-width:100%}
-a{color:inherit;text-decoration:none}
-.skip-link{position:absolute;left:-9999px}
-.wrap{width:100%;max-width:1320px;margin:0 auto;padding:0 32px}
-@media (max-width:720px){.wrap{padding:0 20px}}
-.h-display{font-family:'IBM Plex Sans',sans-serif;font-weight:400;letter-spacing:-.04em;line-height:.92;}
-.mono{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.04em;text-transform:uppercase}
-.eyebrow{display:inline-flex;align-items:center;gap:8px;padding:7px 14px;border-radius:999px;background:rgba(14,14,12,.04);box-shadow:inset 0 0 0 1px rgba(14,14,12,.06);font-family:'JetBrains Mono',monospace;font-size:10px;font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:var(--muted)}
-.eyebrow .dot{width:5px;height:5px;border-radius:50%;background:var(--accent);display:inline-block;animation:pulse-dot 1.6s ease-in-out infinite}
-@keyframes pulse-dot{0%,100%{opacity:.4}50%{opacity:1}}
-.btn{display:inline-flex;align-items:center;gap:12px;padding:6px 6px 6px 22px;border-radius:999px;font-family:inherit;font-weight:500;font-size:14px;cursor:pointer;user-select:none;white-space:nowrap;transition:transform var(--dur-fast) var(--ease),background var(--dur-fast) var(--ease),color var(--dur-fast) var(--ease),box-shadow var(--dur-fast) var(--ease)}
-.btn .btn-icon{width:36px;height:36px;border-radius:999px;display:inline-flex;align-items:center;justify-content:center;transition:transform var(--dur-fast) var(--ease),background var(--dur-fast) var(--ease)}
-.btn .btn-icon svg{width:12px;height:12px}
-.btn-lime{background:var(--accent);color:var(--ink)}
-.btn-lime .btn-icon{background:rgba(14,14,12,.10)}
-.btn-ghost{background:rgba(255,255,255,.6);color:var(--ink);box-shadow:inset 0 0 0 1px rgba(14,14,12,.10);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
-.btn-ghost .btn-icon{background:rgba(14,14,12,.06)}
-.btn-sm{padding:5px 5px 5px 16px;font-size:13px;gap:10px}
-.btn-sm .btn-icon{width:30px;height:30px}
-.btn-sm .btn-icon svg{width:11px;height:11px}
-.reveal{opacity:0;transform:translate3d(0,36px,0);filter:blur(10px);transition:opacity 1100ms var(--ease-out),transform 1100ms var(--ease-out),filter 900ms var(--ease-out);will-change:transform,opacity,filter}
-.reveal.in{opacity:1;transform:translate3d(0,0,0);filter:blur(0)}
-.nav{position:fixed;top:0;left:0;right:0;z-index:50;padding:18px 20px;pointer-events:none;transition:padding var(--dur) var(--ease)}
-.nav-inner{pointer-events:auto;max-width:1280px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:8px 8px 8px 22px;background:rgba(255,255,255,.62);backdrop-filter:blur(28px) saturate(180%);-webkit-backdrop-filter:blur(28px) saturate(180%);border-radius:999px;box-shadow:inset 0 1px 0 rgba(255,255,255,.7),inset 0 0 0 1px rgba(14,14,12,.06),0 14px 40px -16px rgba(14,14,12,.18)}
-.brand{display:flex;align-items:center;gap:10px}
-.brand img{height:56px;width:auto;object-fit:contain}
-.nav-min{display:flex;gap:2px;padding:4px;background:rgba(14,14,12,.04);box-shadow:inset 0 0 0 1px rgba(14,14,12,.05);border-radius:999px}
-.nav-min a{padding:8px 16px;font-size:13px;font-weight:500;color:var(--ink-2);border-radius:999px}
-@media (max-width:980px){.nav-min{display:none}}
-@media (max-width:540px){.nav-cta .btn-label{display:none}.nav-cta{padding:4px}}
-.hero{position:relative;min-height:100vh;min-height:100dvh;padding:140px 0 96px;display:flex;flex-direction:column;justify-content:center;overflow:hidden}
-.hero-bg-img{position:absolute;inset:0;z-index:0;width:100%;height:100%;object-fit:cover;object-position:center right;display:block}
-.hero-overlay{position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(255,255,255,.96) 0%,rgba(255,255,255,.82) 32%,rgba(255,255,255,.42) 60%,rgba(255,255,255,.05) 100%),linear-gradient(180deg,rgba(255,255,255,.18) 0%,transparent 28%,rgba(255,255,255,.55) 100%)}
-.hero>.wrap{position:relative;z-index:2}
-@media (max-width:900px){.hero-bg-img{object-position:center}.hero-overlay{background:linear-gradient(180deg,rgba(255,255,255,.55) 0%,rgba(255,255,255,.88) 50%,rgba(255,255,255,.98) 80%,white 100%)}}
-.hero-meta{display:flex;justify-content:space-between;align-items:center;margin-bottom:64px;color:var(--muted)}
-.hero-eyebrow{margin-bottom:32px}
-.hero-title{font-size:clamp(32px,4.5vw,72px);color:var(--ink);line-height:1.05}
-.hero-title em{font-style:italic;font-weight:300;color:var(--ink);}
-.hero-title .hero-kicker{display:block;font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin-bottom:24px;font-variation-settings:normal}
-.hero-bot{margin-top:64px;max-width:640px}
-.hero-bot p.lede{font-size:clamp(18px,1.4vw,21px);line-height:1.5;color:var(--ink-2);max-width:540px}
-.hero-bot .ctas{display:flex;gap:12px;margin-top:36px;flex-wrap:wrap}
-</style>
-<link rel="preload" as="style" href="assets/kolya.css?v=9" onload="this.onload=null;this.rel='stylesheet'" />
-<noscript><link rel="stylesheet" href="assets/kolya.css?v=9" /></noscript>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500&display=swap" />
+<link rel="stylesheet" href="assets/kolya-carre.css?v=1" />
 </head>
 <body>
 
-<a href="#contact" class="skip-link">Aller au contenu</a>
+<a href="#contenu" class="skip-link">Aller au contenu</a>
 
-<!-- Reusable icons -->
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <symbol id="arr" viewBox="0 0 14 14">
-    <path d="M2 12L12 2M12 2H5M12 2V9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" fill="none"/>
-  </symbol>
-  <symbol id="check" viewBox="0 0 16 16">
-    <path d="M3 8.5L6.5 12L13 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-  </symbol>
-</svg>
-
-<!-- ============== FLOATING ISLAND NAV ============== -->
-<nav class="nav" id="nav">
-  <div class="nav-inner">
+<!-- ============== NAVIGATION ============== -->
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
     <a href="./" class="brand" aria-label="Retour à l'accueil">
       <img src="assets/kolya-logo.png" width="800" height="273" alt="Kolya · Agence d'intégration IA" />
     </a>
-    <div class="nav-min">
-      <a href="./">Accueil</a>
+    <nav class="nav-min" aria-label="Navigation principale">
       <a href="#services">Services</a>
       <a href="#cas">Cas d'usage</a>
       <a href="#methode">Méthode</a>
       <a href="blog/">Blog</a>
-    </div>
-    <a href="audit-ia-gratuit/" class="btn btn-lime btn-sm nav-cta" aria-label="Réserver l'audit IA gratuit">
-      <span class="btn-label">Audit gratuit</span>
-      <span class="btn-icon" aria-hidden="true"><svg><use href="#arr"/></svg></span>
-    </a>
+    </nav>
+    <a href="audit-ia-gratuit/" class="btn btn-lime btn-sm">Audit gratuit</a>
+    <details class="menu" id="menu">
+      <summary class="btn btn-ghost btn-sm">Menu</summary>
+      <nav class="menu-liens" aria-label="Menu mobile">
+      <a href="#services">Services</a>
+      <a href="#cas">Cas d'usage</a>
+      <a href="#methode">Méthode</a>
+      <a href="blog/">Blog</a>
+      </nav>
+    </details>
   </div>
-</nav>
+</header>
 
-<!-- ============== HERO ============== -->
+<main id="contenu">
+
+<!-- ============== ACCUEIL ============== -->
 <section class="hero">
-  <img src="assets/hero-photo.jpg" class="hero-bg-img" width="1200" height="669" fetchpriority="high" decoding="async" alt="Dirigeant interagissant avec une interface IA dans un bureau lumineux" />
-  <div class="hero-overlay"></div>
   <div class="wrap">
-    <div class="hero-meta">
-      <span class="eyebrow"><span class="dot"></span>Audit gratuit, sans engagement</span>
-      <span class="mono hero-meta-num">[01/09]</span>
-    </div>
-
-    <div class="reveal">
-      <div class="hero-eyebrow eyebrow">Kolya · Agence IA · Paris &amp; France</div>
-      <h1 class="h-display hero-title">
-        <span class="hero-kicker">Agence d'intégration IA pour PME.</span>
-        <span style="display:block">Des solutions <em>simples.</em></span>
-        <span style="display:block">Des résultats <em>concrets.</em></span>
+    <div>
+      <h1>
+        <span class="hero-kicker">Agence d'intégration IA pour PME, à Paris et partout en France.</span>
+        <span class="hero-ligne">Des solutions simples.</span>
+        <span class="hero-ligne">Des résultats concrets.</span>
       </h1>
-    </div>
-
-    <div class="reveal hero-bot" data-delay="120">
-      <p class="lede">
-        Nous aidons les entreprises à gagner du temps, automatiser
-        leurs opérations et augmenter leur chiffre d'affaires
-        grâce à des outils intelligents.
-      </p>
+      <p class="lede">Nous aidons les entreprises à gagner du temps, automatiser leurs opérations et augmenter leur chiffre d'affaires grâce à des outils intelligents.</p>
       <div class="ctas">
-        <a href="audit-ia-gratuit/" class="btn btn-lime">
-          <span>Audit gratuit</span>
-          <span class="btn-icon"><svg><use href="#arr"/></svg></span>
-        </a>
-        <a href="#services" class="btn btn-ghost">
-          <span>Découvrir nos solutions</span>
-          <span class="btn-icon"><svg><use href="#arr"/></svg></span>
-        </a>
+        <a href="audit-ia-gratuit/" class="btn btn-lime">Audit gratuit</a>
+        <a href="#services" class="btn btn-ghost">Découvrir nos solutions</a>
       </div>
+      <p class="hero-note">45 minutes, sans engagement.</p>
+    </div>
+    <div class="mosaique">
+      <a href="metiers/boulangerie/"><img src="assets/carre/boulangerie-grand.webp" width="1000" height="1000" fetchpriority="high" alt="Boulangère consultant ses commandes sur son téléphone" /><span>Boulangerie</span></a>
+      <a href="metiers/artisans/"><img src="assets/carre/artisans.webp" width="640" height="640" decoding="async" alt="Menuisier dans son atelier" /><span>Artisans</span></a>
+      <a href="metiers/restaurants/"><img src="assets/carre/restaurants.webp" width="640" height="640" decoding="async" alt="Restaurateur dans son bistrot" /><span>Restaurants</span></a>
+      <a href="metiers/auto-ecole/"><img src="assets/carre/auto-ecole.webp" width="640" height="640" decoding="async" alt="Moniteur et élève en voiture" /><span>Auto-école</span></a>
+      <a href="metiers/marches/"><img src="assets/carre/marches.webp" width="640" height="640" decoding="async" alt="Commerçant sur son étal" /><span>Marchés</span></a>
+      <a href="metiers/institut-beaute/"><img src="assets/carre/institut-beaute.webp" width="640" height="640" decoding="async" alt="Gérante d'un institut de beauté" /><span>Institut de beauté</span></a>
     </div>
   </div>
 </section>
 
-<!-- ============== PROBLEME ============== -->
-<section id="probleme" class="probleme">
-  <div class="wrap">
-    <div class="reveal">
-      <div class="sec-head">
-        <div>
-          <span class="eyebrow">[02] · Problème</span>
-        </div>
-        <div>
-          <h2>
-            Les entreprises perdent<br/>
-            <em>du temps</em> et des opportunités.
-          </h2>
-        </div>
+<!-- ============== PROBLÈME ============== -->
+<section id="probleme" class="bloc probleme">
+  <div class="wrap deux-col">
+    <h2 class="fixe">Les entreprises perdent du temps et des opportunités.</h2>
+    <div>
+      <div class="pain">
+        <h3>Tâches répétitives qui mangent les journées</h3>
+        <p>Saisies, relances, exports, copier-coller. Du temps qui ne sert ni vos clients, ni votre marge.</p>
       </div>
-    </div>
-
-    <div class="reveal" data-delay="120">
-      <div class="pain-list">
-        <div class="pain">
-          <div class="num">01</div>
-          <div class="text">Tâches répétitives qui mangent les journées
-            <small>Saisies, relances, exports, copier-coller. Du temps qui ne sert ni vos clients, ni votre marge.</small>
-          </div>
-          <div class="arrcircle"><svg width="14" height="14"><use href="#arr"/></svg></div>
-        </div>
-        <div class="pain">
-          <div class="num">02</div>
-          <div class="text">Manque d'organisation et d'information
-            <small>Données éparpillées, process oraux, dépendance aux personnes-clés.</small>
-          </div>
-          <div class="arrcircle"><svg width="14" height="14"><use href="#arr"/></svg></div>
-        </div>
-        <div class="pain">
-          <div class="num">03</div>
-          <div class="text">Perte de clients par défaut de suivi
-            <small>Pas de relance, pas de rappel, pas de réponse. Et le client passe ailleurs.</small>
-          </div>
-          <div class="arrcircle"><svg width="14" height="14"><use href="#arr"/></svg></div>
-        </div>
-        <div class="pain">
-          <div class="num">04</div>
-          <div class="text">Outils inefficaces, mal connectés
-            <small>Trop de logiciels, peu de valeur. Personne ne sait quoi utiliser pour quoi.</small>
-          </div>
-          <div class="arrcircle"><svg width="14" height="14"><use href="#arr"/></svg></div>
-        </div>
+      <div class="pain">
+        <h3>Manque d'organisation et d'information</h3>
+        <p>Données éparpillées, process oraux, dépendance aux personnes-clés.</p>
+      </div>
+      <div class="pain">
+        <h3>Perte de clients par défaut de suivi</h3>
+        <p>Pas de relance, pas de rappel, pas de réponse. Et le client passe ailleurs.</p>
+      </div>
+      <div class="pain">
+        <h3>Outils inefficaces, mal connectés</h3>
+        <p>Trop de logiciels, peu de valeur. Personne ne sait quoi utiliser pour quoi.</p>
       </div>
     </div>
   </div>
 </section>
 
 <!-- ============== SOLUTION ============== -->
-<section class="solution">
-  <div class="wrap">
-    <div class="reveal">
-      <div class="inner">
-        <div class="accent-mark">
-          <svg viewBox="0 0 16 16"><use href="#check"/></svg>
-        </div>
-        <span class="eyebrow label">[03] · Solution</span>
-        <h2 class="h-display">
-          Une approche simple<br/>
-          <em>et efficace.</em>
-        </h2>
-        <p>
-          Chez KOLYA, nous créons des solutions IA concrètes,
-          adaptées à votre métier. Pas une démo technique,
-          un outil qui sert tous les jours.
-        </p>
-      </div>
+<section class="bloc solution">
+  <div class="wrap deux-col">
+    <img src="assets/carre/veterinaires-grand.webp" width="1000" height="1000" loading="lazy" decoding="async" alt="Vétérinaire examinant un chiot dans sa clinique" />
+    <div>
+      <h2>Une approche simple et efficace.</h2>
+      <p>Chez Kolya, nous créons des solutions IA concrètes, adaptées à votre métier. Pas une démo technique, un outil qui sert tous les jours.</p>
     </div>
   </div>
 </section>
 
 <!-- ============== SERVICES ============== -->
-<section id="services" class="services">
+<section id="services" class="bloc services">
   <div class="wrap">
-    <div class="reveal">
-      <div class="sec-head">
-        <div>
-          <span class="eyebrow">[04] · Services</span>
-        </div>
-        <div>
-          <h2>
-            Quatre leviers,<br/>
-            <em>une seule promesse&nbsp;:</em><br/>
-            produire des résultats.
-          </h2>
-        </div>
-      </div>
-    </div>
-
-    <div class="srv-grid">
-      <div class="reveal" data-delay="0">
-        <article class="srv-card shell">
-          <div class="srv-core core">
-            <div class="srv-illu">
-              <img src="assets/illu-developpement.jpg" width="1280" height="1280" loading="lazy" decoding="async" alt="Développement IA sur mesure" />
-            </div>
-            <div class="srv-body">
-              <div class="top">
-                <span class="num">01</span>
-                <span class="arrcircle"><svg width="14" height="14"><use href="#arr"/></svg></span>
-              </div>
-              <h3>Automatisation intelligente</h3>
-              <p>On identifie les tâches qui se répètent et on les fait tourner toutes seules, sans casser votre façon de travailler.</p>
-              <div class="tags">
-                <span class="tag">Workflows</span>
-                <span class="tag">Intégrations</span>
-                <span class="tag">Sans code</span>
-              </div>
-            </div>
-          </div>
-        </article>
-      </div>
-
-      <div class="reveal" data-delay="80">
-        <article class="srv-card shell">
-          <div class="srv-core core">
-            <div class="srv-illu">
-              <img src="assets/illu-integration.jpg" width="1280" height="1280" loading="lazy" decoding="async" alt="Intégration et déploiement IA" />
-            </div>
-            <div class="srv-body">
-              <div class="top">
-                <span class="num">02</span>
-                <span class="arrcircle"><svg width="14" height="14"><use href="#arr"/></svg></span>
-              </div>
-              <h3>Optimisation des opérations</h3>
-              <p>On fluidifie vos process : commandes, planning, devis, suivi. Moins d'erreurs, moins de friction, plus de marge.</p>
-              <div class="tags">
-                <span class="tag">Process</span>
-                <span class="tag">Tableaux de bord</span>
-                <span class="tag">Reporting</span>
-              </div>
-            </div>
-          </div>
-        </article>
-      </div>
-
-      <div class="reveal" data-delay="160">
-        <article class="srv-card shell">
-          <div class="srv-core core">
-            <div class="srv-illu">
-              <img src="assets/illu-formation.jpg" width="1280" height="1280" loading="lazy" decoding="async" alt="Formation et accompagnement IA" />
-            </div>
-            <div class="srv-body">
-              <div class="top">
-                <span class="num">03</span>
-                <span class="arrcircle"><svg width="14" height="14"><use href="#arr"/></svg></span>
-              </div>
-              <h3>Relation client automatisée</h3>
-              <p>Réponses instantanées, relances ciblées, suivi personnalisé. Un service client qui ne dort jamais et ne lâche personne.</p>
-              <div class="tags">
-                <span class="tag">Chatbot</span>
-                <span class="tag">SMS / email</span>
-                <span class="tag">CRM</span>
-              </div>
-            </div>
-          </div>
-        </article>
-      </div>
-
-      <div class="reveal" data-delay="240">
-        <article class="srv-card shell">
-          <div class="srv-core core">
-            <div class="srv-illu">
-              <img src="assets/illu-strategie.jpg" width="1280" height="1280" loading="lazy" decoding="async" alt="Stratégie IA pour la croissance" />
-            </div>
-            <div class="srv-body">
-              <div class="top">
-                <span class="num">04</span>
-                <span class="arrcircle"><svg width="14" height="14"><use href="#arr"/></svg></span>
-              </div>
-              <h3>Croissance &amp; performance</h3>
-              <p>On branche l'IA sur vos leviers commerciaux : acquisition, conversion, fidélisation. Pour ouvrir des points de marge.</p>
-              <div class="tags">
-                <span class="tag">Acquisition</span>
-                <span class="tag">Conversion</span>
-                <span class="tag">Fidélisation</span>
-              </div>
-            </div>
-          </div>
-        </article>
-      </div>
+    <h2 class="bloc-tete">Quatre leviers, une seule promesse&nbsp;: produire des résultats.</h2>
+    <div class="cases">
+      <article class="srv">
+        <h3>Automatisation intelligente</h3>
+        <p>On identifie les tâches qui se répètent et on les fait tourner toutes seules, sans casser votre façon de travailler.</p>
+        <ul><li>Workflows</li><li>Intégrations</li><li>Sans code</li></ul>
+      </article>
+      <article class="srv">
+        <h3>Optimisation des opérations</h3>
+        <p>On fluidifie vos process : commandes, planning, devis, suivi. Moins d'erreurs, moins de friction, plus de marge.</p>
+        <ul><li>Process</li><li>Tableaux de bord</li><li>Reporting</li></ul>
+      </article>
+      <article class="srv">
+        <h3>Relation client automatisée</h3>
+        <p>Réponses instantanées, relances ciblées, suivi personnalisé. Un service client qui ne dort jamais et ne lâche personne.</p>
+        <ul><li>Chatbot</li><li>SMS / email</li><li>CRM</li></ul>
+      </article>
+      <article class="srv">
+        <h3>Croissance &amp; performance</h3>
+        <p>On branche l'IA sur vos leviers commerciaux : acquisition, conversion, fidélisation. Pour ouvrir des points de marge.</p>
+        <ul><li>Acquisition</li><li>Conversion</li><li>Fidélisation</li></ul>
+      </article>
     </div>
   </div>
 </section>
 
 <!-- ============== CAS D'USAGE ============== -->
-<section id="cas" class="cases">
+<section id="cas" class="bloc metiers">
   <div class="wrap">
-    <div class="reveal">
-      <div class="sec-head">
-        <div>
-          <span class="eyebrow">[05] · Cas d'usage</span>
+    <h2 class="bloc-tete">Concret, par métier.</h2>
+    <div class="cases">
+      <a href="metiers/marches/" class="cas">
+        <div class="cas-photo"><img src="assets/carre/marches.webp" width="640" height="640" loading="lazy" decoding="async" alt="Gestion de file d'attente" /></div>
+        <div class="cas-texte">
+          <span class="cas-metier">Marchés</span>
+          <h3>Gestion de file d'attente</h3>
+          <p>Annonce des passages, prise de commande à l'avance, équilibrage du flux. Moins d'attente, plus de ventes.</p>
         </div>
-        <div>
-          <h2>
-            Concret,<br/>
-            <em>par métier.</em>
-          </h2>
+      </a>
+      <a href="metiers/salles-de-sport/" class="cas">
+        <div class="cas-photo"><img src="assets/carre/salles-de-sport.webp" width="640" height="640" loading="lazy" decoding="async" alt="Relance clients inactifs" /></div>
+        <div class="cas-texte">
+          <span class="cas-metier">Salles de sport</span>
+          <h3>Relance clients inactifs</h3>
+          <p>Détection des abonnés qui décrochent et message personnalisé au bon moment. Le churn baisse, la rétention monte.</p>
         </div>
-      </div>
-    </div>
-
-    <div class="case-grid">
-      <div class="reveal" data-delay="0">
-        <a href="metiers/marches/" class="case-link" aria-label="Lire la page complète : Gestion de file d'attente sur les marchés">
-          <article class="case-card shell tight">
-            <div class="core tight">
-              <div class="case-img-wrap">
-                <img class="case-img" src="assets/case-marches.jpg" width="660" height="660" loading="lazy" decoding="async" alt="Gestion de file d'attente" />
-              </div>
-              <div class="case-body">
-                <div class="sector mono">Marchés</div>
-                <h3>Gestion de file d'attente</h3>
-                <p>Annonce des passages, prise de commande à l'avance, équilibrage du flux. Moins d'attente, plus de ventes.</p>
-              </div>
-            </div>
-          </article>
-        </a>
-      </div>
-      <div class="reveal" data-delay="80">
-        <a href="metiers/salles-de-sport/" class="case-link" aria-label="Lire la page complète : Relance des abonnés inactifs en salle de sport">
-          <article class="case-card shell tight">
-            <div class="core tight">
-              <div class="case-img-wrap">
-                <img class="case-img" src="assets/case-salles-sport.jpg" width="660" height="660" loading="lazy" decoding="async" alt="Relance clients inactifs" />
-              </div>
-              <div class="case-body">
-                <div class="sector mono">Salles de sport</div>
-                <h3>Relance clients inactifs</h3>
-                <p>Détection des abonnés qui décrochent et message personnalisé au bon moment. Le churn baisse, la rétention monte.</p>
-              </div>
-            </div>
-          </article>
-        </a>
-      </div>
-      <div class="reveal" data-delay="160">
-        <a href="metiers/artisans/" class="case-link" aria-label="Lire la page complète : Devis automatique pour artisans">
-          <article class="case-card shell tight">
-            <div class="core tight">
-              <div class="case-img-wrap">
-                <img class="case-img" src="assets/case-artisans.jpg" width="660" height="660" loading="lazy" decoding="async" alt="Devis automatique" />
-              </div>
-              <div class="case-body">
-                <div class="sector mono">Artisans</div>
-                <h3>Devis automatique</h3>
-                <p>Le client décrit son projet, le devis se génère en minutes, adapté à votre catalogue, votre marge, votre style.</p>
-              </div>
-            </div>
-          </article>
-        </a>
-      </div>
-      <div class="reveal" data-delay="240">
-        <a href="metiers/restaurants/" class="case-link" aria-label="Lire la page complète : Gestion des réservations restaurant">
-          <article class="case-card shell tight">
-            <div class="core tight">
-              <div class="case-img-wrap">
-                <img class="case-img" src="assets/case-restaurants.jpg" width="660" height="660" loading="lazy" decoding="async" alt="Gestion des réservations" />
-              </div>
-              <div class="case-body">
-                <div class="sector mono">Restaurants</div>
-                <h3>Gestion réservations</h3>
-                <p>Confirmation, rappel, no-show géré, table optimisée. Un assistant qui parle à vos clients et remplit la salle.</p>
-              </div>
-            </div>
-          </article>
-        </a>
-      </div>
-      <div class="reveal" data-delay="0">
-        <a href="metiers/sav/" class="case-link" aria-label="Lire la page complète : Service après-vente automatisé">
-          <article class="case-card shell tight">
-            <div class="core tight">
-              <div class="case-img-wrap">
-                <img class="case-img" src="assets/case-sav.jpg" width="660" height="660" loading="lazy" decoding="async" alt="Service après-vente automatisé" />
-              </div>
-              <div class="case-body">
-                <div class="sector mono">SAV</div>
-                <h3>Service après-vente automatisé</h3>
-                <p>Tickets triés, première réponse en quelques secondes, suivi du statut côté client. Personne n'attend, personne n'est oublié.</p>
-              </div>
-            </div>
-          </article>
-        </a>
-      </div>
-      <div class="reveal" data-delay="80">
-        <a href="metiers/finance/" class="case-link" aria-label="Lire la page complète : Suivi financier en temps réel">
-          <article class="case-card shell tight">
-            <div class="core tight">
-              <div class="case-img-wrap">
-                <img class="case-img" src="assets/case-finance.jpg" width="660" height="660" loading="lazy" decoding="async" alt="Suivi financier automatisé" />
-              </div>
-              <div class="case-body">
-                <div class="sector mono">Finance</div>
-                <h3>Suivi financier en temps réel</h3>
-                <p>Factures éditées, relances envoyées, tableau de bord à jour. Vous voyez votre trésorerie d'un coup d'œil, sans Excel.</p>
-              </div>
-            </div>
-          </article>
-        </a>
-      </div>
-      <div class="reveal" data-delay="160">
-        <a href="metiers/commercial/" class="case-link" aria-label="Lire la page complète : Prospection ciblée commerciale">
-          <article class="case-card shell tight">
-            <div class="core tight">
-              <div class="case-img-wrap">
-                <img class="case-img" src="assets/case-prospection.jpg" width="660" height="660" loading="lazy" decoding="async" alt="Outils de prospection commerciale" />
-              </div>
-              <div class="case-body">
-                <div class="sector mono">Commercial</div>
-                <h3>Prospection ciblée</h3>
-                <p>Cibles qualifiées, messages personnalisés, suivi des relances. Vos commerciaux passent leur temps à vendre, pas à chercher.</p>
-              </div>
-            </div>
-          </article>
-        </a>
-      </div>
-      <div class="reveal" data-delay="240">
-        <a href="metiers/relation-client/" class="case-link" aria-label="Lire la page complète : Fidélisation et engagement client">
-          <article class="case-card shell tight">
-            <div class="core tight">
-              <div class="case-img-wrap">
-                <img class="case-img" src="assets/case-relation.jpg" width="660" height="660" loading="lazy" decoding="async" alt="Fidélisation et engagement client" />
-              </div>
-              <div class="case-body">
-                <div class="sector mono">Relation client</div>
-                <h3>Fidélisation et engagement</h3>
-                <p>Segmentation de votre base, communication au bon moment, programme de fidélité qui tourne. La récurrence monte, les avis aussi.</p>
-              </div>
-            </div>
-          </article>
-        </a>
-      </div>
-      <div class="reveal" data-delay="0">
-        <a href="metiers/garage/" class="case-link" aria-label="Lire la page complète : Gestion rendez-vous garage">
-          <article class="case-card shell tight">
-            <div class="core tight">
-              <div class="case-img-wrap">
-                <img class="case-img" src="assets/case-garage.jpg" width="660" height="660" loading="lazy" decoding="async" alt="Gestion des rendez-vous garage automobile" />
-              </div>
-              <div class="case-body">
-                <div class="sector mono">Garage</div>
-                <h3>Gestion rendez-vous atelier</h3>
-                <p>Le client décrit le souci, l'IA propose un créneau adapté à la durée estimée, le rappel SMS la veille évite les no-shows. Votre planning ne se vide plus à 9h.</p>
-              </div>
-            </div>
-          </article>
-        </a>
-      </div>
-      <div class="reveal" data-delay="80">
-        <a href="metiers/institut-beaute/" class="case-link" aria-label="Lire la page complète : Réservation institut de beauté">
-          <article class="case-card shell tight">
-            <div class="core tight">
-              <div class="case-img-wrap">
-                <img class="case-img" src="assets/case-institut.jpg" width="660" height="660" loading="lazy" decoding="async" alt="Réservation institut de beauté" />
-              </div>
-              <div class="case-body">
-                <div class="sector mono">Institut de beauté</div>
-                <h3>Réservation et fidélisation</h3>
-                <p>Réservation, rappel, relance des absentes, programme fidélité au moment juste. La cabine ne reste pas vide, vos clientes reviennent plus souvent.</p>
-              </div>
-            </div>
-          </article>
-        </a>
-      </div>
-      <div class="reveal" data-delay="160">
-        <a href="metiers/climatisation/" class="case-link" aria-label="Lire la page complète : Signalement de panne climatisation">
-          <article class="case-card shell tight">
-            <div class="core tight">
-              <div class="case-img-wrap">
-                <img class="case-img" src="assets/case-climatisation.jpg" width="660" height="660" loading="lazy" decoding="async" alt="Signalement de panne climatisation" />
-              </div>
-              <div class="case-body">
-                <div class="sector mono">Climatisation</div>
-                <h3>Signalement de panne</h3>
-                <p>Le client photographie le code erreur, l'IA pré-diagnostique, le RDV technicien est calé en quelques secondes. Moins d'allers-retours, plus de premiers passages réussis.</p>
-              </div>
-            </div>
-          </article>
-        </a>
-      </div>
-      <div class="reveal" data-delay="240">
-        <a href="metiers/demenageur/" class="case-link" aria-label="Lire la page complète : Estimation de volume déménagement">
-          <article class="case-card shell tight">
-            <div class="core tight">
-              <div class="case-img-wrap">
-                <img class="case-img" src="assets/case-demenageur.jpg" width="660" height="660" loading="lazy" decoding="async" alt="Estimation volume déménagement" />
-              </div>
-              <div class="case-body">
-                <div class="sector mono">Déménagement</div>
-                <h3>Estimation volume automatique</h3>
-                <p>Le client filme ses pièces, l'IA estime le volume, le devis sort en quelques minutes. Plus de visite préalable obligatoire pour les petites prestations.</p>
-              </div>
-            </div>
-          </article>
-        </a>
-      </div>
-      <div class="reveal" data-delay="0">
-        <a href="metiers/elevage-canin/" class="case-link" aria-label="Lire la page complète : Réservation de chiots élevage canin">
-          <article class="case-card shell tight">
-            <div class="core tight">
-              <div class="case-img-wrap">
-                <img class="case-img" src="assets/case-elevage.jpg" width="660" height="660" loading="lazy" decoding="async" alt="Réservation de chiots, élevage canin" />
-              </div>
-              <div class="case-body">
-                <div class="sector mono">Élevage canin</div>
-                <h3>Réservation de chiots</h3>
-                <p>Présentation des portées, fiche par chiot, agenda de visites, suivi des familles intéressées. Vos chiots partent dans de bonnes mains, sans saturer la boîte mail.</p>
-              </div>
-            </div>
-          </article>
-        </a>
-      </div>
-      <div class="reveal" data-delay="80">
-        <a href="metiers/electricien/" class="case-link" aria-label="Lire la page complète : Tri intelligent des appels électricien">
-          <article class="case-card shell tight">
-            <div class="core tight">
-              <div class="case-img-wrap">
-                <img class="case-img" src="assets/case-electricien.jpg" width="660" height="660" loading="lazy" decoding="async" alt="Tri intelligent des appels électricien" />
-              </div>
-              <div class="case-body">
-                <div class="sector mono">Électricien</div>
-                <h3>Tri intelligent des appels</h3>
-                <p>Le client décrit son problème en quelques mots, l'IA évalue l'urgence et la durée, le RDV est calé selon votre planning. Plus d'urgence à 18h pour une prise qui ne marche pas depuis 6 mois.</p>
-              </div>
-            </div>
-          </article>
-        </a>
-      </div>
-      <div class="reveal" data-delay="160">
-        <a href="metiers/geometre/" class="case-link" aria-label="Lire la page complète : Diagnostic terrain assisté pour géomètre">
-          <article class="case-card shell tight">
-            <div class="core tight">
-              <div class="case-img-wrap">
-                <img class="case-img" src="assets/case-geometre.jpg" width="660" height="660" loading="lazy" decoding="async" alt="Diagnostic terrain assisté pour géomètre" />
-              </div>
-              <div class="case-body">
-                <div class="sector mono">Géomètre</div>
-                <h3>Diagnostic terrain assisté</h3>
-                <p>Le client envoie plans et photos, l'IA pré-extrait surfaces et points de contrôle, vous arrivez sur site avec le brief déjà fait. Moins de double saisie, plus de relevés par journée.</p>
-              </div>
-            </div>
-          </article>
-        </a>
-      </div>
-      <div class="reveal" data-delay="240">
-        <a href="metiers/pharmacie/" class="case-link" aria-label="Lire la page complète : Gestion de file d'attente en pharmacie">
-          <article class="case-card shell tight">
-            <div class="core tight">
-              <div class="case-img-wrap">
-                <img class="case-img" src="assets/case-pharmacie.jpg" width="660" height="660" loading="lazy" decoding="async" alt="Gestion de file d'attente en pharmacie" />
-              </div>
-              <div class="case-body">
-                <div class="sector mono">Pharmacie</div>
-                <h3>Gestion file d'attente patients</h3>
-                <p>Pré-commande d'ordonnance, click &amp; collect au comptoir, file d'attente intelligente. Conseil pharmaceutique préservé, patients moins stressés.</p>
-              </div>
-            </div>
-          </article>
-        </a>
-      </div>
-      <div class="reveal" data-delay="0">
-        <a href="metiers/coach-sportif/" class="case-link" aria-label="Lire la page complète : Suivi clients coach sportif">
-          <article class="case-card shell tight">
-            <div class="core tight">
-              <div class="case-img-wrap">
-                <img class="case-img" src="assets/case-coach.jpg" width="660" height="660" loading="lazy" decoding="async" alt="Suivi clients coach sportif" />
-              </div>
-              <div class="case-body">
-                <div class="sector mono">Coach sportif</div>
-                <h3>Suivi des clients</h3>
-                <p>Programmes personnalisés, rappels SMS avant chaque séance, suivi des progrès, relance des absents. Vos clients voient leurs résultats, vos abonnements se renouvellent.</p>
-              </div>
-            </div>
-          </article>
-        </a>
-      </div>
-      <div class="reveal" data-delay="80">
-        <a href="metiers/boulangerie/" class="case-link" aria-label="Lire la page complète : Pré-commande boulangerie">
-          <article class="case-card shell tight">
-            <div class="core tight">
-              <div class="case-img-wrap">
-                <img class="case-img" src="assets/case-boulangerie.jpg" width="660" height="660" loading="lazy" decoding="async" alt="Pré-commande et fidélisation pour boulangerie pâtisserie" />
-              </div>
-              <div class="case-body">
-                <div class="sector mono">Boulangerie</div>
-                <h3>Pré-commande des fêtes</h3>
-                <p>Galettes, bûches, croissants du dimanche : la commande passe à l'avance, votre vitrine se vide au bon rythme. Plus d'invendus, plus de clients déçus à 11h.</p>
-              </div>
-            </div>
-          </article>
-        </a>
-      </div>
-      <div class="reveal" data-delay="160">
-        <a href="metiers/kinesitherapeute/" class="case-link" aria-label="Lire la page complète : Agenda intelligent kinésithérapeute">
-          <article class="case-card shell tight">
-            <div class="core tight">
-              <div class="case-img-wrap">
-                <img class="case-img" src="assets/case-kine.jpg" width="660" height="660" loading="lazy" decoding="async" alt="Agenda intelligent kinésithérapeute" />
-              </div>
-              <div class="case-body">
-                <div class="sector mono">Kinésithérapeute</div>
-                <h3>Agenda intelligent</h3>
-                <p>Agenda multi-praticiens, rappels SMS la veille, no-show divisé par trois, dossier patient pré-rempli. Vous vous concentrez sur le soin, pas sur le téléphone.</p>
-              </div>
-            </div>
-          </article>
-        </a>
-      </div>
-      <div class="reveal" data-delay="240">
-        <a href="metiers/auto-ecole/" class="case-link" aria-label="Lire la page complète : Planning auto-école et gestion des élèves">
-          <article class="case-card shell tight">
-            <div class="core tight">
-              <div class="case-img-wrap">
-                <img class="case-img" src="assets/case-autoecole.jpg" width="660" height="660" loading="lazy" decoding="async" alt="Planning auto-école et gestion des élèves" />
-              </div>
-              <div class="case-body">
-                <div class="sector mono">Auto-école</div>
-                <h3>Planning et élèves</h3>
-                <p>Planning multi-moniteurs, gestion des élèves, prépas examens, suivi de progression. Vos moniteurs ont les bonnes voitures aux bonnes heures, vos élèves ne sautent plus de séances.</p>
-              </div>
-            </div>
-          </article>
-        </a>
-      </div>
+      </a>
+      <a href="metiers/artisans/" class="cas">
+        <div class="cas-photo"><img src="assets/carre/artisans.webp" width="640" height="640" loading="lazy" decoding="async" alt="Devis automatique" /></div>
+        <div class="cas-texte">
+          <span class="cas-metier">Artisans</span>
+          <h3>Devis automatique</h3>
+          <p>Le client décrit son projet, le devis se génère en minutes, adapté à votre catalogue, votre marge, votre style.</p>
+        </div>
+      </a>
+      <a href="metiers/restaurants/" class="cas">
+        <div class="cas-photo"><img src="assets/carre/restaurants.webp" width="640" height="640" loading="lazy" decoding="async" alt="Gestion des réservations" /></div>
+        <div class="cas-texte">
+          <span class="cas-metier">Restaurants</span>
+          <h3>Gestion réservations</h3>
+          <p>Confirmation, rappel, no-show géré, table optimisée. Un assistant qui parle à vos clients et remplit la salle.</p>
+        </div>
+      </a>
+      <a href="metiers/sav/" class="cas">
+        <div class="cas-photo"><img src="assets/carre/sav.webp" width="640" height="640" loading="lazy" decoding="async" alt="Service après-vente automatisé" /></div>
+        <div class="cas-texte">
+          <span class="cas-metier">SAV</span>
+          <h3>Service <span class="insecable">après-vente</span> automatisé</h3>
+          <p>Tickets triés, première réponse en quelques secondes, suivi du statut côté client. Personne n'attend, personne n'est oublié.</p>
+        </div>
+      </a>
+      <a href="metiers/finance/" class="cas">
+        <div class="cas-photo"><img src="assets/carre/finance.webp" width="640" height="640" loading="lazy" decoding="async" alt="Suivi financier automatisé" /></div>
+        <div class="cas-texte">
+          <span class="cas-metier">Finance</span>
+          <h3>Suivi financier en temps réel</h3>
+          <p>Factures éditées, relances envoyées, tableau de bord à jour. Vous voyez votre trésorerie d'un coup d'œil, sans Excel.</p>
+        </div>
+      </a>
+      <a href="metiers/commercial/" class="cas">
+        <div class="cas-photo"><img src="assets/carre/commercial.webp" width="640" height="640" loading="lazy" decoding="async" alt="Outils de prospection commerciale" /></div>
+        <div class="cas-texte">
+          <span class="cas-metier">Commercial</span>
+          <h3>Prospection ciblée</h3>
+          <p>Cibles qualifiées, messages personnalisés, suivi des relances. Vos commerciaux passent leur temps à vendre, pas à chercher.</p>
+        </div>
+      </a>
+      <a href="metiers/relation-client/" class="cas">
+        <div class="cas-photo"><img src="assets/carre/relation-client.webp" width="640" height="640" loading="lazy" decoding="async" alt="Fidélisation et engagement client" /></div>
+        <div class="cas-texte">
+          <span class="cas-metier">Relation client</span>
+          <h3>Fidélisation et engagement</h3>
+          <p>Segmentation de votre base, communication au bon moment, programme de fidélité qui tourne. La récurrence monte, les avis aussi.</p>
+        </div>
+      </a>
+      <a href="metiers/garage/" class="cas">
+        <div class="cas-photo"><img src="assets/carre/garage.webp" width="640" height="640" loading="lazy" decoding="async" alt="Gestion des rendez-vous garage automobile" /></div>
+        <div class="cas-texte">
+          <span class="cas-metier">Garage</span>
+          <h3>Gestion <span class="insecable">rendez-vous</span> atelier</h3>
+          <p>Le client décrit le souci, l'IA propose un créneau adapté à la durée estimée, le rappel SMS la veille évite les no-shows. Votre planning ne se vide plus à 9h.</p>
+        </div>
+      </a>
+      <a href="metiers/institut-beaute/" class="cas">
+        <div class="cas-photo"><img src="assets/carre/institut-beaute.webp" width="640" height="640" loading="lazy" decoding="async" alt="Réservation institut de beauté" /></div>
+        <div class="cas-texte">
+          <span class="cas-metier">Institut de beauté</span>
+          <h3>Réservation et fidélisation</h3>
+          <p>Réservation, rappel, relance des absentes, programme fidélité au moment juste. La cabine ne reste pas vide, vos clientes reviennent plus souvent.</p>
+        </div>
+      </a>
+      <a href="metiers/climatisation/" class="cas">
+        <div class="cas-photo"><img src="assets/carre/climatisation.webp" width="640" height="640" loading="lazy" decoding="async" alt="Signalement de panne climatisation" /></div>
+        <div class="cas-texte">
+          <span class="cas-metier">Climatisation</span>
+          <h3>Signalement de panne</h3>
+          <p>Le client photographie le code erreur, l'IA pré-diagnostique, le RDV technicien est calé en quelques secondes. Moins d'allers-retours, plus de premiers passages réussis.</p>
+        </div>
+      </a>
+      <a href="metiers/demenageur/" class="cas">
+        <div class="cas-photo"><img src="assets/carre/demenageur.webp" width="640" height="640" loading="lazy" decoding="async" alt="Estimation volume déménagement" /></div>
+        <div class="cas-texte">
+          <span class="cas-metier">Déménagement</span>
+          <h3>Estimation volume automatique</h3>
+          <p>Le client filme ses pièces, l'IA estime le volume, le devis sort en quelques minutes. Plus de visite préalable obligatoire pour les petites prestations.</p>
+        </div>
+      </a>
+      <a href="metiers/elevage-canin/" class="cas">
+        <div class="cas-photo"><img src="assets/carre/elevage-canin.webp" width="640" height="640" loading="lazy" decoding="async" alt="Réservation de chiots, élevage canin" /></div>
+        <div class="cas-texte">
+          <span class="cas-metier">Élevage canin</span>
+          <h3>Réservation de chiots</h3>
+          <p>Présentation des portées, fiche par chiot, agenda de visites, suivi des familles intéressées. Vos chiots partent dans de bonnes mains, sans saturer la boîte mail.</p>
+        </div>
+      </a>
+      <a href="metiers/electricien/" class="cas">
+        <div class="cas-photo"><img src="assets/carre/electricien.webp" width="640" height="640" loading="lazy" decoding="async" alt="Tri intelligent des appels électricien" /></div>
+        <div class="cas-texte">
+          <span class="cas-metier">Électricien</span>
+          <h3>Tri intelligent des appels</h3>
+          <p>Le client décrit son problème en quelques mots, l'IA évalue l'urgence et la durée, le RDV est calé selon votre planning. Plus d'urgence à 18h pour une prise qui ne marche pas depuis 6 mois.</p>
+        </div>
+      </a>
+      <a href="metiers/geometre/" class="cas">
+        <div class="cas-photo"><img src="assets/carre/geometre.webp" width="640" height="640" loading="lazy" decoding="async" alt="Diagnostic terrain assisté pour géomètre" /></div>
+        <div class="cas-texte">
+          <span class="cas-metier">Géomètre</span>
+          <h3>Diagnostic terrain assisté</h3>
+          <p>Le client envoie plans et photos, l'IA pré-extrait surfaces et points de contrôle, vous arrivez sur site avec le brief déjà fait. Moins de double saisie, plus de relevés par journée.</p>
+        </div>
+      </a>
+      <a href="metiers/pharmacie/" class="cas">
+        <div class="cas-photo"><img src="assets/carre/pharmacie.webp" width="640" height="640" loading="lazy" decoding="async" alt="Gestion de file d'attente en pharmacie" /></div>
+        <div class="cas-texte">
+          <span class="cas-metier">Pharmacie</span>
+          <h3>Gestion file d'attente patients</h3>
+          <p>Pré-commande d'ordonnance, click &amp; collect au comptoir, file d'attente intelligente. Conseil pharmaceutique préservé, patients moins stressés.</p>
+        </div>
+      </a>
+      <a href="metiers/coach-sportif/" class="cas">
+        <div class="cas-photo"><img src="assets/carre/coach-sportif.webp" width="640" height="640" loading="lazy" decoding="async" alt="Suivi clients coach sportif" /></div>
+        <div class="cas-texte">
+          <span class="cas-metier">Coach sportif</span>
+          <h3>Suivi des clients</h3>
+          <p>Programmes personnalisés, rappels SMS avant chaque séance, suivi des progrès, relance des absents. Vos clients voient leurs résultats, vos abonnements se renouvellent.</p>
+        </div>
+      </a>
+      <a href="metiers/boulangerie/" class="cas">
+        <div class="cas-photo"><img src="assets/carre/boulangerie.webp" width="640" height="640" loading="lazy" decoding="async" alt="Pré-commande et fidélisation pour boulangerie pâtisserie" /></div>
+        <div class="cas-texte">
+          <span class="cas-metier">Boulangerie</span>
+          <h3>Pré-commande des fêtes</h3>
+          <p>Galettes, bûches, croissants du dimanche : la commande passe à l'avance, votre vitrine se vide au bon rythme. Plus d'invendus, plus de clients déçus à 11h.</p>
+        </div>
+      </a>
+      <a href="metiers/kinesitherapeute/" class="cas">
+        <div class="cas-photo"><img src="assets/carre/kinesitherapeute.webp" width="640" height="640" loading="lazy" decoding="async" alt="Agenda intelligent kinésithérapeute" /></div>
+        <div class="cas-texte">
+          <span class="cas-metier">Kinésithérapeute</span>
+          <h3>Agenda intelligent</h3>
+          <p>Agenda multi-praticiens, rappels SMS la veille, no-show divisé par trois, dossier patient pré-rempli. Vous vous concentrez sur le soin, pas sur le téléphone.</p>
+        </div>
+      </a>
+      <a href="metiers/auto-ecole/" class="cas">
+        <div class="cas-photo"><img src="assets/carre/auto-ecole.webp" width="640" height="640" loading="lazy" decoding="async" alt="Planning auto-école et gestion des élèves" /></div>
+        <div class="cas-texte">
+          <span class="cas-metier">Auto-école</span>
+          <h3>Planning et élèves</h3>
+          <p>Planning multi-moniteurs, gestion des élèves, prépas examens, suivi de progression. Vos moniteurs ont les bonnes voitures aux bonnes heures, vos élèves ne sautent plus de séances.</p>
+        </div>
+      </a>
     </div>
   </div>
 </section>
 
-<!-- ============== TÉMOIGNAGE ============== -->
-<section id="temoignages" class="testimonials" style="padding:120px 0;background:var(--soft)">
+<!-- ============== TÉMOIGNAGES ============== -->
+<section id="temoignages" class="bloc avis">
   <div class="wrap">
-    <div class="reveal">
-      <div class="sec-head">
-        <div><span class="eyebrow">[06] · Témoignage</span></div>
-        <div><h2>Ils nous font<br/><em>confiance.</em></h2></div>
-      </div>
-    </div>
-    <div class="reveal" data-delay="120" style="margin-top:64px;display:grid;grid-template-columns:repeat(auto-fit,minmax(380px,1fr));gap:24px">
-      <article style="padding:40px 36px;background:var(--bg);border-radius:24px;box-shadow:inset 0 0 0 1px rgba(14,14,12,.06),0 14px 40px -16px rgba(14,14,12,.10);display:flex;flex-direction:column">
-        <svg width="32" height="32" viewBox="0 0 38 38" aria-hidden="true" style="margin-bottom:16px;opacity:.18"><path d="M11 24c0-4 2-7 6-9l1 2c-2 1-3 3-3 5h3v9h-7zm14 0c0-4 2-7 6-9l1 2c-2 1-3 3-3 5h3v9h-7z" fill="currentColor"/></svg>
-        <blockquote style="font-family:'IBM Plex Sans',sans-serif;font-weight:300;font-style:italic;font-size:clamp(17px,1.4vw,20px);line-height:1.5;color:var(--ink-2);margin:0 0 28px;letter-spacing:-.005em;flex:1">
-          On a récupéré une bonne dizaine d'heures par semaine sur le planning et les relances élèves. Le moniteur n'a plus à courir après les confirmations, l'IA s'en occupe.
-        </blockquote>
-        <div style="display:flex;align-items:center;gap:14px;padding-top:20px;border-top:1px solid var(--line);flex-wrap:wrap">
-          <div style="width:56px;height:56px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:6px;flex-shrink:0;display:flex;align-items:center;justify-content:center">
-            <img src="assets/case-auto-ecole-avenir.webp" alt="Logo Auto-École Avenir" width="44" height="44" loading="lazy" style="max-width:100%;max-height:100%;object-fit:contain;display:block" />
-          </div>
-          <div style="flex:1;min-width:140px">
-            <div style="font-weight:500;color:var(--ink);font-size:14px">Auto-École Avenir</div>
-            <div style="font-size:11px;color:var(--muted);font-family:'JetBrains Mono',monospace;letter-spacing:.04em;text-transform:uppercase;margin-top:2px">Rouen · Auto-école</div>
-          </div>
-          <a href="cas-clients/auto-ecole-avenir-rouen/" style="font-size:12px;color:var(--ink-2);display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;background:rgba(14,14,12,.04)">Lire le cas <svg width="10" height="10"><use href="#arr"/></svg></a>
+    <h2 class="bloc-tete">Ils nous font confiance.</h2>
+    <div class="cases">
+      <article>
+        <blockquote>«&nbsp;On a récupéré une bonne dizaine d'heures par semaine sur le planning et les relances élèves. Le moniteur n'a plus à courir après les confirmations, l'IA s'en occupe.&nbsp;»</blockquote>
+        <div class="avis-qui">
+          <img src="assets/case-auto-ecole-avenir.webp" width="64" height="64" loading="lazy" alt="Logo Auto-École Avenir" />
+          <div><strong>Auto-École Avenir</strong><span>Auto-école, Rouen</span></div>
         </div>
+        <a href="cas-clients/auto-ecole-avenir-rouen/" class="btn btn-ghost btn-sm" aria-label="Lire le cas Auto-École Avenir">Lire le cas</a>
       </article>
-      <article style="padding:40px 36px;background:var(--bg);border-radius:24px;box-shadow:inset 0 0 0 1px rgba(14,14,12,.06),0 14px 40px -16px rgba(14,14,12,.10);display:flex;flex-direction:column">
-        <svg width="32" height="32" viewBox="0 0 38 38" aria-hidden="true" style="margin-bottom:16px;opacity:.18"><path d="M11 24c0-4 2-7 6-9l1 2c-2 1-3 3-3 5h3v9h-7zm14 0c0-4 2-7 6-9l1 2c-2 1-3 3-3 5h3v9h-7z" fill="currentColor"/></svg>
-        <blockquote style="font-family:'IBM Plex Sans',sans-serif;font-weight:300;font-style:italic;font-size:clamp(17px,1.4vw,20px);line-height:1.5;color:var(--ink-2);margin:0 0 28px;letter-spacing:-.005em;flex:1">
-          On envoyait nos devis sous 3 jours, désormais c'est sous 1 heure. Le commercial passe son temps à signer, plus à mesurer des cartons à l'œil.
-        </blockquote>
-        <div style="display:flex;align-items:center;gap:14px;padding-top:20px;border-top:1px solid var(--line);flex-wrap:wrap">
-          <div style="width:56px;height:56px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:6px;flex-shrink:0;display:flex;align-items:center;justify-content:center">
-            <img src="assets/case-lift-service.webp" alt="Logo Lift Service" width="44" height="44" loading="lazy" style="max-width:100%;max-height:100%;object-fit:contain;display:block" />
-          </div>
-          <div style="flex:1;min-width:140px">
-            <div style="font-weight:500;color:var(--ink);font-size:14px">Lift Service</div>
-            <div style="font-size:11px;color:var(--muted);font-family:'JetBrains Mono',monospace;letter-spacing:.04em;text-transform:uppercase;margin-top:2px">Lyon · Déménagement</div>
-          </div>
-          <a href="cas-clients/lift-service-lyon/" style="font-size:12px;color:var(--ink-2);display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;background:rgba(14,14,12,.04)">Lire le cas <svg width="10" height="10"><use href="#arr"/></svg></a>
+      <article>
+        <blockquote>«&nbsp;On envoyait nos devis sous 3 jours, désormais c'est sous 1 heure. Le commercial passe son temps à signer, plus à mesurer des cartons à l'œil.&nbsp;»</blockquote>
+        <div class="avis-qui">
+          <img src="assets/case-lift-service.webp" width="64" height="64" loading="lazy" alt="Logo Lift Service" />
+          <div><strong>Lift Service</strong><span>Déménagement, Lyon</span></div>
         </div>
+        <a href="cas-clients/lift-service-lyon/" class="btn btn-ghost btn-sm" aria-label="Lire le cas Lift Service">Lire le cas</a>
       </article>
-      <article style="padding:40px 36px;background:var(--bg);border-radius:24px;box-shadow:inset 0 0 0 1px rgba(14,14,12,.06),0 14px 40px -16px rgba(14,14,12,.10);display:flex;flex-direction:column">
-        <svg width="32" height="32" viewBox="0 0 38 38" aria-hidden="true" style="margin-bottom:16px;opacity:.18"><path d="M11 24c0-4 2-7 6-9l1 2c-2 1-3 3-3 5h3v9h-7zm14 0c0-4 2-7 6-9l1 2c-2 1-3 3-3 5h3v9h-7z" fill="currentColor"/></svg>
-        <blockquote style="font-family:'IBM Plex Sans',sans-serif;font-weight:300;font-style:italic;font-size:clamp(17px,1.4vw,20px);line-height:1.5;color:var(--ink-2);margin:0 0 28px;letter-spacing:-.005em;flex:1">
-          Plus de no-show, plus de double-booking, et nos clientes reviennent plus souvent. Le programme de fidélité tourne tout seul, on s'en occupe plus.
-        </blockquote>
-        <div style="display:flex;align-items:center;gap:14px;padding-top:20px;border-top:1px solid var(--line);flex-wrap:wrap">
-          <div style="width:56px;height:56px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:6px;flex-shrink:0;display:flex;align-items:center;justify-content:center">
-            <img src="assets/case-debray.jpg" alt="Logo Institut Debray" width="44" height="44" loading="lazy" style="max-width:100%;max-height:100%;object-fit:contain;display:block" />
-          </div>
-          <div style="flex:1;min-width:140px">
-            <div style="font-weight:500;color:var(--ink);font-size:14px">Institut Debray</div>
-            <div style="font-size:11px;color:var(--muted);font-family:'JetBrains Mono',monospace;letter-spacing:.04em;text-transform:uppercase;margin-top:2px">Nice · Institut de beauté</div>
-          </div>
-          <a href="cas-clients/institut-debray-nice/" style="font-size:12px;color:var(--ink-2);display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;background:rgba(14,14,12,.04)">Lire le cas <svg width="10" height="10"><use href="#arr"/></svg></a>
+      <article>
+        <blockquote>«&nbsp;Plus de no-show, plus de double-booking, et nos clientes reviennent plus souvent. Le programme de fidélité tourne tout seul, on s'en occupe plus.&nbsp;»</blockquote>
+        <div class="avis-qui">
+          <img src="assets/case-debray.jpg" width="64" height="64" loading="lazy" alt="Logo Institut Debray" />
+          <div><strong>Institut Debray</strong><span>Institut de beauté, Nice</span></div>
         </div>
+        <a href="cas-clients/institut-debray-nice/" class="btn btn-ghost btn-sm" aria-label="Lire le cas Institut Debray">Lire le cas</a>
       </article>
     </div>
   </div>
 </section>
 
-<!-- ============== METHODE ============== -->
-<section id="methode" class="method">
+<!-- ============== MÉTHODE ============== -->
+<section id="methode" class="bloc methode">
   <div class="wrap">
-    <div class="reveal">
-      <div class="sec-head">
-        <div>
-          <span class="eyebrow">[07] · Méthode</span>
-        </div>
-        <div>
-          <h2>
-            Quatre étapes,<br/>
-            <em>aucune zone d'ombre.</em>
-          </h2>
-        </div>
-      </div>
-    </div>
+    <h2 class="bloc-tete">Quatre étapes, aucune zone d'ombre.</h2>
+    <ol class="cases">
+      <li class="etape">
+        <span class="etape-num" aria-hidden="true">1</span>
+        <h3>Analyse</h3>
+        <p>On regarde comment vous travaillez aujourd'hui. On repère où ça coince et où on peut gagner.</p>
+        <p class="duree">1 semaine</p>
+      </li>
+      <li class="etape">
+        <span class="etape-num" aria-hidden="true">2</span>
+        <h3>Conception</h3>
+        <p>On dessine la solution la plus simple qui résout le problème. Ni plus, ni moins.</p>
+        <p class="duree">2 semaines</p>
+      </li>
+      <li class="etape">
+        <span class="etape-num" aria-hidden="true">3</span>
+        <h3>Implémentation</h3>
+        <p>On la met en place chez vous, avec vos outils. Vos équipes sont formées, l'outil tourne.</p>
+        <p class="duree">3 semaines</p>
+      </li>
+      <li class="etape">
+        <span class="etape-num" aria-hidden="true">4</span>
+        <h3>Optimisation</h3>
+        <p>On mesure, on ajuste, on fait évoluer. La solution s'améliore en continu.</p>
+        <p class="duree">En continu</p>
+      </li>
+    </ol>
+  </div>
+</section>
 
-    <div class="meth-grid">
-      <div class="reveal" data-delay="0">
-        <div class="meth-card shell tight first">
-          <div class="meth-core core tight">
-            <div>
-              <div class="meth-num"><span>01</span></div>
-              <h3>Analyse</h3>
-              <p>On regarde comment vous travaillez aujourd'hui. On repère où ça coince et où on peut gagner.</p>
-            </div>
-            <div class="duration">Durée · 1 sem.</div>
-          </div>
-        </div>
-      </div>
-      <div class="reveal" data-delay="80">
-        <div class="meth-card shell tight">
-          <div class="meth-core core tight">
-            <div>
-              <div class="meth-num"><span>02</span></div>
-              <h3>Conception</h3>
-              <p>On dessine la solution la plus simple qui résout le problème. Ni plus, ni moins.</p>
-            </div>
-            <div class="duration">Durée · 2 sem.</div>
-          </div>
-        </div>
-      </div>
-      <div class="reveal" data-delay="160">
-        <div class="meth-card shell tight">
-          <div class="meth-core core tight">
-            <div>
-              <div class="meth-num"><span>03</span></div>
-              <h3>Implémentation</h3>
-              <p>On la met en place chez vous, avec vos outils. Vos équipes sont formées, l'outil tourne.</p>
-            </div>
-            <div class="duration">Durée · 3 sem.</div>
-          </div>
-        </div>
-      </div>
-      <div class="reveal" data-delay="240">
-        <div class="meth-card shell tight">
-          <div class="meth-core core tight">
-            <div>
-              <div class="meth-num"><span>04</span></div>
-              <h3>Optimisation</h3>
-              <p>On mesure, on ajuste, on fait évoluer. La solution s'améliore en continu.</p>
-            </div>
-            <div class="duration">Durée · continu</div>
-          </div>
-        </div>
-      </div>
+<!-- ============== RÉSULTATS ============== -->
+<section id="resultats" class="bloc resultats">
+  <div class="wrap">
+    <div class="bloc-tete">
+      <h2>Ce que vous en retirez.</h2>
+      <p>Pas un livrable de plus dans un dossier. Un changement mesurable dans votre quotidien. Et dans vos chiffres.</p>
+    </div>
+    <div class="gain">
+      <h3>Plus de temps</h3>
+      <p>Les heures perdues sur les tâches sans valeur reviennent à vos équipes. Et à vos clients.</p>
+    </div>
+    <div class="gain">
+      <h3>Plus de clients</h3>
+      <p>Plus aucun lead oublié, plus aucune relance manquée. Le suivi tourne, les conversions montent.</p>
+    </div>
+    <div class="gain">
+      <h3>Plus de chiffre d'affaires</h3>
+      <p>De nouveaux points de marge sur l'existant. Et la capacité de vendre plus, sans embaucher.</p>
+    </div>
+    <div class="gain">
+      <h3>Moins de stress</h3>
+      <p>Une organisation qui tient toute seule. Moins d'urgences, plus de visibilité, plus de sérénité.</p>
     </div>
   </div>
 </section>
 
-<!-- ============== RESULTATS ============== -->
-<section id="resultats" class="results">
+<!-- ============== CONTACT ============== -->
+<section id="contact" class="contact">
   <div class="wrap">
-    <div class="reveal">
-      <div class="results-head">
-        <div>
-          <span class="eyebrow on-dark label">[08] · Résultats</span>
-          <h2 style="margin-top: 24px">
-            Ce que vous<br/>
-            <em>en retirez.</em>
-          </h2>
-        </div>
-        <p>
-          Pas un livrable de plus dans un dossier. Un changement
-          mesurable dans votre quotidien. Et dans vos chiffres.
-        </p>
+    <div class="contact-boite">
+      <div class="contact-titre">
+        <h2>Réservez votre audit gratuit.</h2>
+        <p>45 minutes pour comprendre votre activité, repérer les gains rapides et vous dire honnêtement si l'IA peut, ou non, vous faire avancer.</p>
       </div>
-    </div>
-
-    <div class="res-grid">
-      <div class="reveal res-cell" data-delay="0">
-        <div class="shell dark tight">
-          <div class="res-core core tight">
-            <div class="res-icon"><svg viewBox="0 0 16 16"><use href="#check"/></svg></div>
-            <div>
-              <div class="h">+ de temps</div>
-              <p>Les heures perdues sur les tâches sans valeur reviennent à vos équipes. Et à vos clients.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="reveal res-cell" data-delay="80">
-        <div class="shell dark tight">
-          <div class="res-core core tight">
-            <div class="res-icon"><svg viewBox="0 0 16 16"><use href="#check"/></svg></div>
-            <div>
-              <div class="h">+ de clients</div>
-              <p>Plus aucun lead oublié, plus aucune relance manquée. Le suivi tourne, les conversions montent.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="reveal res-cell" data-delay="160">
-        <div class="shell dark tight">
-          <div class="res-core core tight">
-            <div class="res-icon"><svg viewBox="0 0 16 16"><use href="#check"/></svg></div>
-            <div>
-              <div class="h">+ de CA</div>
-              <p>De nouveaux points de marge sur l'existant. Et la capacité de vendre plus, sans embaucher.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="reveal res-cell" data-delay="240">
-        <div class="shell dark tight">
-          <div class="res-core core tight">
-            <div class="res-icon"><svg viewBox="0 0 16 16"><use href="#check"/></svg></div>
-            <div>
-              <div class="h">− de stress</div>
-              <p>Une organisation qui tient toute seule. Moins d'urgences, plus de visibilité, plus de sérénité.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============== CTA ============== -->
-<section id="contact" class="cta">
-  <div class="wrap">
-    <div class="cta-card">
-      <div class="deco"></div>
-      <div class="inner">
-        <span class="eyebrow on-lime label">[09] · Démarrer</span>
-        <h2>
-          Réservez votre<br/>
-          <em>audit gratuit.</em>
-        </h2>
-        <p class="cta-lede">
-          45 minutes pour comprendre votre activité, repérer
-          les gains rapides et vous dire honnêtement si l'IA
-          peut, ou non, vous faire avancer.
-        </p>
-
+      <div class="contact-saisie">
         <div class="contact-error" id="contact-error" role="alert">
           Une erreur est survenue. Vérifiez vos informations et réessayez.
         </div>
@@ -953,18 +470,14 @@ a{color:inherit;text-decoration:none}
             </div>
 
             <div class="submit-row">
-              <button type="submit" class="btn btn-dark">
-                <span>Envoyer ma demande</span>
-                <span class="btn-icon" aria-hidden="true"><svg><use href="#arr"/></svg></span>
-              </button>
-              <p class="small">Réponse sous 24h ouvrées. Pas de pré-qualif commerciale, pas de discovery call interminable.</p>
+              <button type="submit" class="btn btn-dark">Envoyer ma demande</button>
+              <p>Réponse sous 24h ouvrées. Pas de démarchage, pas d'appel interminable.</p>
             </div>
           </form>
         </div>
 
         <div class="contact-thanks" id="contact-thanks" role="status" aria-live="polite">
-          <div class="check"><svg viewBox="0 0 16 16" aria-hidden="true"><use href="#check"/></svg></div>
-          <h3>Message <em>bien reçu.</em></h3>
+          <h3>Message bien reçu.</h3>
           <p>On revient vers vous sous 24h ouvrées avec une proposition de créneau pour l'audit. À très vite.</p>
         </div>
       </div>
@@ -972,21 +485,21 @@ a{color:inherit;text-decoration:none}
   </div>
 </section>
 
-<!-- ============== FOOTER ============== -->
+</main>
+
+<!-- ============== PIED DE PAGE ============== -->
 <footer class="footer">
   <div class="wrap">
     <div class="foot-grid">
       <div>
-        <div class="foot-brand">
-          <img src="assets/kolya-logo-white.png" width="800" height="339" alt="Kolya · Agence d'intégration IA" />
-        </div>
-        <p class="foot-blurb">
+        <img src="assets/kolya-logo.png" width="800" height="273" loading="lazy" alt="Kolya · Agence d'intégration IA" />
+        <p>
           Agence d'implémentation IA. Des solutions simples,
           des résultats concrets.
         </p>
       </div>
       <div class="foot-col">
-        <h6>Agence</h6>
+        <h2>Agence</h2>
         <ul>
           <li><a href="./">Accueil</a></li>
           <li><a href="#services">Services</a></li>
@@ -995,7 +508,7 @@ a{color:inherit;text-decoration:none}
         </ul>
       </div>
       <div class="foot-col">
-        <h6>Cas d'usage</h6>
+        <h2>Cas d'usage</h2>
         <ul>
           <li><a href="metiers/">Tous les métiers</a></li>
           <li><a href="metiers/boulangerie/">IA pour boulangerie</a></li>
@@ -1005,7 +518,7 @@ a{color:inherit;text-decoration:none}
         </ul>
       </div>
       <div class="foot-col">
-        <h6>Pages clés</h6>
+        <h2>Pages clés</h2>
         <ul>
           <li><a href="agence-ia-paris/">Agence IA à Paris</a></li>
           <li><a href="agence-ia-pme/">Agence IA pour PME</a></li>
@@ -1018,8 +531,6 @@ a{color:inherit;text-decoration:none}
         </ul>
       </div>
     </div>
-
-    <div class="foot-word serif">Kolya<span class="dot">.</span></div>
 
     <div class="foot-meta">
       <div>© 2026 Kolya · Des solutions simples. Des résultats concrets.</div>
@@ -1037,7 +548,7 @@ a{color:inherit;text-decoration:none}
   // On reload of /#cas, /#methode, etc., the browser scrolls early before
   // CSS applies scroll-padding-top and before lazy-loaded content reflows.
   // We re-scroll once the page is laid out so the section lands cleanly
-  // below the floating nav.
+  // below the sticky nav.
   (function () {
     const hash = window.location.hash;
     if (!hash || hash.length < 2) return;
@@ -1053,7 +564,7 @@ a{color:inherit;text-decoration:none}
       html.style.scrollBehavior = prev;
     };
     // Multi-pass: after first paint, after 150ms, after 400ms (covers fonts,
-    // lazy-load reflow, IntersectionObserver reveal animations).
+    // lazy-load reflow, late reflow).
     requestAnimationFrame(() => requestAnimationFrame(scrollToHash));
     setTimeout(scrollToHash, 150);
     setTimeout(scrollToHash, 400);
@@ -1083,7 +594,7 @@ a{color:inherit;text-decoration:none}
   // Without this, after a successful submission the form stays hidden for
   // the rest of the session. We take full control of scroll because the
   // browser's native anchor scroll lands inconsistently on this long page
-  // (lazy reveals + dynamic content).
+  // (lazy images).
   (function () {
     const scrollToContact = () => {
       const target = document.getElementById('contact');
@@ -1108,7 +619,7 @@ a{color:inherit;text-decoration:none}
       if (thanks) thanks.classList.remove('show');
       if (errBox) errBox.classList.remove('show');
       // Multi-pass: scroll immediately, then 50ms, then 200ms, to handle
-      // late layout shifts (lazy images, IO reveal animations).
+      // late layout shifts (lazy images).
       scrollToContact();
       setTimeout(scrollToContact, 50);
       setTimeout(scrollToContact, 200);
@@ -1126,37 +637,6 @@ a{color:inherit;text-decoration:none}
     if (thanks) thanks.classList.remove('show');
     if (errBox) errBox.classList.remove('show');
   });
-
-  // === Sticky-state on the floating nav ===
-  // Only mutate when state changes — prevents pointless style recalcs that
-  // would fire on every scroll-pixel and accumulate as forced layout time.
-  (function () {
-    const nav = document.getElementById('nav');
-    if (!nav) return;
-    let scrolled = false;
-    const onScroll = () => {
-      const should = window.scrollY > 16;
-      if (should === scrolled) return;
-      scrolled = should;
-      nav.classList.toggle('scrolled', should);
-    };
-    window.addEventListener('scroll', onScroll, { passive: true });
-    onScroll();
-  })();
-
-  // === Reveal on scroll (IntersectionObserver, no scroll listener) ===
-  (function () {
-    const els = document.querySelectorAll('.reveal');
-    const io = new IntersectionObserver((entries) => {
-      entries.forEach((e) => {
-        if (!e.isIntersecting) return;
-        const d = parseInt(e.target.dataset.delay || '0', 10);
-        setTimeout(() => e.target.classList.add('in'), d);
-        io.unobserve(e.target);
-      });
-    }, { threshold: 0.12, rootMargin: '0px 0px -8% 0px' });
-    els.forEach((el) => io.observe(el));
-  })();
 
   // === Contact form: thank-you / error states from URL param ===
   (function () {
@@ -1203,7 +683,7 @@ a{color:inherit;text-decoration:none}
     }
   })();
 
-  // === Section scroll-spy on the floating nav links ===
+  // === Section scroll-spy on the nav links ===
   (function () {
     const sections = document.querySelectorAll('section[id]');
     const links = document.querySelectorAll('.nav-min a');
@@ -1218,13 +698,24 @@ a{color:inherit;text-decoration:none}
         const id = e.target.id;
         const link = map.get(id);
         if (!link) return;
-        if (e.isIntersecting) {
-          links.forEach((l) => l.classList.remove('active'));
-          link.classList.add('active');
-        }
+        link.classList.toggle('active', e.isIntersecting);
       });
     }, { rootMargin: '-45% 0px -50% 0px', threshold: 0 });
     sections.forEach((s) => io.observe(s));
+  })();
+
+  // === Mobile menu: close after a choice, on Escape or on an outside click ===
+  (function () {
+    const menu = document.getElementById('menu');
+    if (!menu) return;
+    document.addEventListener('click', (e) => {
+      if (!menu.contains(e.target) || e.target.closest('.menu-liens a')) menu.open = false;
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key !== 'Escape' || !menu.open) return;
+      menu.open = false;
+      menu.querySelector('summary').focus();
+    });
   })();
 </script>
 
