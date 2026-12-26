@@ -27,10 +27,19 @@ export const plusRecentDabord = (a, b) =>
 
 export const idSujet = (s) => `${s.metier}|${s.requete.toLowerCase().trim()}`;
 
-/** Photo du métier si le site en a une. */
+/** Métiers sans photo à eux, servis par une photo du site qui leur convient. */
+const PHOTOS_VOISINES = {
+  architecte: "assets/hero-geometre.jpg",
+  "coach-sportif": "assets/hero-salles-de-sport.jpg",
+  fleuriste: "assets/carre/levier-automatisation.webp",
+  menuisier: "assets/hero-artisans.jpg",
+  "relation-client": "assets/carre/levier-relation-client.webp",
+};
+
+/** Photo du métier : la sienne si elle existe, sinon une photo voisine. */
 export function imageMetier(metier) {
   const f = `assets/hero-${metier}.jpg`;
-  return fs.existsSync(path.join(RACINE, f)) ? f : null;
+  return fs.existsSync(path.join(RACINE, f)) ? f : PHOTOS_VOISINES[metier] ?? null;
 }
 
 /** Vrai si le chemin interne (/metiers/garage/) correspond à une page du site. */

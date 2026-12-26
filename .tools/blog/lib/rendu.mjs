@@ -19,7 +19,7 @@ const dateLongue = (d) =>
 const ancre = (s) => brut(s).normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 const minutes = (a) => a.minutes ?? Math.max(3, Math.round(nombreDeMots(a) / 220));
 const etiquette = (a) => a.metier_label ?? a.etiquette;
-const image = (a) => (a.metier && imageMetier(a.metier)) || null;
+const image = (a) => a.image ?? (a.metier ? imageMetier(a.metier) : null);
 
 /** Texte sans aucune mise en forme (méta, données structurées, ancres). */
 const brut = (s) => s.replace(/\s*\[\d+\]/g, "").replace(/\[([^\]]+)\]\([^)]*\)/g, "$1").replace(/\*+/g, "");
