@@ -141,8 +141,9 @@ h3 { font-size: clamp(21px, 1.7vw, 25px); line-height: 1.2; letter-spacing: -0.0
 @media (max-width: 540px) { .nav .nav-cta { padding: 4px; } }
 
 /* --- Accueil : la boutique, avant et après ---
-   Deux photos superposées. Sans script ou avec « réduire les animations »,
-   seule la photo rangée s'affiche. assets/avant-apres.js pilote --passe. */
+   Deux photos superposées, et les papiers qui volent par-dessus (canvas).
+   Sans script ou avec « réduire les animations », seule la photo rangée
+   s'affiche. assets/avant-apres.js pilote la scène. */
 .scene { position: relative; overflow: hidden; overflow: clip; }
 .scene-grille { position: relative; z-index: 2; padding-top: 32px; padding-bottom: 40px; }
 .hero-kicker { display: block; font: 500 17px/1.4 var(--courant); letter-spacing: 0; color: var(--texte); margin-bottom: 20px; }
@@ -154,11 +155,16 @@ h3 { font-size: clamp(21px, 1.7vw, 25px); line-height: 1.2; letter-spacing: -0.0
 @media (max-width: 560px) { .ctas .btn { flex: 1 1 100%; } }
 
 .vue { position: relative; aspect-ratio: 1; max-height: 86vh; width: 100%; overflow: hidden; }
-.vue picture, .vue img { position: absolute; inset: 0; width: 100%; height: 100%; }
+.cadre { position: absolute; inset: 0; transform-origin: 64% 46%; will-change: transform; }
+.vue picture, .vue img, .papiers { position: absolute; inset: 0; width: 100%; height: 100%; }
 .vue img { object-fit: cover; }
-.avant { clip-path: inset(0 0 0 var(--passe, 100%)); }
-.ligne { position: absolute; top: 0; bottom: 0; left: var(--passe, 100%); width: 4px; margin-left: -2px; background: var(--encre); opacity: var(--trace, 0); pointer-events: none; }
-.ligne::before { content: ""; position: absolute; top: 0; bottom: 0; right: 100%; width: 110px; background: linear-gradient(90deg, rgba(197,245,72,0), rgba(197,245,72,.5)); }
+.avant { display: none; }
+.anime .avant {
+  display: block;
+  -webkit-mask-image: radial-gradient(circle at 70% 74%, transparent var(--efface, -20%), #000 calc(var(--efface, -20%) + 20%));
+  mask-image: radial-gradient(circle at 70% 74%, transparent var(--efface, -20%), #000 calc(var(--efface, -20%) + 20%));
+}
+.papiers { pointer-events: none; }
 .indice { display: none; }
 
 /* Grand écran : la photo remplit la fenêtre et passe sous la barre de menu. */
@@ -173,14 +179,12 @@ h3 { font-size: clamp(21px, 1.7vw, 25px); line-height: 1.2; letter-spacing: -0.0
   .vue { position: absolute; inset: 0; aspect-ratio: auto; max-height: none; }
   .vue img { object-position: 62% 60%; }
 }
-/* La page se fige pendant que la ligne passe (même condition dans avant-apres.js). */
-@media (min-width: 981px) and (min-height: 600px) and (min-aspect-ratio: 7/5) {
-  .anime .hero { height: 240vh; }
-  .anime .scene { position: sticky; top: 0; height: 100vh; height: 100svh; }
-  .anime .indice {
-    display: block; position: absolute; left: 50%; bottom: 24px; transform: translateX(-50%); z-index: 3;
-    background: var(--blanc); color: var(--encre); padding: 8px 16px; font-size: 15px; font-weight: 500;
-  }
+/* La page se fige pendant l'animation, puis encore un moment sur le résultat. */
+.anime .hero::after { content: ""; display: block; height: 440vh; }
+.anime .scene { position: sticky; top: 0; }
+.anime .indice {
+  display: block; position: absolute; left: 50%; bottom: 24px; transform: translateX(-50%); z-index: 3; white-space: nowrap;
+  background: var(--blanc); color: var(--encre); padding: 8px 16px; font-size: 15px; font-weight: 500;
 }
 
 /* --- Problème --- */
