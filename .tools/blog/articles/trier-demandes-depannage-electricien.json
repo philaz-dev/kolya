@@ -1,0 +1,413 @@
+{
+  "slug": "trier-demandes-depannage-electricien",
+  "metier": "electricien",
+  "metier_label": "Électricien",
+  "requete": "trier les demandes de dépannage électricien",
+  "titre_seo": "Trier les demandes de dépannage électricien : la méthode",
+  "h1": "Trier les demandes de dépannage quand on est électricien, *sans descendre de l'escabeau*",
+  "description": "Électricien : les questions à poser, les signes de danger, ce qui relève d'Enedis et ce qu'un assistant peut trier à votre place entre deux chantiers.",
+  "chapo": "Vous avez un câble dans une main et le téléphone sonne dans la poche. Au bout du fil, une prise morte depuis des mois, présentée comme une urgence. L'appel suivant, lui, parle d'un tableau qui grésille, et vous ne décrochez pas parce que vous venez de remonter.",
+  "reponse_courte": "Pour trier les demandes de dépannage, un électricien a besoin de quatre réponses avant de rappeler : y a-t-il un danger, les voisins ont-ils du courant, qu'est-ce qui ne marche plus, et depuis quand. Un formulaire ou un assistant peut poser ces questions. Il ne pose jamais de diagnostic, et tout signe de danger sort aussitôt du circuit normal.",
+  "a_retenir": [
+    "Le danger se demande en premier, avant le nom et l'adresse.",
+    "Une partie des pannes vient du réseau : elles concernent Enedis, pas vous.",
+    "Le devis est obligatoire pour un dépannage électrique, même si l'appel a été bien trié.",
+    "Un assistant classe et note. L'électricien décide et diagnostique."
+  ],
+  "sections": [
+    {
+      "titre": "Pourquoi ces appels vous coûtent plus que leur durée",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Un appel de deux minutes sur un chantier n'en prend jamais deux. Il faut poser l'outil, descendre, enlever les gants, chercher de quoi noter, puis retrouver quel conducteur allait où. Si vous étiez en train de repérer des circuits, vous recommencez parfois depuis le début.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Le vrai problème n'est pourtant pas le nombre d'appels. C'est qu'ils arrivent tous avec le même mot : « urgent ». Le client ne ment pas, il n'a simplement aucun moyen de savoir si son disjoncteur qui saute annonce une bouilloire fatiguée ou un défaut sérieux. Trier, c'est lui poser les questions qui permettent de le savoir à sa place.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "exemple",
+          "texte": "Un électricien reçoit 6 appels de dépannage par jour sur ses chantiers.",
+          "elements": [
+            "Chaque appel l'interrompt 8 minutes, reprise du travail comprise : 48 minutes par jour.",
+            "Si 4 appels sur 6 peuvent attendre le soir, il récupère 32 minutes par jour.",
+            "Le soir, il rappelle ces 4 personnes en 3 minutes chacune, fiche en main : 12 minutes.",
+            "Bilan : 20 minutes gagnées par jour, et surtout quatre interruptions de moins. Remplacez ces hypothèses par votre propre semaine."
+          ],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Les quatre questions qui trient presque tout",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Inutile de prévoir vingt questions, personne n'y répondra. Celles-ci suffisent à placer une demande dans la bonne case, à condition de respecter l'ordre.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "etapes",
+          "texte": "",
+          "elements": [
+            "**Y a-t-il de la fumée, une odeur de brûlé, des étincelles, un grésillement, une prise ou un tableau chaud, de l'eau près de l'installation, ou quelqu'un a-t-il pris une décharge ?** Un seul oui, et on quitte le questionnaire.",
+            "**Vos voisins ont-ils du courant ?** TotalEnergies pose la même question dans son guide sur les pannes [1].",
+            "**Qu'est-ce qui ne marche plus : une prise, une pièce, tout le logement ?** Si aucun danger n'est signalé, demandez une photo prise à distance, sans rien ouvrir ni toucher.",
+            "**Depuis quand, et qu'est-ce qui a changé ?** Un appareil neuf, des travaux récents, un trou percé dans un mur : ces indices orientent votre rappel."
+          ],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Ajoutez l'adresse, l'étage et un numéro de rappel. Ne collectez pas ce qui ne sert pas à l'intervention. La marque du tableau ou la section des câbles, vous les verrez sur place.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Quel appel va dans quelle case",
+      "blocs": [
+        {
+          "type": "tableau",
+          "texte": "",
+          "elements": [],
+          "entetes": [
+            "Ce que dit le client",
+            "Case",
+            "Ce qui se passe"
+          ],
+          "lignes": [
+            [
+              "Fumée, flammes, odeur de brûlé, personne électrisée",
+              "Danger",
+              "S'éloigner, appeler le 18 ou le 112, vous êtes prévenu ensuite"
+            ],
+            [
+              "Grésillement, étincelles, eau ou chaleur au compteur, au tableau ou à une prise",
+              "Danger",
+              "S'éloigner, ne rien toucher, appeler le numéro d'urgence d'Enedis, ou le 18 ou le 112 au moindre doute"
+            ],
+            [
+              "Plus rien, et les voisins non plus",
+              "Réseau",
+              "Orientation vers Enedis, sans déplacement"
+            ],
+            [
+              "Plus rien, mais les voisins ont du courant",
+              "À rappeler vite",
+              "Fiche et photo sur votre téléphone"
+            ],
+            [
+              "Le disjoncteur saute quand on lance le four",
+              "Dans la journée",
+              "Rappel à votre prochaine pause"
+            ],
+            [
+              "Une prise morte depuis des mois, sans échauffement",
+              "Rendez-vous",
+              "Créneau proposé dans une tournée"
+            ],
+            [
+              "Ajouter des prises, changer un tableau",
+              "Projet",
+              "Visite et devis, pas du dépannage"
+            ]
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Deux cases méritent un mot de plus. Pour la panne de réseau, la règle est simple : quand le problème vient du réseau public, c'est à Enedis d'intervenir [1]. Pour l'installation intérieure, le client peut appeler l'électricien de son choix [1]. Dire cela au téléphone vous évite un déplacement pour rien, et le client s'en souviendra.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Pour la case « dans la journée », gardez une exception. Un congélateur de commerce ou un logement sans chauffage en hiver changent la priorité. Demandez seulement : « La coupure met-elle quelqu'un en difficulté ? », par oui ou par non, sans faire préciser ni noter l'état de santé. Un oui fait sonner votre téléphone tout de suite, et le message rappelle d'appeler le 15 ou le 112 si une vie est en jeu.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Les signes de danger ne se trient pas",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Une fumée ou un départ de feu ne passe pas par un formulaire. ENGIE rappelle le réflexe : contacter les pompiers au 18, ou au 112 depuis un mobile [2]. Des étincelles ou des grésillements anormaux sur une installation comptent aussi parmi les signes à prendre au sérieux [2]. En cas d'urgence sur l'installation, le guide renvoie vers le numéro Urgence Électricité d'Enedis [2].",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Le même guide demande de ne jamais manipuler un câble, un coffret ou un disjoncteur endommagé [2]. Votre message automatique doit donc rester prudent. Il ne dit pas « réarmez pour voir », il ne fait pas ouvrir le tableau, il ne fait pas toucher une prise chaude. Il fait s'éloigner et appeler le bon numéro d'urgence.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "En cas de doute, l'appel monte d'une case, jamais l'inverse. Vous serez dérangé quelques fois pour rien. C'est le prix normal d'un tri fait correctement.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Ce qu'un assistant peut faire, et ce qu'il ne doit pas toucher",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Commencez sans intelligence artificielle. Un message d'accueil qui donne la consigne de danger, puis renvoie vers un court formulaire par SMS, peut déjà absorber une partie des appels. Si vous travaillez seul et recevez deux demandes par jour, arrêtez-vous là.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Un assistant vocal devient utile quand vos clients préfèrent parler, ou quand plusieurs équipes se partagent les dépannages. Il décroche, pose les quatre questions, reformule, puis vous envoie une fiche lisible en dix secondes. Il peut aussi proposer un créneau dans le secteur où vous êtes déjà le lendemain.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Il a ses limites. Deux chercheurs interrogés par le laboratoire de la CNIL sur les assistants vocaux grand public notaient que les utilisateurs doivent parfois répéter plusieurs fois pour se faire comprendre [5]. Un client paniqué parle vite et mal. Prévoyez donc un mot ou une touche qui fait sonner votre portable, et relisez les fiches chaque soir pendant les premières semaines.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "liste",
+          "texte": "Trois choses restent chez vous, quoi que promette le vendeur de l'outil :",
+          "elements": [
+            "**Le diagnostic.** L'assistant répète ce que dit le client, il n'en déduit pas une cause.",
+            "**Le prix d'une réparation.** Il peut lire votre barème, pas chiffrer une panne qu'il n'a pas vue.",
+            "**La consigne technique.** Aucune manipulation du tableau conseillée à distance par une machine."
+          ],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Si les appels sont enregistrés, chaque interlocuteur doit en être informé au moment de son appel, ainsi que de son droit d'opposition [6]. Cette information peut être donnée par un message en début d'appel [6]. Notre article sur [le RGPD et l'IA en entreprise](/blog/rgpd-ia-pme/) détaille les autres réflexes.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Trier ne dispense pas du devis",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Une demande bien qualifiée donne envie d'aller vite et d'annoncer un prix au téléphone. Attention : le devis est obligatoire pour les prestations de dépannage, de réparation et d'entretien, et l'électricité fait partie des métiers concernés [3][4]. Un professionnel qui n'en remet pas s'expose à une amende administrative [3].",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "L'Institut national de la consommation précise ce que le client doit pouvoir connaître : le taux horaire de la main-d'œuvre, les frais de déplacement s'ils existent, et le caractère gratuit ou payant du devis [4]. Si vous avez un site internet, le barème de vos principales prestations doit y figurer [4]. C'est une contrainte, mais aussi votre meilleur filtre : celui qui a lu vos frais de déplacement avant d'appeler ne les découvre pas sur le palier.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Faites travailler le tri pour vous. Le message qui confirme le rendez-vous peut rappeler ces montants et renvoyer vers le barème. Le devis détaillé, lui, est remis avant toute signature de contrat [4]. Établissez-le une fois la panne vue, avant de commencer.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Mettre le tri en place, étape par étape",
+      "blocs": [
+        {
+          "type": "etapes",
+          "texte": "",
+          "elements": [
+            "**Notez vos appels pendant cinq jours** : le motif, et la case du tableau où il aurait dû aller.",
+            "**Écrivez votre consigne de danger** en deux phrases, et placez-la au début de votre annonce.",
+            "**Créez le formulaire** avec les quatre questions et l'envoi de photo, puis testez-le auprès d'un proche qui n'y connaît rien.",
+            "**Bloquez deux moments de rappel** par jour, par exemple à la pause de midi et en fin de chantier, et annoncez-les au client.",
+            "**Recomptez après deux semaines.** Si les appels vous interrompent encore autant, un assistant se justifie."
+          ],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Pour voir comment ces fiches peuvent rejoindre votre planning, consultez notre page [IA pour les électriciens](/metiers/electricien/). Et si vos demandes sont bien triées mais que la facturation déborde, le [guide de la facture électronique pour les artisans](/blog/facture-electronique-artisan-batiment/) prend le relais.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Comment savoir si une panne est une vraie urgence ?",
+      "reponse": "Cherchez d'abord le danger : fumée, odeur de brûlé, étincelles, grésillement, chaleur, eau près de l'installation, personne électrisée. Vient ensuite la situation du logement, par exemple une coupure totale avec une personne fragile sur place. Une prise isolée, froide et muette depuis des semaines peut attendre un rendez-vous."
+    },
+    {
+      "question": "Le client doit-il appeler un électricien ou Enedis ?",
+      "reponse": "Si la panne vient du réseau public, c'est Enedis. Si elle vient de l'installation intérieure, le client choisit son électricien [1]. Demander si les voisins ont du courant donne une première indication."
+    },
+    {
+      "question": "Puis-je donner un prix de dépannage par téléphone ?",
+      "reponse": "Vous pouvez annoncer votre taux horaire et vos frais de déplacement. Cela ne remplace pas le devis, obligatoire pour un dépannage électrique [3][4]."
+    },
+    {
+      "question": "Un assistant peut-il conseiller au client de réarmer son disjoncteur ?",
+      "reponse": "Mieux vaut l'interdire. Une machine ne voit ni l'état du tableau ni la cause du déclenchement. Elle recueille la demande, donne la consigne de sécurité que vous avez écrite, et vous transmet la fiche."
+    }
+  ],
+  "cta_titre": "Combien d'appels pouvaient *attendre ce soir* ?",
+  "cta_texte": "En 45 minutes, on reprend votre semaine d'appels avec vous et on vous dit si un formulaire suffit ou si un assistant se justifie. L'audit est gratuit et sans engagement.",
+  "sources": [
+    {
+      "url": "https://www.totalenergies.fr/particuliers/electricite/tout-savoir-electricite/panne-electricite",
+      "titre": "Panne d'électricité : que faire ?",
+      "editeur": "TotalEnergies",
+      "extraits": [
+        {
+          "affirmation": "Vérifier si les voisins ont du courant.",
+          "citation": "Les voisins sont-ils également privés d'électricité ?"
+        },
+        {
+          "affirmation": "Panne du réseau public : Enedis.",
+          "citation": "vous devez faire appel à Enedis"
+        },
+        {
+          "affirmation": "Installation intérieure : électricien au choix.",
+          "citation": "faire appel à l'électricien de votre choix"
+        }
+      ]
+    },
+    {
+      "url": "https://particuliers.engie.fr/electricite/conseils-electricite/conseils-installation-electrique/urgence-electricite.html",
+      "titre": "Urgence électricité : que faire en cas de danger ?",
+      "editeur": "ENGIE",
+      "extraits": [
+        {
+          "affirmation": "Numéros des pompiers.",
+          "citation": "contactez les pompiers au 18 ou le 112 depuis un téléphone mobile"
+        },
+        {
+          "affirmation": "Ne pas manipuler un équipement endommagé.",
+          "citation": "N'essayez jamais de manipuler un câble, un coffret ou un disjoncteur endommagé"
+        },
+        {
+          "affirmation": "Signes de danger.",
+          "citation": "Des étincelles ou bruits de grésillements anormaux au niveau d'une installation électrique"
+        },
+        {
+          "affirmation": "Numéro d'urgence d'Enedis.",
+          "citation": "composez le numéro Urgence Électricité d'Enedis"
+        }
+      ]
+    },
+    {
+      "url": "https://www.service-public.gouv.fr/particuliers/actualites/A16830",
+      "titre": "Doit-on signer un devis ou un contrat avant de faire réaliser des travaux dans son logement ?",
+      "editeur": "Service-Public.gouv.fr",
+      "extraits": [
+        {
+          "affirmation": "Devis obligatoire pour le dépannage.",
+          "citation": "obligatoire pour les prestations de dépannage, de réparation et d'entretien"
+        },
+        {
+          "affirmation": "Amende en l'absence de devis.",
+          "citation": "s'expose à une amende administrative"
+        }
+      ]
+    },
+    {
+      "url": "https://www.inc-conso.fr/content/prestations-de-depannage-de-reparation-et-dentretien-une-meilleure-information-sur-les-prix",
+      "titre": "Prestations de dépannage, de réparation et d'entretien : une meilleure information sur les prix",
+      "editeur": "Institut national de la consommation",
+      "extraits": [
+        {
+          "affirmation": "L'électricité est concernée.",
+          "citation": "la serrurerie, l'électricité"
+        },
+        {
+          "affirmation": "Devis avant signature.",
+          "citation": "préalablement à toute signature de contrat"
+        },
+        {
+          "affirmation": "Taux horaire.",
+          "citation": "le taux horaire de la main d'œuvre"
+        },
+        {
+          "affirmation": "Frais de déplacement.",
+          "citation": "les frais de déplacement s'ils existent"
+        },
+        {
+          "affirmation": "Devis gratuit ou payant.",
+          "citation": "la gratuité ou le caractère payant du devis"
+        },
+        {
+          "affirmation": "Barème sur le site internet.",
+          "citation": "publier le barème des prix des principales prestations proposées"
+        },
+        {
+          "affirmation": "Sur leur site.",
+          "citation": "sur leur site Internet"
+        }
+      ]
+    },
+    {
+      "url": "https://linc.cnil.fr/julia-velkovska-et-moustafa-zouinar-assistants-vocaux-un-veritable-fosse-entre-les-discours",
+      "titre": "Julia Velkovska et Moustafa Zouinar : « Assistants vocaux : un véritable fossé entre les discours promotionnels et la réalité des usages »",
+      "editeur": "LINC, laboratoire d'innovation de la CNIL",
+      "extraits": [
+        {
+          "affirmation": "Il faut parfois répéter.",
+          "citation": "Les utilisateurs doivent parfois répéter leurs énoncés plusieurs fois pour se faire comprendre"
+        }
+      ]
+    },
+    {
+      "url": "https://cnil.fr/fr/cnil-direct/question/enregistrement-ou-ecoute-des-conversations-telephoniques-faut-il-informer-ses",
+      "titre": "Enregistrement ou écoute des conversations téléphoniques : faut-il informer ses clients/usagers ?",
+      "editeur": "CNIL",
+      "extraits": [
+        {
+          "affirmation": "Information au moment de l'appel.",
+          "citation": "doit être informé au moment de son appel"
+        },
+        {
+          "affirmation": "Droit d'opposition.",
+          "citation": "De son droit d'opposition"
+        },
+        {
+          "affirmation": "Message en début d'appel.",
+          "citation": "Cette information peut être réalisée par la diffusion d'un message en début d'appel"
+        }
+      ]
+    }
+  ],
+  "publie_le": "2026-12-26"
+}

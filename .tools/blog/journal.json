@@ -65,5 +65,22 @@
     "statut": "publié",
     "slug": "reduire-invendus-boulangerie-ruptures",
     "empreinte": "1f369d2b348505d3"
+  },
+  {
+    "date": "2026-12-26",
+    "sujet": "avocat|ia accueil client cabinet avocat déontologie",
+    "statut": "écarté",
+    "raison": "Page source illisible (réponse 404) : https://cnb.avocat.fr/medias/guide-deontologie-ia-6a048e07e1da26.95758581.pdf",
+    "illisibles": [
+      "cnb.avocat.fr"
+    ],
+    "empreinte": "0acfdfd79a4637d7"
+  },
+  {
+    "date": "2026-12-26",
+    "sujet": "electricien|trier les demandes de dépannage électricien",
+    "statut": "publié",
+    "slug": "trier-demandes-depannage-electricien",
+    "empreinte": "9746cba436d0064b"
   }
 ]
