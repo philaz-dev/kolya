@@ -1,0 +1,389 @@
+{
+  "slug": "ia-accueil-client-cabinet-avocat",
+  "metier": "avocat",
+  "metier_label": "Cabinet d'avocat",
+  "requete": "IA accueil client cabinet avocat déontologie",
+  "titre_seo": "IA et accueil client au cabinet d'avocat : la déontologie",
+  "h1": "L'IA à l'accueil d'un cabinet d'avocat : *ce que la déontologie permet*",
+  "description": "Secret professionnel, conflit d'intérêts, honoraires : ce qu'un cabinet d'avocat peut confier à l'IA lors des premiers échanges, et ce qu'il doit garder.",
+  "chapo": "Vingt minutes au téléphone pour comprendre que l'affaire relève d'un autre barreau, ou d'une matière que vous ne pratiquez pas. Le soir, trois longs messages racontent, l'un un divorce, l'autre un licenciement, le dernier une succession. Rien de tout cela n'est facturé, et tout demande votre attention.",
+  "reponse_courte": "L'IA peut aider à l'accueil client d'un cabinet d'avocat si elle s'en tient à l'orientation : matière concernée, urgence, rendez-vous. Les noms passent par un espace sécurisé qu'elle ne lit pas. La déontologie impose de protéger le secret professionnel, et la personne doit savoir qu'elle parle à une machine. Le récit de l'affaire, la vérification des conflits d'intérêts et tout conseil juridique restent entre les mains de l'avocat.",
+  "a_retenir": [
+    "Collectez de quoi orienter la demande, pas de quoi la traiter.",
+    "Aucune information couverte par le secret ne doit partir vers une IA générative.",
+    "Le contrôle des conflits d'intérêts vient avant le récit, pas après.",
+    "Un bon formulaire sans IA suffit à beaucoup de cabinets."
+  ],
+  "sections": [
+    {
+      "titre": "Où part le temps des premiers échanges",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Un premier contact mélange quatre choses que l'on gagne à séparer. Savoir si l'affaire est dans votre matière. Savoir s'il y a un délai qui court. Vérifier que vous pouvez accepter le dossier. Et enfin comprendre l'histoire. Les trois premières prennent quelques minutes, à condition que la quatrième n'ait pas déjà commencé.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Or le prospect commence toujours par l'histoire. C'est humain, et c'est souvent ce qui l'amène à vous faire confiance. L'objectif n'est donc pas de supprimer cet échange, mais de le placer au bon moment : lors d'un rendez-vous préparé, dont la personne connaît la durée et le prix.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "exemple",
+          "texte": "Un cabinet de deux avocats reçoit 15 nouvelles demandes par semaine.",
+          "elements": [
+            "Chaque demande occupe un avocat 20 minutes avant tout rendez-vous : 300 minutes, soit 5 heures par semaine.",
+            "Si 6 demandes sur 15 sont hors matière et réorientées sans son intervention, il récupère 2 heures.",
+            "Si les 9 autres arrivent avec une fiche et ne prennent plus que 10 minutes, il récupère encore 1 h 30.",
+            "Bilan : 3 h 30 par semaine. Ces chiffres sont des hypothèses : comptez vos propres demandes pendant quinze jours."
+          ],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Ce que dit la déontologie, avant de choisir un outil",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Le secret professionnel de l'avocat est d'ordre public, général, absolu et illimité dans le temps [2]. Il vaut quels qu'en soient les supports, matériels ou immatériels, et il s'étend jusqu'au nom des clients et à l'agenda de l'avocat [2]. Un outil de prise de rendez-vous est donc déjà concerné, même sans une ligne sur le fond du dossier.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Le Conseil national des barreaux a publié un guide consacré à la déontologie et à l'intelligence artificielle. Le Village de la Justice, qui en a publié une lecture, en retient une consigne nette : ne jamais transmettre d'informations couvertes par le secret professionnel à une IA générative [1]. Autrement dit, pas de copier-coller du message d'un prospect dans un outil grand public, même pour gagner deux minutes.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Une personne qui vous écrit pour la première fois n'est pas encore votre cliente. Traitez pourtant son message avec les mêmes précautions : elle se confie à un avocat, et elle sera peut-être votre cliente demain. En cas d'hésitation sur un outil précis, interrogez votre Ordre avant de le mettre en service.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Troisième règle, la plus simple à appliquer : quand un robot conversationnel répond au client, celui-ci doit le savoir [1]. Faites de même pour un prospect, dès la première ligne.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Ce que l'on peut confier, ce que l'on garde",
+      "blocs": [
+        {
+          "type": "tableau",
+          "texte": "",
+          "elements": [],
+          "entetes": [
+            "Étape du premier contact",
+            "Peut être automatisé",
+            "Reste à l'humain"
+          ],
+          "lignes": [
+            [
+              "Répondre aux questions pratiques",
+              "Matières traitées, adresse, horaires, tarif du premier rendez-vous",
+              "Toute question qui commence par « dans mon cas »"
+            ],
+            [
+              "Orienter",
+              "Choix d'une matière dans une liste fermée",
+              "Les demandes qui touchent plusieurs matières"
+            ],
+            [
+              "Repérer l'urgence",
+              "Demander si un courrier officiel, une convocation ou une date existe",
+              "L'avocat lit l'acte et apprécie le délai"
+            ],
+            [
+              "Contrôler les conflits d'intérêts",
+              "Recueillir le nom des parties dans un espace sécurisé",
+              "La vérification et la décision, par l'avocat"
+            ],
+            [
+              "Fixer le rendez-vous",
+              "Proposer les créneaux, confirmer, rappeler",
+              "L'avocat accepte ou refuse la mission"
+            ],
+            [
+              "Conseiller",
+              "Rien",
+              "Tout, par l'avocat seul"
+            ]
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "La ligne des conflits mérite qu'on s'y arrête. L'avocat ne peut être le conseil de plus d'un client dans une même affaire s'il y a conflit entre leurs intérêts [2]. Si l'époux vous raconte tout avant que vous découvriez que l'épouse est déjà cliente, le mal est fait. Demandez donc le nom de la partie adverse dès le début, et reportez le récit après la vérification.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "La lecture du guide le souligne d'ailleurs : la gestion des conflits d'intérêts suppose une vigilance accrue dans l'utilisation de l'IA [1]. Un outil qui garderait la mémoire d'une conversation et la réutiliserait dans une autre poserait un vrai problème. Posez la question par écrit à l'éditeur.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Un accueil qui pose les bonnes questions, et seulement celles-là",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Voici une trame courte. Elle fonctionne dans un formulaire comme dans un assistant, à une condition : des boutons et des listes, sans champ libre transmis à une IA générative. Sinon, un prospect finira par y écrire ce que le secret protège.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "etapes",
+          "texte": "",
+          "elements": [
+            "**Annoncer la couleur** : « Je suis l'assistant automatique du cabinet. Je ne donne pas de conseil juridique. »",
+            "**Prévenir** : « Merci de ne pas décrire votre affaire ici ni de joindre de pièces. »",
+            "**Faire choisir la matière** dans une liste, avec une case « je ne sais pas ».",
+            "**Demander s'il existe une date** : audience, convocation, courrier reçu d'un tribunal ou d'un commissaire de justice.",
+            "**Recueillir les noms** de la personne et de la partie adverse, avec un numéro de rappel, dans un espace que l'IA générative ne lit pas.",
+            "**Proposer un créneau**, avec la durée et le prix du premier rendez-vous. L'outil ne voit que des créneaux libres, jamais le contenu de l'agenda."
+          ],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Dès qu'une date est mentionnée, la demande quitte le circuit. Elle arrive tout de suite chez une personne, qui rappelle. L'assistant ne doit jamais écrire qu'un délai est respecté ou dépassé, ni laisser entendre que le cabinet a accepté le dossier. Ajoutez deux boutons visibles dès l'ouverture. « Je suis en danger » affiche le 17 et le 112. « Un proche est en garde à vue » affiche la ligne d'urgence du cabinet ou, à défaut, le contact de l'Ordre.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Prévoyez aussi un vrai numéro pour ceux qui n'aiment pas écrire. Certaines personnes ne raconteront leur affaire qu'à une voix, et c'est leur droit.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Données sensibles : le prospect écrira quand même trop",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Même prévenu, quelqu'un finira par vouloir raconter son état de santé, sa religion ou sa vie intime, dès qu'un champ libre le permet. La CNIL a prévu ce cas pour les chatbots : elle recommande une mise en garde invitant les personnes à s'abstenir de communiquer des données sensibles, et un système de purge, immédiat ou au moins régulier [3].",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Elle rappelle aussi que la conversation avec un chatbot ne peut conduire à elle seule à des décisions importantes pour la personne [3]. Pour un cabinet, la traduction est directe : l'outil peut dire « nous ne traitons pas cette matière », mais le refus d'un dossier dans votre domaine passe par un avocat.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "liste",
+          "texte": "Quatre questions à poser à l'éditeur, par écrit :",
+          "elements": [
+            "Où sont hébergées les conversations, et qui peut les lire chez vous ?",
+            "Servent-elles à entraîner un modèle, le vôtre ou celui d'un fournisseur ?",
+            "Au bout de combien de jours sont-elles effacées, et puis-je le régler ?",
+            "Le nom des parties peut-il rester hors de l'IA, dans mon logiciel de cabinet ?"
+          ],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Une réponse floue suffit pour passer votre chemin. Notre article sur [le RGPD et l'IA](/blog/rgpd-ia-pme/) aide à relire le contrat de sous-traitance.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Parler d'honoraires plus tôt",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Beaucoup d'échanges non facturés durent parce que personne n'a osé parler d'argent. Pourtant, sauf exception, notamment en cas d'urgence, une convention d'honoraires doit être conclue [4]. Le sujet viendra de toute façon : autant l'aborder en premier.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Les honoraires sont fixés librement par l'avocat, en accord avec le client [4]. Rien ne vous empêche donc d'annoncer le prix du premier rendez-vous dans le message de confirmation. Ceux qui cherchaient un avis gratuit par téléphone le sauront tout de suite, les autres viendront préparés.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "L'outil peut transmettre ce tarif affiché. Il ne doit pas estimer le coût d'une procédure ni les chances de succès.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Par quoi commencer, sans se tromper d'outil",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Un cabinet qui reçoit quelques demandes par semaine n'a pas besoin d'intelligence artificielle. Un formulaire bien pensé, une page d'honoraires claire et un secrétariat qui suit la trame ci-dessus font l'essentiel. C'est aussi plus simple à sécuriser, à condition de vérifier l'hébergement et l'accès aux réponses.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "L'IA commence à se justifier quand les demandes arrivent en nombre, à toute heure, dans plusieurs matières ou plusieurs langues. Dans ce cas, avancez par étapes : d'abord les questions pratiques, puis l'orientation, et les rendez-vous en dernier. Relisez régulièrement les échanges du premier mois, dans un espace à accès restreint, puis effacez-les selon la durée que vous avez fixée. Une vérification systématique des résultats produits par l'IA fait partie des exigences de prudence relevées dans le guide [1].",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Pour distinguer les deux familles d'outils, lisez [chatbot ou agent IA : que choisir](/blog/chatbot-vs-agent-ia-tpe/). Si vous comparez déjà des prestataires, nos [critères pour choisir une agence IA](/blog/comment-choisir-agence-ia/) s'appliquent aussi à nous.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Un avocat peut-il mettre un chatbot sur le site de son cabinet ?",
+      "reponse": "L'usage de robots conversationnels pour répondre au client est envisagé par le guide du Conseil national des barreaux, à condition que le client le sache [1]. Restez sur l'information pratique et l'orientation, sans conseil sur une situation personnelle."
+    },
+    {
+      "question": "Puis-je copier le message d'un prospect dans une IA générative pour le résumer ?",
+      "reponse": "Non, si le message contient des informations couvertes par le secret : la consigne est de ne jamais les transmettre à une IA générative [1]. Dans le doute, considérez que c'est le cas et lisez-le vous-même."
+    },
+    {
+      "question": "L'IA peut-elle vérifier les conflits d'intérêts à ma place ?",
+      "reponse": "Non. Un formulaire sécurisé, que l'IA générative ne lit pas, peut recueillir les noms, et votre logiciel de cabinet peut signaler une correspondance. La décision d'accepter ou non le dossier vous appartient, car une recherche automatique peut signaler un simple homonyme et passer à côté d'une société liée."
+    },
+    {
+      "question": "Faut-il faire payer le premier rendez-vous ?",
+      "reponse": "C'est votre choix : les honoraires sont fixés librement, en accord avec le client [4]. L'important est de l'annoncer avant le rendez-vous, par écrit."
+    }
+  ],
+  "cta_titre": "Combien d'heures *non facturées* cette semaine ?",
+  "cta_texte": "En 45 minutes, on regarde le parcours de vos nouvelles demandes et on vous dit si un formulaire suffit ou si un assistant a sa place. L'audit est gratuit, et aucun dossier ne nous est montré.",
+  "sources": [
+    {
+      "url": "https://www.village-justice.com/articles/deontologie-des-avocats-guide-cnb,56753.html",
+      "titre": "IA et déontologie des avocats : notre lecture du guide du CNB",
+      "editeur": "Village de la Justice",
+      "extraits": [
+        {
+          "affirmation": "Secret professionnel et IA générative.",
+          "citation": "ne jamais transmettre d'informations couvertes par le secret professionnel à une IAG"
+        },
+        {
+          "affirmation": "Signaler le robot conversationnel.",
+          "citation": "lorsque des robots conversationnels sont utilisés pour répondre au client, il doit également le savoir"
+        },
+        {
+          "affirmation": "Conflits d'intérêts.",
+          "citation": "suppose une vigilance accrue dans l'utilisation de l'IA"
+        },
+        {
+          "affirmation": "Vérification des résultats.",
+          "citation": "une vérification systématique des résultats produits par l'IA"
+        }
+      ]
+    },
+    {
+      "url": "https://codedeonto.avocatparis.org/media/com_deonto/ribps/ribp_49/RIBP.pdf",
+      "titre": "Règlement intérieur du barreau de Paris",
+      "editeur": "Ordre des avocats de Paris",
+      "extraits": [
+        {
+          "affirmation": "Portée du secret.",
+          "citation": "Il est général, absolu et illimité dans le temps"
+        },
+        {
+          "affirmation": "Ordre public.",
+          "citation": "Le secret professionnel de l'avocat est d'ordre public"
+        },
+        {
+          "affirmation": "Tous supports.",
+          "citation": "quels qu'en soient les supports, matériels ou immatériels"
+        },
+        {
+          "affirmation": "Noms et agenda.",
+          "citation": "le nom des clients et l'agenda de l'avocat"
+        },
+        {
+          "affirmation": "Même affaire.",
+          "citation": "de plus d'un client dans une même affaire"
+        },
+        {
+          "affirmation": "Conflit entre clients.",
+          "citation": "s'il y a conflit entre les intérêts de ses clients"
+        }
+      ]
+    },
+    {
+      "url": "https://cnil.fr/fr/chatbots-les-conseils-de-la-cnil-pour-respecter-les-droits-des-personnes",
+      "titre": "Chatbots : les conseils de la CNIL pour respecter les droits des personnes",
+      "editeur": "CNIL",
+      "extraits": [
+        {
+          "affirmation": "Mise en garde.",
+          "citation": "une mise en garde invitant les personnes à s'abstenir de communiquer des données sensibles"
+        },
+        {
+          "affirmation": "Purge.",
+          "citation": "système de purge, immédiat ou au moins régulier"
+        },
+        {
+          "affirmation": "Pas de décision importante par le seul chatbot.",
+          "citation": "ne peut conduire à elle seule à des décisions importantes pour la personne concernée"
+        }
+      ]
+    },
+    {
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F15018",
+      "titre": "Comment un avocat est-il rémunéré ?",
+      "editeur": "Service-Public.gouv.fr",
+      "extraits": [
+        {
+          "affirmation": "Exception d'urgence.",
+          "citation": "Sauf en cas d'urgence"
+        },
+        {
+          "affirmation": "Convention d'honoraires.",
+          "citation": "une convention d'honoraires doit être conclue"
+        },
+        {
+          "affirmation": "Honoraires libres.",
+          "citation": "sont fixés librement par l'avocat, en accord avec le client"
+        }
+      ]
+    }
+  ],
+  "publie_le": "2026-12-26"
+}
