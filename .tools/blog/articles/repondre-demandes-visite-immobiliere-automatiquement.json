@@ -1,0 +1,387 @@
+{
+  "slug": "repondre-demandes-visite-immobiliere-automatiquement",
+  "metier": "agence-immobiliere",
+  "metier_label": "Agence immobilière",
+  "requete": "répondre aux demandes de visite immobilière automatiquement",
+  "titre_seo": "Répondre automatiquement aux demandes de visite immobilière",
+  "h1": "Répondre aux demandes de visite immobilière automatiquement, *même à 22 h*",
+  "description": "Demandes de visite reçues le soir : ce qu'une agence immobilière peut automatiser, les questions permises en location et le moment où l'agent reprend la main.",
+  "chapo": "L'annonce est en ligne depuis 18 h. À 22 h, sept personnes ont demandé à visiter, et la boîte de l'agence ne sera ouverte que demain, après la réunion du matin. Entre-temps, les plus pressés auront écrit ailleurs.",
+  "reponse_courte": "Oui, une agence peut répondre aux demandes de visite immobilière automatiquement, le soir et le week-end. L'assistant accuse réception, donne les informations de l'annonce, pose deux ou trois questions utiles et propose des créneaux réels de l'agenda. Il se présente comme une IA, ne réclame aucun justificatif avant la visite et n'écarte personne. Le choix d'un candidat et la négociation restent à l'agent et au propriétaire.",
+  "a_retenir": [
+    "Une réponse utile propose un créneau. Un simple accusé de réception fait seulement patienter.",
+    "En location, la CNIL déconseille d'exiger des justificatifs avant la visite.",
+    "L'assistant donne à chacun les mêmes informations et pose les mêmes questions, dans le même ordre.",
+    "Si l'annonce ou l'agenda ne sont pas à jour, l'automatisation enverra des gens visiter un bien déjà vendu."
+  ],
+  "sections": [
+    {
+      "titre": "Pourquoi la demande du soir vous échappe",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Beaucoup d'acquéreurs consultent les annonces une fois leur journée finie. Ils écrivent souvent pour plusieurs biens, et une date de visite proposée tout de suite peut faire la différence. Votre négociateur, lui, est en visite, en rendez-vous d'estimation ou chez lui. Personne n'est en faute, les horaires ne se croisent pas.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Vos confrères ne sont pas tous lents. Selon une enquête d'iad, près des trois quarts des agences parisiennes répondent aux demandes de visite d'appartement en un jour ou moins, et 17,8 % prennent deux à trois jours [1]. À lire avec prudence : iad est un réseau immobilier, donc un concurrent, et la page ne donne pas le nombre d'agences interrogées. Dans la capitale au moins, répondre le lendemain n'a donc rien d'exceptionnel.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Regardez votre propre boîte. Prenez les demandes des quatre dernières semaines, notez l'heure d'arrivée, l'heure de la première vraie réponse, et si une visite a suivi. Séparez vente et location. Un studio à louer reçoit des demandes en rafale, une maison à vendre en reçoit peu, et chacune compte.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Répondre aux demandes de visite immobilière automatiquement : le bon scénario",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Un bon échange tient en quelques messages. La personne écrit depuis le portail, votre site ou par SMS. L'assistant retrouve le bien concerné, confirme qu'il est toujours disponible, répond aux questions dont la réponse figure dans le dossier, puis propose deux ou trois créneaux déjà ouverts dans l'agenda du négociateur.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Tout repose sur la source des réponses. Étage, charges, taxe foncière, diagnostic énergétique, stationnement : l'assistant lit la fiche du bien, et rien d'autre. Si l'information manque, il le dit et transmet la question. Un montant de charges inventé à 22 h devient une dispute le jour de la visite.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "tableau",
+          "texte": "",
+          "elements": [],
+          "entetes": [
+            "Demande reçue",
+            "Réponse de l'assistant",
+            "Ce qui revient à l'agent"
+          ],
+          "lignes": [
+            [
+              "« Est-ce toujours disponible ? »",
+              "Oui ou non selon la fiche, puis des créneaux",
+              "Mettre la fiche à jour dès qu'une offre est acceptée"
+            ],
+            [
+              "« Le prix est-il négociable ? »",
+              "Aucun avis, proposition de rappel",
+              "La réponse, en accord avec le vendeur"
+            ],
+            [
+              "« Quelle est l'adresse exacte ? »",
+              "Le quartier, et l'adresse après confirmation du rendez-vous",
+              "Décider de la règle avec le propriétaire"
+            ],
+            [
+              "« Je vends aussi mon appartement »",
+              "Remerciement et rappel prioritaire",
+              "L'appel d'estimation, le jour même"
+            ],
+            [
+              "« Mon dossier peut-il passer ? »",
+              "Les conditions demandées, les mêmes pour tous",
+              "L'étude du dossier, puis la décision avec le propriétaire"
+            ]
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "La quatrième ligne mérite une alerte. Une personne qui cherche à acheter et qui a un logement à vendre est peut-être votre prochain mandat. Elle ne doit pas dormir dans une boîte de réception.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Location : les questions que l'assistant peut poser, et les autres",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "C'est le point où un outil mal réglé vous met en difficulté. Pour la CNIL, pendant la recherche, seules les données utiles à cette démarche ont leur place, à commencer par l'identité de la personne [2]. Les agences ne devraient pas conditionner la visite à la fourniture de justificatifs, notamment financiers [2].",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Un assistant qui réclame trois bulletins de salaire avant de donner un rendez-vous va donc trop loin. Il peut en revanche annoncer les conditions demandées, notamment de ressources, et inviter la personne à préparer ses documents pour l'après-visite [2].",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "liste",
+          "texte": "En pratique, nous vous conseillons ce partage :",
+          "elements": [
+            "**à demander avant la visite :** le nom, un moyen de contact, le bien concerné, les disponibilités, la date d'emménagement souhaitée ;",
+            "**à garder pour après la visite :** les bulletins de salaire et tous les autres justificatifs ;",
+            "**à ne jamais demander :** l'origine, la santé, la grossesse, la situation de famille ou la religion."
+          ],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Le deuxième risque est la discrimination. Le choix d'un locataire doit reposer uniquement sur des critères objectifs, comme les revenus et les garanties [3]. Les peines vont jusqu'à trois ans d'emprisonnement et 45 000 € d'amende pour une personne physique [3]. Et si le propriétaire vous souffle un tri inacceptable, votre rôle d'intermédiaire ne vous met pas à l'abri d'une mise en cause en justice [4].",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "liste",
+          "texte": "Trois réglages limitent ce risque :",
+          "elements": [
+            "les mêmes questions pour tout le monde, dans le même ordre, sans commentaire sur le nom, l'accent ou la situation de famille ;",
+            "aucun score et aucun refus automatique : quand il y a plus de demandes que de créneaux, une règle neutre et écrite, par exemple l'ordre d'arrivée ;",
+            "une trace des échanges relue par un responsable, accessible à lui seul, signalée aux candidats et effacée au bout d'un délai que vous fixez."
+          ],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Ce que la personne qui écrit doit savoir",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Le règlement européen sur l'IA prévoit que les personnes soient informées qu'elles interagissent avec un système d'IA [5]. Vérifiez que votre outil l'annonce dès le premier message. Une ligne suffit : « Je suis l'assistant automatique de l'agence, Claire reprend votre demande demain à 9 h. » C'est honnête, et cela rassure sur la suite.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "La CNIL ajoute deux réflexes pour les robots de conversation : inviter les gens à ne pas communiquer de données sensibles, et prévoir une purge régulière quand il en arrive quand même [6]. Un candidat raconte volontiers une séparation ou un problème de santé pour expliquer son déménagement. Ces confidences n'ont rien à faire dans votre fichier. La CNIL rappelle aussi qu'un tel échange ne peut conduire à lui seul à une décision importante pour la personne [6].",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Dernière vérification, propre à la profession : l'agent immobilier doit détenir un mandat écrit avant toute opération d'entremise ou de négociation [7]. L'assistant ne doit donc proposer que les biens dont le mandat est signé et en cours. Un bien « bientôt chez nous » aperçu dans le logiciel ne sort pas.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Quand une solution simple suffit",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Avec une dizaine de demandes par semaine, n'achetez pas d'assistant. Un message automatique bien écrit et un lien de réservation font l'essentiel. Votre logiciel de transaction propose peut-être déjà ces deux fonctions, vérifiez.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "exemple",
+          "texte": "Une agence reçoit 60 demandes par mois hors horaires d'ouverture. Les taux ci-dessous sont des hypothèses, remplacez-les par vos relevés.",
+          "elements": [
+            "Aujourd'hui, 15 demandes sur 60 aboutissent à une visite.",
+            "Avec un créneau proposé dans la soirée, supposons 21 visites sur 60.",
+            "Gain : 6 visites par mois. S'il faut 12 visites pour une vente, cela fait une vente de plus tous les deux mois.",
+            "Si vos visites supplémentaires sont mal qualifiées, le gain réel sera plus faible."
+          ],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Le résultat dépend aussi de votre capacité à tenir les rendez-vous. Six visites de plus sans négociateur disponible, c'est six déceptions. Pour comparer les deux familles d'outils, lisez [chatbot ou agent IA](/blog/chatbot-vs-agent-ia-tpe/).",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Mettre en place la réponse du soir en un mois",
+      "blocs": [
+        {
+          "type": "etapes",
+          "texte": "",
+          "elements": [
+            "**Semaine 1, relevez.** Heure d'arrivée, délai de réponse, visite obtenue ou non, vente et location séparées.",
+            "**Nettoyez les fiches.** Disponibilité, charges, diagnostics, consignes d'accès et mandat en cours.",
+            "**Ouvrez de vrais créneaux.** Deux plages par négociateur et par semaine, bloquées dans l'agenda, avec le temps de trajet.",
+            "**Semaine 2, réglez la réponse simple.** Un message, un lien de réservation, un nom de contact.",
+            "**Semaine 3, testez l'assistant** sur cinq biens, en relisant chaque conversation le lendemain matin.",
+            "**Semaine 4, décidez.** Comptez les visites obtenues et tenues, puis élargissez ou arrêtez."
+          ],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Prévoyez aussi le rappel de la veille, avec un bouton pour annuler. Un rendez-vous annulé à temps se redonne au candidat suivant. Si vous hésitez sur l'ampleur du projet, [l'audit gratuit](/audit-ia-gratuit/) sert à trancher.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Une agence peut-elle demander des justificatifs avant la visite d'une location ?",
+      "reponse": "La CNIL indique que la visite ne devrait pas être conditionnée à la fourniture de justificatifs, notamment financiers [2]. Vous pouvez annoncer les conditions de ressources et laisser la personne préparer son dossier pour la suite."
+    },
+    {
+      "question": "L'assistant peut-il choisir qui aura une visite ?",
+      "reponse": "Mieux vaut l'interdire. Laissez-le attribuer les créneaux selon une règle neutre, comme l'ordre d'arrivée. Toute sélection sur dossier revient à l'agent et au propriétaire, sur des critères objectifs [3]."
+    },
+    {
+      "question": "Faut-il prévenir que c'est une IA qui répond ?",
+      "reponse": "Oui, dès le premier message. Le règlement européen prévoit que les personnes soient informées qu'elles interagissent avec un système d'IA [5]. Vérifiez que l'outil choisi le fait, et donnez le nom de la personne qui prendra le relais."
+    },
+    {
+      "question": "Et pour les appels téléphoniques du soir ?",
+      "reponse": "Commencez par l'écrit, plus facile à relire et à corriger. Pour le téléphone, une annonce claire avec un SMS contenant le lien de réservation rend déjà service. Un assistant vocal se teste ensuite, avec un transfert ou un rappel humain toujours possible."
+    }
+  ],
+  "cta_titre": "Combien de demandes dorment *dans votre boîte* ce soir ?",
+  "cta_texte": "En 45 minutes, on suit avec vous le parcours d'une demande de visite, du portail à l'agenda, et on vous dit ce qui mérite d'être automatisé. L'audit est gratuit et sans engagement.",
+  "sources": [
+    {
+      "url": "https://blog.iadfrance.fr/actualites/enquete-reactivite-agences-immobilieres",
+      "titre": "Enquête sur la réactivité des agences immobilières",
+      "editeur": "iad France",
+      "extraits": [
+        {
+          "affirmation": "Part des agences parisiennes qui répondent en un jour ou moins.",
+          "citation": "près de 3/4 des agences immobilières parisiennes mettent un jour ou moins"
+        },
+        {
+          "affirmation": "Il s'agit des demandes de visite d'appartement.",
+          "citation": "pour répondre aux demandes de visites d’un appartement"
+        },
+        {
+          "affirmation": "Part des agences qui répondent en deux à trois jours.",
+          "citation": "17,8% prennent deux à trois jours"
+        }
+      ]
+    },
+    {
+      "url": "https://www.cnil.fr/fr/location-dun-bien-immobilier-quels-justificatifs",
+      "titre": "Location d'un bien immobilier : quels justificatifs peut-on demander aux candidats ?",
+      "editeur": "CNIL",
+      "extraits": [
+        {
+          "affirmation": "Données utiles pendant la recherche.",
+          "citation": "seules les données relatives à la démarche de recherche"
+        },
+        {
+          "affirmation": "Pas de visite sous condition de justificatifs.",
+          "citation": "ne devraient pas conditionner la visite"
+        },
+        {
+          "affirmation": "Les justificatifs financiers sont visés.",
+          "citation": "à la fourniture de justificatifs, notamment financiers"
+        },
+        {
+          "affirmation": "Les conditions peuvent être annoncées.",
+          "citation": "informer les candidats des conditions demandées (notamment de ressources)"
+        },
+        {
+          "affirmation": "Exemple de donnée utile à ce stade.",
+          "citation": "l'identité des personnes"
+        },
+        {
+          "affirmation": "Préparer les documents pour après la visite.",
+          "citation": "leur demander de préparer les documents qui devront être fournis à l'issue de la visite"
+        }
+      ]
+    },
+    {
+      "url": "https://www.anil.org/parole-expert-logement-location/la-discrimination-dans-le-logement-quels-sont-vos-droits/",
+      "titre": "La discrimination dans le logement : quels sont vos droits ?",
+      "editeur": "ANIL",
+      "extraits": [
+        {
+          "affirmation": "Le choix repose sur des critères objectifs.",
+          "citation": "uniquement sur des critères objectifs (revenus, garanties, stabilité)"
+        },
+        {
+          "affirmation": "Peine de prison encourue.",
+          "citation": "jusqu’à 3 ans d’emprisonnement"
+        },
+        {
+          "affirmation": "Amende encourue.",
+          "citation": "45 000 € d’amende pour une personne physique"
+        }
+      ]
+    },
+    {
+      "url": "https://www.defenseurdesdroits.fr/sites/default/files/2025-05/ddd_guide_louer-sans-discriminer_2025_20250616_0.pdf",
+      "titre": "Louer sans discriminer : un guide pour professionnaliser ses pratiques",
+      "editeur": "Défenseur des droits",
+      "extraits": [
+        {
+          "affirmation": "L'intermédiaire peut être mis en cause.",
+          "citation": "ne le met pas à l'abri d'une mise en cause en justice"
+        }
+      ]
+    },
+    {
+      "url": "https://artificialintelligenceact.eu/fr/article/50/",
+      "titre": "Article 50 : Obligations de transparence pour les fournisseurs et les déployeurs de certains systèmes d'IA",
+      "editeur": "EU Artificial Intelligence Act, texte du règlement européen",
+      "extraits": [
+        {
+          "affirmation": "Information de la personne qui échange avec une IA.",
+          "citation": "les personnes physiques concernées soient informées qu'elles interagissent avec un système d'IA"
+        }
+      ]
+    },
+    {
+      "url": "https://cnil.fr/fr/chatbots-les-conseils-de-la-cnil-pour-respecter-les-droits-des-personnes",
+      "titre": "Chatbots : les conseils de la CNIL pour respecter les droits des personnes",
+      "editeur": "CNIL",
+      "extraits": [
+        {
+          "affirmation": "Mise en garde sur les données sensibles.",
+          "citation": "une mise en garde invitant les personnes à s'abstenir de communiquer des données sensibles"
+        },
+        {
+          "affirmation": "Purge des données sensibles.",
+          "citation": "système de purge, immédiat ou au moins régulier"
+        },
+        {
+          "affirmation": "Pas de décision importante sur la seule conversation.",
+          "citation": "ne peut conduire à elle seule à des décisions importantes pour la personne concernée"
+        }
+      ]
+    },
+    {
+      "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F38657",
+      "titre": "Agent immobilier : conditions d'accès et d'exercice en France",
+      "editeur": "Service Public Entreprendre",
+      "extraits": [
+        {
+          "affirmation": "Mandat écrit avant toute opération.",
+          "citation": "doit détenir ce mandat avant toute opération d'entremise ou de négociation"
+        },
+        {
+          "affirmation": "Le mandat est un écrit.",
+          "citation": "un document écrit indiquant l'engagement du mandant"
+        }
+      ]
+    }
+  ],
+  "publie_le": "2026-12-27"
+}

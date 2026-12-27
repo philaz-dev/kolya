@@ -89,5 +89,19 @@
     "statut": "publié",
     "slug": "ia-accueil-client-cabinet-avocat",
     "empreinte": "1e6358dadbedcbb3"
+  },
+  {
+    "date": "2026-12-27",
+    "sujet": "expert-comptable|relancer clients pièces comptables manquantes",
+    "statut": "écarté",
+    "raison": "Citation absente de https://www.oec-paris.fr/wp-content/uploads/2025/09/livre-blanc_IA-et-data.pdf : « ne jamais soumettre de données confidentielles ». / Citation absente de https://www.oec-paris.fr/wp-content/uploads/2025/09/livre-blanc_IA-et-data.pdf : « qui ne présenterait pas les garanties suffisantes ». / Citation absente de https://entreprendre.service-public.gouv.fr/vosdroits/F39785 : « la micro-entreprise ou la PME doit être en mesure de recevoir ».",
+    "empreinte": "d6d9e15094c85164"
+  },
+  {
+    "date": "2026-12-27",
+    "sujet": "agence-immobiliere|répondre aux demandes de visite immobilière automatiquement",
+    "statut": "publié",
+    "slug": "repondre-demandes-visite-immobiliere-automatiquement",
+    "empreinte": "27acda1cdbccbae7"
   }
 ]
