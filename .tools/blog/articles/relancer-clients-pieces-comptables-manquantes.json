@@ -1,0 +1,407 @@
+{
+  "slug": "relancer-clients-pieces-comptables-manquantes",
+  "metier": "expert-comptable",
+  "metier_label": "Expert-comptable",
+  "requete": "relancer clients pièces comptables manquantes",
+  "titre_seo": "Relancer les clients pour les pièces comptables manquantes",
+  "h1": "Relancer ses clients pour les pièces comptables manquantes, *sans y passer ses soirées*",
+  "description": "Calendrier, liste nominative, modèles de messages, relances automatiques : comment un cabinet comptable obtient les pièces manquantes avant l'échéance.",
+  "chapo": "L'échéance de TVA approche, il manque encore les factures d'achat du restaurant, un relevé du maçon et une poignée de tickets sans nom. Votre collaboratrice a déjà écrit, sans réponse. Relancer les clients pour des pièces comptables manquantes est un travail à part entière, et il se prépare bien avant l'échéance.",
+  "reponse_courte": "Pour obtenir les pièces, demandez-les une par une, avec une date et un seul lieu de dépôt. Un message du type « il manque des documents » ne donne rien. Fixez la règle dans la lettre de mission, relancez selon un calendrier calé sur la déclaration, puis appelez les retardataires. L'automatisation vient ensuite : elle repère ce qui manque et prépare les messages.",
+  "a_retenir": [
+    "Une relance utile nomme la pièce, le montant, la date et l'endroit où la déposer.",
+    "La règle du jeu s'écrit dans la lettre de mission, pas dans un mail agacé du 18 du mois.",
+    "Le banal se relance tout seul. Le client en difficulté mérite un appel.",
+    "La facture électronique réduit une partie du vrac, mais elle ne vous donnera ni les relevés ni les contrats."
+  ],
+  "sections": [
+    {
+      "titre": "Pourquoi vos clients envoient tout en retard et en vrac",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Le dirigeant d'un salon de coiffure ne range pas ses factures par mauvaise volonté. Pour lui, la comptabilité est une corvée du dimanche. Il ignore souvent à quoi sert la pièce réclamée, et il croit que vous avez déjà tout, puisque vous voyez la banque.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Les rythmes diffèrent aussi d'un dossier à l'autre. L'éditeur Qonto, qui vend un compte professionnel et a donc intérêt au sujet, le reconnaît : une partie des clients attendent la fin du mois pour envoyer leurs pièces [1]. Ajoutez les canaux, entre le mail, la photo par SMS et la pochette déposée à l'accueil, et le cabinet passe son temps à chercher avant même de saisir.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Avant de changer d'outil, prenez vos vingt dossiers les plus lents et notez la cause du retard. Vous trouverez en général trois familles : celui qui ne sait pas quoi envoyer, celui qui oublie, et celui qui évite le sujet parce que les chiffres sont mauvais. Une même relance ne peut pas marcher pour les trois.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Ce que coûte une pièce absente au client, et comment le lui dire",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Un client bouge quand il comprend ce qu'il perd. Pour la TVA, l'argument est simple : seule une facture peut justifier la déduction [2]. Un débit sur le relevé bancaire ne suffit pas. Et en cas de contrôle, l'administration peut exiger la restitution de la TVA déduite [2].",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Tout n'est pas perdu pour autant quand la facture arrive après la bataille. Une TVA déductible oubliée peut encore être reprise sur une déclaration déposée avant le 31 décembre de la deuxième année qui suit celle de l'omission [2]. Dites-le aussi : un client qui croit avoir raté le coche jette la facture.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "exemple",
+          "texte": "Un artisan a réglé quatre achats sur le mois, sans envoyer les factures. On suppose une TVA à 20 % sur chacun et une déduction possible en totalité.",
+          "elements": [
+            "Achats concernés : 1 800 € hors taxes au total.",
+            "TVA en attente : 1 800 € × 20 % = 360 €.",
+            "Phrase à mettre dans la relance : « Il manque quatre factures. Tant que nous ne les avons pas, nous ne pouvons pas déduire environ 360 € de TVA. »"
+          ],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Cette phrase vaut mieux que trois rappels au règlement. Elle demande un peu de préparation, et c'est justement là qu'un outil peut aider.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Écrire la règle avant d'avoir à relancer",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Une lettre de mission est obligatoirement adressée au futur client, qui doit la signer avant le début effectif de la mission [3]. C'est l'endroit où parler des pièces. Le client doit y lire que sa part du travail consiste à transmettre documents et informations dans les délais et les formats prévus [4].",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "liste",
+          "texte": "Quatre lignes suffisent, à faire valider selon les usages de votre cabinet et de votre Ordre :",
+          "elements": [
+            "la liste des pièces attendues chaque mois, dans les mots du client ;",
+            "le jour limite de dépôt, fixé par rapport à sa propre échéance ;",
+            "le lieu unique de dépôt, et le fait que les photos par messagerie ne comptent pas ;",
+            "ce qui se passe après ce jour pour un achat courant : traitement au cycle suivant, ou travail supplémentaire facturé si le contrat le prévoit."
+          ],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Les factures de vente ne supportent pas ce report. Réclamez-les en premier, car il vous les faut toutes avant d'établir la déclaration. Pour les dossiers déjà ouverts, profitez du rendez-vous de bilan. Présenter la règle au moment où l'on remet les comptes passe mieux que de l'annoncer en pleine période fiscale.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Relancer les clients pour les pièces comptables manquantes : le bon rythme",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Partez de la date de déclaration et remontez. Au régime réel normal de TVA, elle tombe entre le 15 et le 24 du mois suivant, et la date exacte figure dans l'espace professionnel de chaque client sur le site des impôts [5]. Un calendrier unique pour tout le portefeuille n'a donc pas de sens. Voici une base, à décaler dossier par dossier.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "tableau",
+          "texte": "",
+          "elements": [],
+          "entetes": [
+            "Moment",
+            "Message",
+            "Qui s'en charge",
+            "Ce qu'il ne faut pas faire"
+          ],
+          "lignes": [
+            [
+              "Fin du mois",
+              "Rappel court avec la liste habituelle et le lien de dépôt",
+              "Envoi automatique",
+              "Écrire à ceux qui ont déjà tout déposé"
+            ],
+            [
+              "10 jours avant l'échéance",
+              "Liste nominative : fournisseur, date, montant de chaque pièce absente",
+              "Préparé par l'outil, relu par le collaborateur",
+              "Un « il manque des pièces » sans détail"
+            ],
+            [
+              "5 jours avant",
+              "Ce que l'absence change pour lui, TVA comprise",
+              "Collaborateur du dossier",
+              "Le ton de l'huissier"
+            ],
+            [
+              "3 jours avant",
+              "Appel de cinq minutes",
+              "Collaborateur ou expert-comptable",
+              "Un quatrième mail"
+            ],
+            [
+              "Après l'échéance",
+              "Point écrit : ce qui a été déclaré, ce qui reste en attente",
+              "Expert-comptable",
+              "Laisser le dossier sans trace"
+            ]
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "La trace écrite protège tout le monde. Si le client conteste plus tard, vous retrouvez ce qui a été demandé, quand, et ce qu'il a répondu. Évitez en revanche de supposer. Une dépense sans justificatif se met en attente et se signale, elle ne se devine pas.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Ce que l'IA fait bien ici, et où elle doit s'arrêter",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Le premier travail est un rapprochement. L'outil compare les lignes de banque et les pièces reçues, puis dresse la liste de ce qui manque. Il lit aussi les documents envoyés en vrac, propose un fournisseur, une date, un montant, et rattache le ticket à la bonne dépense. Il rédige enfin la relance, avec le détail, dans le ton du cabinet.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Le gain existe, mais prenez les chiffres avec recul. Qonto, qui vend sa solution, parle de plus de deux jours gagnés par mois [1]. C'est un chiffre de vendeur : mesurez votre propre gain sur dix dossiers avant de généraliser.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Les erreurs ont un visage connu : un avoir pris pour une facture, un acompte compté deux fois, un ticket pâli lu de travers. Le livre blanc de l'Ordre d'Île-de-France demande que toute production de l'IA soit systématiquement relue et vérifiée avant d'être exploitée ou communiquée [6]. Gardez donc la validation d'un collaborateur avant l'envoi de tout message rédigé par l'IA. Seul le rappel de fin de mois, au texte fixe, peut partir sans relecture. Une relance pour une facture déjà déposée abîme la confiance plus vite qu'un retard.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Reste la confidentialité. L'expert-comptable est tenu par le secret professionnel [3]. Pour les services d'IA grand public, la CNIL demande de ne jamais partager d'informations confidentielles telles que des données personnelles [9]. Coller le relevé bancaire d'un client dans un assistant gratuit est donc exclu. Dès qu'un prestataire traite des données personnelles pour votre compte, le RGPD exige un contrat ou un acte juridique équivalent [7]. Notre article sur [le RGPD et l'IA](/blog/rgpd-ia-pme/) détaille les questions à poser.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "La facture électronique va-t-elle supprimer les relances ?",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "En partie. Depuis le 1er septembre 2026, même une micro-entreprise doit être en mesure de recevoir des factures électroniques [8]. Pour l'émission, les plus petites structures ont jusqu'au 1er septembre 2027 [8]. À mesure que les fournisseurs basculent, les factures d'achat arrivent dans un format lisible, sans photo floue.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Mais un contrat de prêt, un tableau d'amortissement ou le relevé d'un compte oublié ne sont pas des factures. Il faudra toujours les demander. Profitez plutôt de la période pour vérifier, dossier par dossier, quelle plateforme le client a choisie et comment vous y accédez. À vos clients du bâtiment, vous pouvez envoyer [notre guide de la facture électronique](/blog/facture-electronique-artisan-batiment/).",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Par où commencer dans votre cabinet",
+      "blocs": [
+        {
+          "type": "etapes",
+          "texte": "",
+          "elements": [
+            "**Choisissez dix dossiers lents** et notez, pendant un mois, chaque pièce réclamée et le nombre de messages envoyés.",
+            "**Réduisez à un seul lieu de dépôt.** Le portail de votre logiciel existe sans doute déjà, il est seulement mal expliqué.",
+            "**Réécrivez vos trois messages** : rappel, liste nominative, conséquence pour le client.",
+            "**Calez le calendrier** sur la date de déclaration de chaque dossier.",
+            "**Activez les relances de votre logiciel comptable** avant d'acheter quoi que ce soit.",
+            "**Comparez après deux échéances.** Si les pièces arrivent, arrêtez-vous là."
+          ],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Un cabinet qui suit quarante dossiers réguliers s'en sortira très bien avec un tableau partagé et les rappels de son logiciel. Un outil sur mesure devient intéressant quand les pièces arrivent par plusieurs canaux que votre logiciel ne relie pas, ou quand un collaborateur passe ses matinées à pointer. Pour vous faire une idée, posez vos chiffres dans [notre calculateur](/calculateur-roi-ia/).",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Que faire si un client n'envoie toujours pas ses pièces comptables ?",
+      "reponse": "Appelez-le avant l'échéance, puis confirmez par écrit ce qui manque et ce que cela change pour sa déclaration. Si le blocage dure, l'expert-comptable reprend la main et rappelle les engagements de la lettre de mission."
+    },
+    {
+      "question": "Un relevé bancaire suffit-il pour déduire la TVA ?",
+      "reponse": "Non. Seule une facture peut justifier la déduction [2]. Le relevé prouve qu'un paiement a eu lieu, il ne montre pas la TVA facturée."
+    },
+    {
+      "question": "Peut-on récupérer la TVA d'une facture retrouvée en retard ?",
+      "reponse": "Oui, dans une certaine limite. Elle peut être reprise sur une déclaration déposée avant le 31 décembre de la deuxième année qui suit celle de l'omission [2]. Le cabinet vérifie d'abord que la facture est conforme."
+    },
+    {
+      "question": "Les relances automatiques vont-elles agacer mes clients ?",
+      "reponse": "Oui, si elles partent dans le vide ou réclament une pièce déjà envoyée. Elles passent bien quand elles sont précises, signées par une personne connue et arrêtées dès le dépôt."
+    }
+  ],
+  "cta_titre": "Combien d'heures vos équipes passent-elles à *réclamer des pièces* ?",
+  "cta_texte": "En 45 minutes, on regarde avec vous comment les documents arrivent au cabinet et on vous dit si votre logiciel actuel suffit. L'audit est gratuit et sans engagement.",
+  "sources": [
+    {
+      "url": "https://qonto.com/fr/blog/experts-comptables/automatisation-et-ia/collecte-des-pieces-comptables-centraliser-les-justificatifs-sans-multiplier-les-relances",
+      "titre": "Collecte des pièces comptables : centraliser les justificatifs sans multiplier les relances",
+      "editeur": "Qonto",
+      "extraits": [
+        {
+          "affirmation": "Les clients transmettent à des rythmes différents.",
+          "citation": "d’autres attendent la fin du mois"
+        },
+        {
+          "affirmation": "Gain de temps avancé par Qonto.",
+          "citation": "gagner plus de deux jours par mois"
+        }
+      ]
+    },
+    {
+      "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F23569",
+      "titre": "Déduction de la TVA sur les achats professionnels",
+      "editeur": "Service Public Entreprendre",
+      "extraits": [
+        {
+          "affirmation": "La facture est le seul justificatif de la déduction.",
+          "citation": "seule une facture peut justifier la déduction"
+        },
+        {
+          "affirmation": "Risque en cas de contrôle.",
+          "citation": "peut exiger la restitution de la TVA déduite"
+        },
+        {
+          "affirmation": "Délai pour réparer une omission.",
+          "citation": "avant le 31 décembre de la deuxième année qui suit celle de l'omission"
+        }
+      ]
+    },
+    {
+      "url": "https://www.sage.com/fr-fr/blog/expert-comptable-code-de-deontologie-obligations/",
+      "titre": "Quel est le Code de déontologie de l'expert-comptable ?",
+      "editeur": "Sage",
+      "extraits": [
+        {
+          "affirmation": "Secret professionnel.",
+          "citation": "tenu par le secret professionnel"
+        },
+        {
+          "affirmation": "Lettre de mission obligatoire.",
+          "citation": "est obligatoirement adressée au futur client"
+        },
+        {
+          "affirmation": "Signature avant le début de la mission.",
+          "citation": "doit être signée par lui avant l’entrée en vigueur effective de la mission"
+        }
+      ]
+    },
+    {
+      "url": "https://www.sage.com/fr-fr/blog/lettre-de-mission-expert-comptable/",
+      "titre": "À quoi sert la lettre de mission de votre expert-comptable ?",
+      "editeur": "Sage",
+      "extraits": [
+        {
+          "affirmation": "Le client doit transmettre ses documents dans les délais.",
+          "citation": "transmettre documents et informations dans les délais et dans les formats prévus"
+        }
+      ]
+    },
+    {
+      "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F23566",
+      "titre": "Déclarer et payer la TVA",
+      "editeur": "Service Public Entreprendre",
+      "extraits": [
+        {
+          "affirmation": "Fenêtre de dépôt au régime réel normal.",
+          "citation": "entre le 15 et le 24 du mois suivant le fait générateur"
+        },
+        {
+          "affirmation": "Où trouver la date exacte.",
+          "citation": "La date exacte de dépôt de la déclaration est indiquée dans l'espace professionnel"
+        }
+      ]
+    },
+    {
+      "url": "https://www.oec-paris.fr/wp-content/uploads/2025/09/livre-blanc_IA-et-data.pdf",
+      "titre": "L'IA et la data dans les cabinets d'expertise comptable",
+      "editeur": "Ordre des experts-comptables Paris Île-de-France",
+      "extraits": [
+        {
+          "affirmation": "Relecture humaine de ce que produit l'IA.",
+          "citation": "systématiquement relue et vérifiée avant d’être exploitée ou communiquée"
+        }
+      ]
+    },
+    {
+      "url": "https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre4",
+      "titre": "CHAPITRE IV - Responsable du traitement et sous-traitant",
+      "editeur": "CNIL, texte du RGPD",
+      "extraits": [
+        {
+          "affirmation": "Un contrat encadre le travail du sous-traitant (article 28).",
+          "citation": "Le traitement par un sous-traitant est régi par un contrat ou un autre acte juridique"
+        }
+      ]
+    },
+    {
+      "url": "https://entreprendre.service-public.gouv.fr/actualites/A15683",
+      "titre": "Facturation électronique : c'est pour bientôt !",
+      "editeur": "Service Public Entreprendre",
+      "extraits": [
+        {
+          "affirmation": "Obligation de recevoir des factures électroniques, toutes tailles confondues.",
+          "citation": "s'appliquera pour l'ensemble des entreprises dès le 1er septembre 2026"
+        },
+        {
+          "affirmation": "Obligation d'émettre pour les plus petites structures.",
+          "citation": "le 1er septembre 2027 pour les petites et moyennes entreprises (PME) et les micro-entreprises"
+        }
+      ]
+    },
+    {
+      "url": "https://www.cnil.fr/fr/les-questions-reponses-de-la-cnil-sur-lutilisation-dun-systeme-dia-generative",
+      "titre": "Les questions-réponses de la CNIL sur l'utilisation d'un système d'IA générative",
+      "editeur": "CNIL",
+      "extraits": [
+        {
+          "affirmation": "Rien de confidentiel dans un service grand public.",
+          "citation": "ne jamais partager d’informations confidentielles telles que des données personnelles"
+        },
+        {
+          "affirmation": "Les services visés.",
+          "citation": "lors de l’utilisation d’un service grand public"
+        }
+      ]
+    }
+  ],
+  "publie_le": "2026-12-27"
+}
