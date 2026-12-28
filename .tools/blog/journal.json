@@ -110,5 +110,19 @@
     "statut": "publié",
     "slug": "relancer-clients-pieces-comptables-manquantes",
     "empreinte": "93b938a79eb00cb3"
+  },
+  {
+    "date": "2026-12-28",
+    "sujet": "pharmacie|gestion ruptures médicaments pharmacie officine",
+    "statut": "publié",
+    "slug": "gestion-ruptures-medicaments-pharmacie-officine",
+    "empreinte": "ce99866b90d71bc4"
+  },
+  {
+    "date": "2026-12-28",
+    "sujet": "institut-beaute|remplir les créneaux creux institut de beauté",
+    "statut": "publié",
+    "slug": "remplir-creneaux-creux-institut-beaute",
+    "empreinte": "c767064acb8756f6"
   }
 ]

@@ -1,0 +1,363 @@
+{
+  "slug": "remplir-creneaux-creux-institut-beaute",
+  "metier": "institut-beaute",
+  "metier_label": "Institut de beauté",
+  "requete": "remplir les créneaux creux institut de beauté",
+  "titre_seo": "Remplir les créneaux creux d'un institut de beauté",
+  "h1": "Remplir les créneaux creux *sans brader vos soins*",
+  "description": "Agenda vide le mardi, complet le samedi : comment remplir les créneaux creux d'un institut de beauté sans brader ses soins, ni lasser ses clientes.",
+  "chapo": "Mardi, 14 h 30 : la cabine est prête, la cire est chaude, personne n'est attendu. Samedi, vous refuserez trois épilations. Remplir les créneaux creux d'un institut de beauté commence rarement par une remise : il faut d'abord savoir qui peut venir en semaine, et le lui proposer au bon moment.",
+  "reponse_courte": "Repérez vos trous récurrents sur huit semaines, puis proposez ces heures aux clientes dont le prochain soin approche et qui sont déjà venues en journée. Gardez le samedi pour celles qui n'ont pas le choix. La remise vient en dernier, limitée à quelques créneaux. L'IA aide à trier et à écrire, pas à créer une clientèle disponible le mardi.",
+  "a_retenir": [
+    "Un trou isolé et un trou qui revient chaque semaine n'appellent pas la même réponse.",
+    "La reprise de rendez-vous en cabine est le premier remède, et elle ne coûte rien.",
+    "Une remise ouverte à toutes peut profiter surtout à celles qui seraient venues au plein tarif.",
+    "Un SMS de rappel et un SMS d'offre ne suivent pas les mêmes règles."
+  ],
+  "sections": [
+    {
+      "titre": "Lire l'agenda avant de chercher des clientes",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Les moyennes nationales aident peu. Dans son rapport 2019, tiré de sa propre base de réservations, Treatwell désignait le vendredi soir comme le moment le plus réservé de la semaine, et 18h comme l'heure la plus demandée [1]. Ces données datent, mêlent coiffure et soins, et ne concernent que les salons de la plateforme. Un institut près de bureaux et un autre en centre-bourg n'ont pas les mêmes trous.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Ouvrez plutôt vos huit dernières semaines, cabine par cabine. Marquez les heures restées vides, puis séparez quatre cas : le trou qui revient toujours au même endroit, celui laissé par une annulation, celui de la saison, et la miette laissée entre deux soins. Cette dernière est la plus sournoise. Une épilation des sourcils posée à 15 h entre deux soins du visage peut laisser quarante minutes invendables de chaque côté.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "tableau",
+          "texte": "",
+          "elements": [],
+          "entetes": [
+            "Type de trou",
+            "Signe dans l'agenda",
+            "Première réponse"
+          ],
+          "lignes": [
+            [
+              "Récurrent",
+              "Le mardi de 14 h à 16 h est vide presque chaque semaine",
+              "Proposer ces heures aux clientes libres en journée"
+            ],
+            [
+              "Annulation",
+              "Un soin long disparaît la veille",
+              "Écrire à la liste d'attente, dans l'ordre"
+            ],
+            [
+              "Miette",
+              "Vingt ou trente minutes perdues entre deux soins",
+              "Coller les prestations courtes les unes aux autres"
+            ],
+            [
+              "Saisonnier",
+              "Les épilations chutent hors saison",
+              "Mettre en avant les soins du visage ou du corps"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Remplir les créneaux creux de l'institut par la reprise de rendez-vous",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Votre métier a un avantage que peu de commerces possèdent : le besoin revient. Une épilation repousse, une pose d'ongles vieillit, une cure se fait en plusieurs séances. Le meilleur moment pour placer la suite est donc le passage en caisse, quand la cliente est satisfaite et votre agenda ouvert devant elle.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "La formulation change tout. « Vous voulez reprendre rendez-vous ? » appelle un « je vous rappellerai ». Essayez plutôt : « Pour garder ce résultat, je vous propose mardi 21 à 14 h ou jeudi 23 à 11 h. » Vous donnez deux choix, tous deux en semaine, et le samedi n'apparaît que si elle le demande. À l'esthéticienne ensuite de respecter la réponse : une salariée qui travaille en bureau n'a pas à se justifier.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Notez une seule information de plus dans la fiche : « peut venir en journée ». Retraitées, soignantes en horaires décalés, indépendantes, jeunes mamans dont l'enfant est gardé le jeudi. Au bout de deux mois, cette petite mention vaut mieux qu'un fichier de numéros achetés.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "La remise : utile à petite dose, coûteuse si elle s'adresse à toutes",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "La tarification variable arrive dans le secteur. L'enseigne Carlance a annoncé des prix qui baissent quand le créneau est réservé tôt ou en période creuse, avec des remises allant jusqu'à -60 % pour les réservations anticipées [2]. Booksy, qui vend un logiciel d'agenda, conseille de commencer par une réduction modérée, de l'ordre de 20 % [3]. Ni l'une ni l'autre de ces pages ne publie de résultat mesuré : prenez-les comme des idées, pas comme des preuves.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "exemple",
+          "texte": "Un soin à 60 €, une remise de 20 % affichée pour tout le mardi. Dix clientes venaient déjà ce jour-là au plein tarif, trois nouvelles réservent grâce à l'offre.",
+          "elements": [
+            "Gagné : 3 soins × 48 € = 144 €.",
+            "Perdu : 10 clientes × 12 € de remise = 120 €.",
+            "Reste : 24 € pour trois heures de cabine en plus, avant produits et salaires.",
+            "La même offre envoyée seulement à des clientes absentes le mardi : 144 €, sans rien céder aux dix autres."
+          ],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Autre piste, moins risquée pour votre image : ajouter plutôt que baisser. Un masque offert avec le soin du visage du jeudi, dix minutes de modelage en plus, un essai de vernis. La cliente reçoit un vrai geste et votre carte garde son prix.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Si vous barrez un prix, soyez rigoureuse. Pour un produit, le prix de référence est celui pratiqué pendant au moins 30 jours avant la réduction [4]. Cette règle est écrite pour les produits, donc pour vos crèmes et vos coffrets. Pour les soins, demandez à votre syndicat ou à votre conseil comment présenter l'offre, et n'affichez jamais un ancien tarif que personne n'a payé.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Écrire aux clientes sans les lasser ni enfreindre la règle",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Rappeler le soin de demain est un message de service. Proposer un créneau libre jeudi est de la prospection. Dans ce second cas, la CNIL demande le consentement préalable de la personne. Une exception existe pour vos clientes, lorsque l'offre porte sur des produits ou services similaires que vous fournissez déjà, et si elles ont pu s'opposer simplement et gratuitement à cet usage quand vous avez noté leur numéro. Chaque message doit alors dire qui écrit et permettre de refuser les suivants par un moyen simple [5].",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "En pratique, une cliente venue pour une épilation peut recevoir une proposition d'épilation. Une personne qui a seulement ouvert un compte en ligne, sans jamais venir, n'entre pas dans cette exception [5]. Quant aux allergies, grossesses ou traitements notés avant un soin, ils servent à la sécurité en cabine. Ne les utilisez pas pour choisir à qui envoyer une offre.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Un bon message tient en quelques lignes : « Bonjour Claire, c'est Sophie, de l'institut [nom]. Votre dernière épilation remonte à cinq semaines. J'ai une place jeudi à 11 h ou mardi à 14 h, je vous la garde ? STOP pour ne plus recevoir nos propositions. » Envoyez-en dix bien choisis plutôt que trois cents identiques.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Ce que l'IA fait bien dans un agenda de soins",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Les habitudes bougent : dans une étude de branche publiée par l'Opco EP, 79 % des entreprises interrogées constatent un changement de comportement de leur clientèle dans la prise de rendez-vous, notamment en ligne [6]. Un assistant relié à l'agenda peut suivre ce mouvement sur quatre tâches.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "liste",
+          "texte": "",
+          "elements": [
+            "**Repérer** les clientes dont le délai habituel entre deux soins arrive à son terme.",
+            "**Rédiger** un message personnel par cliente, que vous relisez avant l'envoi.",
+            "**Répondre** pendant que vous avez les mains prises, en proposant d'abord les heures creuses.",
+            "**Combler** une annulation en écrivant à la liste d'attente, une personne après l'autre, pour ne jamais promettre deux fois la même place."
+          ],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Il a aussi ses angles morts. Il ignore qu'une cliente attend toujours Sophie, qu'un soin demande une peau au repos ou qu'une cabine n'a pas l'appareil. Il peut proposer une épilation trop tôt après la précédente. Écrivez donc les durées, les délais entre soins et les compétences de chacune avant de le brancher, et laissez toute question sur une contre-indication à une esthéticienne.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Et si vous travaillez seule avec une cabine, passez votre tour pour l'instant. Une liste de vingt clientes libres en journée et un quart d'heure le lundi matin suffisent largement.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Quand le problème vient des horaires, pas des clientes",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Certains trous ne se rempliront pas. Si le lundi matin reste vide malgré deux mois d'efforts, mieux vaut peut-être ouvrir plus tard ce jour-là et prolonger le jeudi soir. Attention si une esthéticienne est à temps partiel : relisez son contrat, car son refus de changer d'horaires peut n'être ni une faute, ni un motif de licenciement [7]. Parlez-en avec elle avant de changer la vitrine.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "etapes",
+          "texte": "",
+          "elements": [
+            "**Semaine 1 : cartographiez.** Huit semaines d'agenda, quatre couleurs pour les quatre types de trous.",
+            "**Semaine 1 : changez la phrase de caisse.** Deux propositions en semaine à chaque départ.",
+            "**Semaine 2 : ouvrez une liste d'attente** pour le samedi, avec les disponibilités de chacune en journée.",
+            "**Semaine 3 : écrivez à dix clientes** dont le soin approche, sans remise.",
+            "**Semaine 5 : testez un avantage** sur deux créneaux précis, pas sur la journée entière.",
+            "**Semaine 8 : comparez** les heures vendues en semaine et le montant encaissé, pas seulement le nombre de rendez-vous."
+          ],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Si les absences vous coûtent autant que les trous, notre article sur [les réservations non honorées au restaurant](/blog/no-show-restaurant-tables-vides/) explique la différence entre arrhes et acompte. Vous pouvez aussi voir [notre approche pour les instituts de beauté](/metiers/institut-beaute/).",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Quels sont les jours creux dans un institut de beauté ?",
+      "reponse": "Cela dépend de votre quartier et de votre clientèle. Plutôt qu'une moyenne nationale, regardez vos huit dernières semaines, cabine par cabine : les heures vides qui reviennent au même endroit sont vos vrais créneaux creux."
+    },
+    {
+      "question": "Faut-il baisser ses prix en heures creuses ?",
+      "reponse": "Pas en premier. Proposez d'abord ces heures aux clientes libres en journée. Si vous testez une remise, limitez-la à quelques créneaux et à des clientes qui ne venaient pas à ce moment, sinon vous risquez de réduire surtout des soins déjà vendus."
+    },
+    {
+      "question": "Peut-on envoyer un SMS promotionnel à ses clientes ?",
+      "reponse": "Oui, si elles y ont consenti, ou si l'offre porte sur des services similaires à ceux que vous leur avez déjà fournis et qu'elles ont pu s'y opposer lorsque vous avez pris leur numéro. Le message doit indiquer qui l'envoie et permettre de refuser les suivants simplement [5]."
+    },
+    {
+      "question": "Comment désengorger le samedi ?",
+      "reponse": "Ne proposez pas ce jour spontanément : donnez deux choix en semaine et gardez le samedi pour celles qui le demandent. Tenez une liste d'attente, et regroupez les prestations courtes pour éviter les minutes perdues entre deux soins."
+    }
+  ],
+  "cta_titre": "Combien d'heures de cabine *vides cette semaine* ?",
+  "cta_texte": "En 45 minutes, on lit votre agenda avec vous et on vous dit si une meilleure reprise de rendez-vous suffit ou si un outil se justifie. L'audit est gratuit et sans engagement.",
+  "sources": [
+    {
+      "url": "https://www.treatwell.fr/inspiration/wp-content/uploads/sites/4/2019/12/FR_The-Treatwell-Report_2019.pdf",
+      "titre": "Le Beauty Report 2019",
+      "editeur": "Treatwell",
+      "extraits": [
+        {
+          "affirmation": "Moment le plus réservé de la semaine sur la plateforme.",
+          "citation": "Le vendredi soir est le moment de la semaine le plus réservé"
+        },
+        {
+          "affirmation": "Heure la plus demandée.",
+          "citation": "Le créneau horaire le plus demandé est celui de 18h"
+        }
+      ]
+    },
+    {
+      "url": "https://www.toute-la-franchise.com/news-la-tarification-dynamique-s-invite-dans-les-instituts-de-beaute-avec-carlance",
+      "titre": "La tarification dynamique s’invite dans les instituts de beauté avec Carlance",
+      "editeur": "Toute la Franchise",
+      "extraits": [
+        {
+          "affirmation": "Principe de prix variable.",
+          "citation": "Plus un créneau est réservé tôt ou en période creuse, plus le prix est avantageux."
+        },
+        {
+          "affirmation": "Niveau maximal des remises annoncées.",
+          "citation": "remises allant jusqu’à -60 % pour les réservations anticipées"
+        }
+      ]
+    },
+    {
+      "url": "https://biz.booksy.com/fr-fr/blog/comment-gagner-de-largent-grace-aux-promotions",
+      "titre": "Comment gagner de l'argent grâce aux promotions ?",
+      "editeur": "Booksy",
+      "extraits": [
+        {
+          "affirmation": "Niveau de remise conseillé pour débuter.",
+          "citation": "commencez par proposer une réduction modérée, de l'ordre de 20 %"
+        }
+      ]
+    },
+    {
+      "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F23175",
+      "titre": "Affichage des prix : règles à respecter",
+      "editeur": "Entreprendre.Service-Public.gouv.fr",
+      "extraits": [
+        {
+          "affirmation": "Prix de référence d'un produit en promotion.",
+          "citation": "Le prix de référence du produit, c'est-à-dire le prix pratiqué pendant au moins 30 jours avant la réduction"
+        }
+      ]
+    },
+    {
+      "url": "https://www.cnil.fr/fr/la-prospection-commerciale-par-sms-mms",
+      "titre": "La prospection commerciale par courrier électronique, SMS-MMS et automate d’appel",
+      "editeur": "CNIL",
+      "extraits": [
+        {
+          "affirmation": "Consentement préalable.",
+          "citation": "consentement avant d’être démarchées"
+        },
+        {
+          "affirmation": "Exception pour les clients existants.",
+          "citation": "la prospection concerne les produits ou services similaires fournis par la même entreprise"
+        },
+        {
+          "affirmation": "Pas d'exception sans achat, même avec un compte.",
+          "citation": "y compris lorsque le client a créé un compte en ligne"
+        },
+        {
+          "affirmation": "Opposition possible dès la collecte.",
+          "citation": "de manière simple et gratuite lorsque les données sont collectées"
+        },
+        {
+          "affirmation": "Identité de l'expéditeur.",
+          "citation": "prendre connaissance de l’identité de l’organisation qui l’émet"
+        },
+        {
+          "affirmation": "Refus simple des messages suivants.",
+          "citation": "par un moyen simple, son refus de recevoir de nouvelles sollicitations"
+        }
+      ]
+    },
+    {
+      "url": "https://www.opcoep.fr/ressources/centre-ressources/branches/esthetique/Esthetique-infos-cles-etude-2025-opcoep.pdf",
+      "titre": "Esthétique et cosmétique : attentes de la clientèle et besoins en compétences",
+      "editeur": "Opco EP",
+      "extraits": [
+        {
+          "affirmation": "Part des entreprises qui constatent un changement.",
+          "citation": "(79%) d’un changement de comportement"
+        },
+        {
+          "affirmation": "Le changement porte sur la prise de rendez-vous.",
+          "citation": "en matière de prise de rendez-vous, notamment en ligne"
+        }
+      ]
+    },
+    {
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F876",
+      "titre": "Temps partiel d'un salarié dans le secteur privé",
+      "editeur": "Service-Public.gouv.fr",
+      "extraits": [
+        {
+          "affirmation": "Refus d'une modification par un salarié à temps partiel, selon le contrat et la situation.",
+          "citation": "ni une faute, ni un motif de licenciement"
+        }
+      ]
+    }
+  ],
+  "publie_le": "2026-12-28"
+}

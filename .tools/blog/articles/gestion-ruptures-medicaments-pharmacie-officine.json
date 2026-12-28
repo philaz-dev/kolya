@@ -1,0 +1,424 @@
+{
+  "slug": "gestion-ruptures-medicaments-pharmacie-officine",
+  "metier": "pharmacie",
+  "metier_label": "Pharmacie",
+  "requete": "gestion ruptures médicaments pharmacie officine",
+  "titre_seo": "Gestion des ruptures de médicaments en pharmacie d'officine",
+  "h1": "Ruptures de médicaments à l'officine : *libérer le téléphone*",
+  "description": "Ruptures de médicaments en pharmacie d'officine : tenir une liste unique, prévenir les patients avant leur appel, et savoir ce que l'IA peut faire ou non.",
+  "chapo": "Il est 18 h, la file atteint la porte et le téléphone sonne : « Mon traitement est arrivé ? » La gestion des ruptures de médicaments en pharmacie d'officine se joue autant dans ces appels que dans la recherche des boîtes. Une partie peut disparaître, à condition de laisser la décision au pharmacien.",
+  "reponse_courte": "Tenez une seule liste des ordonnances en attente, avec un responsable par jour et une prochaine date de nouvelles pour chaque patient. Prévenez avant d'être appelé, même quand rien n'a changé. L'IA peut ensuite prendre les appels de suivi et préparer les messages. Le choix d'une alternative, l'urgence et le conseil restent entre les mains du pharmacien.",
+  "a_retenir": [
+    "Une rupture suivie sur trois supports fait appeler deux fois le même grossiste.",
+    "Un patient qui ne sait pas quand il aura des nouvelles risque de rappeler.",
+    "Le remplacement d'un médicament en rupture suit un cadre précis, jamais une suggestion de logiciel.",
+    "Un assistant peut annoncer qu'une commande est prête. Il ne parle pas de traitement."
+  ],
+  "sections": [
+    {
+      "titre": "Où part le temps quand une boîte manque",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Les chiffres disponibles vont tous dans le même sens. Une enquête européenne sur les ruptures en officine situait pour 2023 le temps consacré aux ruptures autour de 9h30 par semaine, soit 3h de plus qu'en 2022 [1]. En mars 2023, le président du syndicat USPO parlait de 12 heures par semaine [2]. Le premier chiffre est un ordre de grandeur européen, le second une déclaration syndicale. Le vôtre dépend de votre patientèle, de vos grossistes et de la saison.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Ce temps mélange deux travaux très différents. Le premier est pharmaceutique : chercher la spécialité, évaluer une alternative, joindre le prescripteur. Le second est du suivi : répondre que non, ce n'est pas arrivé, redire la même chose au conjoint le lendemain, retrouver qui avait promis de rappeler. C'est ce second travail que l'on peut alléger sans toucher à la délivrance.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "exemple",
+          "texte": "Une officine ouverte 6 jours par semaine, qui reçoit 25 appels ou passages par jour pour demander où en est une commande.",
+          "elements": [
+            "25 demandes × 3 minutes = 75 minutes par jour.",
+            "75 minutes × 6 jours = 450 minutes, soit 7 h 30 par semaine.",
+            "Si un message envoyé à temps évite une demande sur trois : 150 minutes, soit 2 h 30 rendues au comptoir."
+          ],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Une seule liste pour la gestion des ruptures à l'officine",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Dans beaucoup d'équipes, l'information existe, mais elle est éparpillée : une ordonnance dans le bac des promis, un mot collé sur l'écran, une promesse faite de vive voix par la préparatrice du matin. Celle de l'après-midi repart de zéro. Avant tout outil, réunissez ces dossiers dans une liste que toute l'équipe ouvre depuis le comptoir.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "tableau",
+          "texte": "",
+          "elements": [],
+          "entetes": [
+            "Information à noter",
+            "Pourquoi elle évite un appel",
+            "Qui la remplit"
+          ],
+          "lignes": [
+            [
+              "Spécialité, dosage et quantité restant due",
+              "Personne ne ressort l'ordonnance pour répondre",
+              "La personne au comptoir"
+            ],
+            [
+              "Nombre de jours de traitement qui restent au patient",
+              "Les dossiers pressés passent devant",
+              "Le pharmacien ou le préparateur"
+            ],
+            [
+              "Grossistes et laboratoire déjà interrogés, avec l'heure",
+              "On ne redemande pas deux fois la même chose",
+              "La personne qui a appelé"
+            ],
+            [
+              "Prochaine date de nouvelles promise au patient",
+              "Il sait quand attendre un message",
+              "Le responsable du jour"
+            ],
+            [
+              "Décision prise : attente, alternative, prescripteur joint",
+              "L'équipe du soir répond comme celle du matin",
+              "Le pharmacien"
+            ]
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "La deuxième ligne est la plus importante. Une boîte manquante n'a pas la même gravité pour un patient qui a trois semaines d'avance et pour celui qui a pris son dernier comprimé le matin. Dans la même enquête européenne, des interruptions de traitement figurent parmi les conséquences dans 88 % des cas [1]. Classez donc par jours restants et par type de traitement, jamais par ordre d'arrivée des ordonnances.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "DP-Ruptures : partir de l'information déjà dans votre logiciel",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "DP-Ruptures est le service de l'Ordre qui fait circuler l'information entre laboratoires, grossistes et officines. Il relie 99 % des officines aux fabricants [3]. Sa nouvelle version, annoncée en décembre 2025, permet de communiquer une date de réapprovisionnement prévisionnel, mise en évidence dans le logiciel de gestion d'officine [4]. Demandez à votre éditeur si votre version l'affiche, et où.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Le cadre a aussi changé. DP-Ruptures est désormais inscrit dans le code de la santé publique, à l'occasion de la loi de financement de la Sécurité sociale 2025 [5]. L'Ordre indique que le texte prévoit une obligation, pour les officines, de renseigner un système d'information sur la disponibilité des médicaments d'intérêt thérapeutique majeur, avec des sanctions financières possibles [3]. Vérifiez auprès de l'Ordre et de votre éditeur ce que votre logiciel transmet déjà et ce qui reste à votre charge.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Une date prévisionnelle reste une prévision. Au patient, dites « le laboratoire annonce un retour vers le 15, nous vous écrivons le 16 dans tous les cas », et non « ce sera là le 15 ». La nuance tient en une phrase et vous épargne une explication tendue au comptoir.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Prévenir le patient avant qu'il n'appelle",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "La Haute Autorité de santé rappelle que les ruptures peuvent entraîner des erreurs de prescription, d'administration ou d'utilisation, et recommande d'informer le patient et son entourage de la rupture [6]. Le message n'est donc pas une simple politesse commerciale. Il peut éviter qu'une personne espace ses prises de son propre chef pour faire durer la boîte.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Trois moments suffisent : le jour de la rupture, la date promise même sans nouveauté, et l'arrivée de la boîte. Restez sobre : « Bonjour, votre commande est disponible à la pharmacie » en dit assez. Le nom du médicament n'a pas sa place dans un SMS qui s'affiche sur un téléphone posé au milieu du salon.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Ajoutez toujours une porte de sortie humaine : « S'il vous reste moins de 5 jours de traitement, appelez-nous. N'arrêtez rien et n'espacez pas vos prises sans nous en parler. » Le nombre de jours est un exemple : c'est au pharmacien de le fixer, selon le traitement. Cette phrase fait remonter les cas pressés que la liste n'avait pas repérés.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Ce que l'IA peut prendre, et ce qui reste au pharmacien",
+      "blocs": [
+        {
+          "type": "tableau",
+          "texte": "",
+          "elements": [],
+          "entetes": [
+            "Tâche",
+            "Un assistant peut aider",
+            "Le pharmacien garde la main"
+          ],
+          "lignes": [
+            [
+              "« Ma commande est-elle arrivée ? »",
+              "Oui, après vérification de l'identité et à partir de la liste à jour",
+              "Si le patient dit ne plus avoir de traitement"
+            ],
+            [
+              "Messages aux dates promises",
+              "Oui, il les prépare et les envoie selon vos modèles",
+              "Pour valider les modèles"
+            ],
+            [
+              "Résumé des dossiers en attente à l'ouverture",
+              "Oui, trié par jours de traitement restants",
+              "Pour fixer l'ordre réel des priorités"
+            ],
+            [
+              "Choix d'une alternative",
+              "Non",
+              "Toujours"
+            ],
+            [
+              "Question sur une dose, un effet, un arrêt",
+              "Non, il transfère aussitôt",
+              "Toujours"
+            ]
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Pour le remplacement, la règle est claire. Pour un médicament d'intérêt thérapeutique majeur en rupture, le pharmacien peut délivrer un autre médicament conformément à la recommandation de l'ANSM. Il inscrit alors le nom du médicament délivré sur l'ordonnance et informe le prescripteur [7]. Un outil peut préparer le message au médecin. Il ne doit ni proposer un équivalent au patient, ni laisser croire qu'il en existe un.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Restent les données. Une ligne « commande en attente » reliée à un nom révèle déjà quelque chose de la santé d'une personne. Le guide rédigé par l'Ordre et la CNIL demande de conclure un contrat de sous-traitance avec les prestataires qui traitent ces données pour vous, et cite le certificat d'hébergeur de données de santé parmi ses exemples de documents à demander [8]. Dans un référentiel non contraignant, la CNIL estime aussi qu'il convient de désigner un délégué à la protection des données et de réaliser une analyse d'impact lorsque l'activité annuelle dépasse 2,6 millions d'euros hors taxe [9]. Ne collez jamais une ordonnance dans un assistant grand public. Notre article sur [les règles du RGPD appliquées à l'IA](/blog/rgpd-ia-pme/) détaille les questions à poser.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Enfin, l'IA ne fait pas apparaître de boîtes. Si vos appels portent surtout sur des alternatives, le problème est clinique et un robot au téléphone n'y changera rien. Si vous suivez cinq dossiers par semaine, un tableau partagé et un quart d'heure fixe chaque matin feront mieux qu'un abonnement.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Par où commencer cette semaine",
+      "blocs": [
+        {
+          "type": "etapes",
+          "texte": "",
+          "elements": [
+            "**Comptez les appels pendant cinq jours.** Un trait par appel : suivi de commande, alternative, autre. Vous saurez ce qui est évitable.",
+            "**Ouvrez la liste unique.** Reprenez le bac des promis et les notes collées, puis passez les doubles au broyeur.",
+            "**Nommez un responsable par jour.** Il interroge les grossistes à heure fixe et met à jour toutes les lignes.",
+            "**Annoncez une date de nouvelles** à chaque patient, et tenez-la même s'il n'y a rien à dire.",
+            "**Écrivez trois messages types**, sans nom de médicament, relus par le titulaire.",
+            "**Recomptez après un mois.** Si les appels de suivi restent nombreux, étudiez un assistant relié à la liste."
+          ],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Pour la suite, voyez [ce que nous proposons aux pharmacies](/metiers/pharmacie/), ou chiffrez vos heures de téléphone avec le [calculateur](/calculateur-roi-ia/).",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Un pharmacien peut-il remplacer un médicament en rupture de stock ?",
+      "reponse": "Oui, pour un médicament d'intérêt thérapeutique majeur en rupture, en suivant la recommandation de l'ANSM. Il note le nom du médicament délivré sur l'ordonnance et informe le prescripteur [7]. Ce cadre vise ces ruptures précises : les autres situations ont leurs propres règles."
+    },
+    {
+      "question": "Comment connaître la date de retour d'un médicament ?",
+      "reponse": "Regardez d'abord votre logiciel : la nouvelle version de DP-Ruptures permet aux acteurs de communiquer une date de réapprovisionnement prévisionnel [4]. Présentez-la au patient comme une estimation, avec une date à laquelle vous lui redonnerez des nouvelles."
+    },
+    {
+      "question": "Peut-on prévenir un patient par SMS que son médicament est arrivé ?",
+      "reponse": "C'est utile si le message reste neutre : la commande est disponible, sans citer le traitement. Informez vos patients de cet usage de leur numéro et vérifiez le contrat de votre prestataire d'envoi [8]."
+    },
+    {
+      "question": "Un assistant vocal peut-il répondre aux patients sur leur traitement ?",
+      "reponse": "Non. Il peut indiquer où en est une commande ou prendre un message. Dès qu'il est question de dose, d'effet indésirable, d'arrêt ou d'alternative, l'appel doit passer à un pharmacien."
+    }
+  ],
+  "cta_titre": "Combien d'appels *pour une même boîte* ?",
+  "cta_texte": "En 45 minutes, on regarde avec vous comment les ruptures circulent dans l'équipe, et on vous dit si une liste mieux tenue suffit. L'audit est gratuit et sans engagement.",
+  "sources": [
+    {
+      "url": "https://www.vidal.fr/actualites/30650-ruptures-de-stock-de-medicaments-etat-des-lieux-en-europe-et-recommandations.html",
+      "titre": "Ruptures de stock de médicaments : état des lieux en Europe et recommandations",
+      "editeur": "Vidal",
+      "extraits": [
+        {
+          "affirmation": "Temps moyen consacré aux ruptures en 2023 selon l'enquête européenne.",
+          "citation": "9h30 hebdomadaires, soit 3h de plus qu’en 2022"
+        },
+        {
+          "affirmation": "Interruptions de traitement citées parmi les conséquences.",
+          "citation": "d'interruptions de traitement dans 88 % des cas"
+        }
+      ]
+    },
+    {
+      "url": "https://www.lequotidiendupharmacien.fr/exercice-pro/une-perte-de-temps-et-dargent-pour-les-pharmaciens",
+      "titre": "Une perte de temps et d'argent pour les pharmaciens",
+      "editeur": "Le Quotidien du Pharmacien",
+      "extraits": [
+        {
+          "affirmation": "Estimation du président de l'USPO, mars 2023.",
+          "citation": "Gérer les ruptures, cela nous prend 12 heures par semaine"
+        }
+      ]
+    },
+    {
+      "url": "https://www.ordre.pharmacien.fr/les-communications/focus-sur/les-actualites/dp-ruptures-l-outil-de-l-ordre-consacre-par-la-loi",
+      "titre": "DP-Ruptures : l’outil de l’Ordre consacré par la loi",
+      "editeur": "Ordre national des pharmaciens",
+      "extraits": [
+        {
+          "affirmation": "Part des officines reliées aux fabricants.",
+          "citation": "Le DP-Ruptures relie 99 % des officines aux fabricants"
+        },
+        {
+          "affirmation": "Obligation prévue pour les officines.",
+          "citation": "il prévoit une obligation pour les pharmacies d’officine et les établissements pharmaceutiques"
+        },
+        {
+          "affirmation": "Objet de l'obligation.",
+          "citation": "de renseigner un système d’information sur la disponibilité des MITM"
+        },
+        {
+          "affirmation": "Sanctions possibles.",
+          "citation": "En cas de non-respect, des sanctions financières pourront être prononcées."
+        }
+      ]
+    },
+    {
+      "url": "https://www.ordre.pharmacien.fr/les-communications/focus-sur/les-actualites/dp-ruptures-la-nouvelle-version-de-l-outil-de-l-ordre",
+      "titre": "DP-Ruptures : la nouvelle version de l’outil de l’Ordre",
+      "editeur": "Ordre national des pharmaciens",
+      "extraits": [
+        {
+          "affirmation": "Date de l'annonce.",
+          "citation": "Publié le 11/12/2025"
+        },
+        {
+          "affirmation": "Acteurs concernés par le service.",
+          "citation": "un service mis à disposition des laboratoires exploitants, des grossistes répartiteurs et des pharmaciens dispensateurs"
+        },
+        {
+          "affirmation": "Date de retour prévisionnelle.",
+          "citation": "la possibilité de communiquer une date de réapprovisionnement prévisionnel"
+        },
+        {
+          "affirmation": "Affichage dans le logiciel de l'officine.",
+          "citation": "qui sera mise en évidence sur le logiciel de gestion d'officine"
+        }
+      ]
+    },
+    {
+      "url": "https://www.ordre.pharmacien.fr/les-communications/focus-sur/la-revue/tous-pharmaciens-la-revue-n-30-avril-2026/dp-ruptures-evolution-d-un-outil-cle-pour-renforcer-la-gestion-des-ruptures-d-approvisionnement-des-medicaments",
+      "titre": "DP-Ruptures : évolution d’un outil clé pour renforcer la gestion des ruptures d’approvisionnement des médicaments",
+      "editeur": "Ordre national des pharmaciens",
+      "extraits": [
+        {
+          "affirmation": "Inscription de DP-Ruptures dans le code de la santé publique (CSP).",
+          "citation": "formellement inscrit dans le CSP à l’occasion de la loi de financement de la Sécurité sociale 2025"
+        }
+      ]
+    },
+    {
+      "url": "https://has-sante.fr/jcms/p_3603861/fr/flash-securite-patient-rupture-de-stock-de-produit-de-sante-ne-rompez-pas-le-contact",
+      "titre": "Flash Sécurité Patient « Rupture de stock de produit de santé. Ne rompez pas le contact ! »",
+      "editeur": "Haute Autorité de santé",
+      "extraits": [
+        {
+          "affirmation": "Erreurs possibles liées aux ruptures.",
+          "citation": "erreurs de prescription, d’administration ou d’utilisation"
+        },
+        {
+          "affirmation": "Information du patient et de son entourage.",
+          "citation": "informer les professionnels de santé concernés, le patient et son entourage de l’existence d’une rupture"
+        }
+      ]
+    },
+    {
+      "url": "https://www.vidal.fr/infos-pratiques/pharmaciens-pharmaciens-d-officine-remplacement-d-un-medicament-en-cas-de-rupture-de-stock-id16686.html",
+      "titre": "Pharmaciens : pharmaciens d’officine : remplacement d’un médicament en cas de rupture de stock",
+      "editeur": "Vidal",
+      "extraits": [
+        {
+          "affirmation": "Médicaments concernés.",
+          "citation": "d'intérêt thérapeutique majeur pour lesquels une rupture ou un risque de rupture de stock est mis en évidence"
+        },
+        {
+          "affirmation": "Condition du remplacement.",
+          "citation": "par un autre médicament conformément à la recommandation de l'ANSM"
+        },
+        {
+          "affirmation": "Mention sur l'ordonnance et information du prescripteur.",
+          "citation": "qu'il a délivré sur l'ordonnance et informe le prescripteur de ce remplacement."
+        }
+      ]
+    },
+    {
+      "url": "https://www.cnil.fr/sites/cnil/files/2023-09/guide-rgpd-cnop_cnil.pdf",
+      "titre": "Le pharmacien d'officine et la protection des données personnelles",
+      "editeur": "Ordre national des pharmaciens et CNIL",
+      "extraits": [
+        {
+          "affirmation": "Contrat avec les prestataires.",
+          "citation": "conclure un contrat de sous-traitance"
+        },
+        {
+          "affirmation": "Certificat de l'hébergeur parmi les pièces.",
+          "citation": "certificat pour un hébergeur de données de santé"
+        },
+        {
+          "affirmation": "Information des patients.",
+          "citation": "Informer vos patients"
+        }
+      ]
+    },
+    {
+      "url": "https://cnil.fr/fr/la-cnil-adopte-un-referentiel-sur-la-gestion-des-officines-de-pharmacie",
+      "titre": "La CNIL adopte un référentiel sur la gestion des officines de pharmacie",
+      "editeur": "CNIL",
+      "extraits": [
+        {
+          "affirmation": "Portée du référentiel et désignation d'un DPO.",
+          "citation": "la CNIL estime qu’il convient de désigner un DPO"
+        },
+        {
+          "affirmation": "Le référentiel n'est pas contraignant.",
+          "citation": "un cadre de référence non contraignant"
+        },
+        {
+          "affirmation": "Seuil d'activité à partir duquel la CNIL recommande DPO et analyse d'impact.",
+          "citation": "et de réaliser une AIPD dès lors que l’activité globale annuelle de l’officine dépasse les 2,6 millions d’euros hors taxe"
+        }
+      ]
+    }
+  ],
+  "publie_le": "2026-12-28"
+}
