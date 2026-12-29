@@ -124,5 +124,22 @@
     "statut": "publié",
     "slug": "remplir-creneaux-creux-institut-beaute",
     "empreinte": "c767064acb8756f6"
+  },
+  {
+    "date": "2026-12-29",
+    "sujet": "demenageur|estimer volume déménagement devis à distance",
+    "statut": "publié",
+    "slug": "estimer-volume-demenagement-devis-distance",
+    "empreinte": "1bd345e3a202206a"
+  },
+  {
+    "date": "2026-12-29",
+    "sujet": "auto-ecole|logiciel planning auto école moniteurs",
+    "statut": "écarté",
+    "raison": "Page source illisible (réponse 403) : https://www.onisep.fr/ressources/univers-metier/metiers/enseignant-enseignante-de-la-conduite-automobile-et-de-la-securite-routiere/pdf",
+    "illisibles": [
+      "www.onisep.fr"
+    ],
+    "empreinte": "e89900cf1cf15c30"
   }
 ]

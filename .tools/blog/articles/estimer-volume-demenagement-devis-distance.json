@@ -1,0 +1,440 @@
+{
+  "slug": "estimer-volume-demenagement-devis-distance",
+  "metier": "demenageur",
+  "metier_label": "Déménageur",
+  "requete": "estimer volume déménagement devis à distance",
+  "titre_seo": "Estimer le volume d'un déménagement : le devis à distance",
+  "h1": "Devis à distance : *estimer le bon volume* avant le jour J",
+  "description": "Estimer le volume d'un déménagement pour un devis à distance : questions à poser, visite en vidéo, écart à surveiller et aide réelle de l'IA au cubage.",
+  "chapo": "Le camion est plein et il reste la cave. Le client avait dit « un trois pièces, pas grand-chose ». Estimer le volume d'un déménagement pour un devis à distance fait gagner des trajets, à condition de savoir ce que l'on n'a pas vu, et de l'écrire.",
+  "reponse_courte": "Pour un devis à distance fiable, ne partez pas de la surface : faites l'inventaire pièce par pièce, en vidéo, avec cave, grenier et accès. Joignez cette liste au devis et faites-la confirmer par le client. Gardez la visite sur place pour les gros volumes et les accès difficiles. L'IA peut préparer l'inventaire, pas fixer le volume seule.",
+  "a_retenir": [
+    "Après une visite sur place, l'erreur de cubage est en principe pour vous.",
+    "La surface du logement donne un ordre de grandeur, pas un volume à facturer.",
+    "Un inventaire daté et confirmé par le client vaut mieux qu'un total en mètres cubes.",
+    "Comparez volume prévu et volume chargé avant d'acheter un nouvel outil."
+  ],
+  "sections": [
+    {
+      "titre": "Pourquoi l'erreur de volume retombe sur le déménageur",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Le devis est obligatoire, gratuit, et remis avant la signature du contrat. Il indique le volume du mobilier et un prix définitif. Aucun supplément n'est possible, sauf modification du devis initial avec l'accord du client [1]. Une fois la signature obtenue, chaque mètre cube oublié est donc pris sur votre travail.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "La manière d'estimer change pourtant les responsabilités. Que Choisir Ensemble l'écrit sans détour : le professionnel qui s'est déplacé et a estimé le cubage est responsable de son erreur et doit l'assumer [2]. Pour un devis en ligne fondé sur les déclarations du client, l'Institut national de la consommation prévient à l'inverse ce dernier : s'il estime mal le volume à charger, il en sera responsable [3].",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "La visite en vidéo se trouve entre les deux. Vous avez vu les pièces, mais seulement ce que le client a bien voulu filmer. Aucune des sources consultées ne tranche ce cas. Faites relire vos conditions générales par votre conseil, et conservez la preuve de ce qui a été montré ou déclaré.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "exemple",
+          "texte": "Un devis à 1 200 € pour 30 m³, avec 300 € de marge prévue. Le jour J, il y a 38 m³ à charger et il faut un second voyage.",
+          "elements": [
+            "3 déménageurs × 3 heures de plus = 9 heures de travail non prévues.",
+            "9 heures × 25 € de coût horaire = 225 €.",
+            "Carburant et péage du second voyage : 40 €.",
+            "Marge restante : 300 € − 225 € − 40 € = 35 €, sans compter le chantier suivant qui prend du retard."
+          ],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Estimer le volume d'un déménagement pour un devis à distance",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Une règle simple consiste à diviser la surface par deux. Le réseau immobilier iad la présente ainsi : 20 m³ pour un logement de 40 m², à titre indicatif [4]. Elle sert à choisir un créneau ou un type de camion au téléphone. Elle ignore le collectionneur de livres, le garage converti en atelier et le studio d'un étudiant presque vide.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "tableau",
+          "texte": "",
+          "elements": [],
+          "entetes": [
+            "Méthode",
+            "Quand elle convient",
+            "Ce qu'elle laisse passer"
+          ],
+          "lignes": [
+            [
+              "Surface divisée par deux",
+              "Premier appel, pour situer le chantier",
+              "Le niveau d'encombrement, les annexes"
+            ],
+            [
+              "Liste remplie par le client",
+              "Studio ou petit logement peu meublé",
+              "Les oublis, les dimensions, le nombre de cartons"
+            ],
+            [
+              "Photos de chaque pièce",
+              "Complément d'une liste",
+              "L'intérieur des placards, ce qui est hors cadre"
+            ],
+            [
+              "Vidéo en direct, guidée par vous",
+              "Appartement courant, client disponible",
+              "La largeur réelle d'un escalier, le stationnement"
+            ],
+            [
+              "Visite sur place",
+              "Maison, gros volume, objets lourds, accès douteux",
+              "Ce que le client ajoute après votre passage"
+            ]
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Les cartons méritent une ligne à part, parce qu'au moment du devis ils n'existent pas encore. Avec un repère de 0,1 m³ par carton standard [4], dix cartons imprévus ajoutent déjà un mètre cube. Demandez à ouvrir la bibliothèque, les placards de cuisine et le dressing : c'est là qu'ils se cachent.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "La visite en vidéo : un parcours fixe, pas une conversation",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Une vidéo improvisée finit dans le salon à parler de la date. Conduisez-la comme une visite, dans le même ordre à chaque fois, et annoncez au client qu'il devra marcher jusqu'à la rue.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "etapes",
+          "texte": "",
+          "elements": [
+            "**Partez de la porte d'entrée** et tournez toujours dans le même sens, pièce après pièce.",
+            "**Faites ouvrir** placards, penderies, meubles hauts et lits à coffre.",
+            "**Demandez les annexes une par une** : cave, grenier, balcon, garage, abri de jardin, box loué ailleurs.",
+            "**Faites mesurer** tout meuble massif, ainsi que l'ascenseur et le passage le plus étroit.",
+            "**Sortez du logement** : escalier, cour, distance jusqu'au stationnement, à l'adresse d'arrivée aussi.",
+            "**Terminez par la question utile** : « Qu'est-ce qui part, qu'est-ce qui reste, qu'est-ce que vous attendez de recevoir d'ici là ? »"
+          ],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Les annexes s'oublient facilement. Que Choisir Ensemble conseille lui-même aux particuliers de bien montrer toutes les pièces et annexes, cabanon, caves et grenier [2]. Si le client omet sa cave, le déménageur peut être en droit de demander un supplément [3]. Encore faut-il pouvoir prouver que la question a été posée.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Écrire l'inventaire dans le devis, pas seulement le total",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "« 30 m³ » ne dit rien au client. « Un canapé trois places, une armoire deux portes, 25 cartons, cave déclarée vide » lui parle, et il corrige tout de suite. Joignez l'inventaire au devis, avec la date de la vidéo, les accès décrits et la liste des objets exclus.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "liste",
+          "texte": "Trois phrases à faire valider par votre conseil, puis à glisser dans vos devis à distance :",
+          "elements": [
+            "« Volume établi d'après la visite vidéo du [date] et l'inventaire joint, que vous confirmez. »",
+            "« Vous nous signalez tout ajout avant le [date] ; nous vous envoyons alors un devis modifié à accepter. »",
+            "« Annexes déclarées : cave, grenier, garage. Rayez ce qui n'existe pas, complétez ce qui manque. »"
+          ],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Envoyez ensuite un message une semaine avant le chantier : « Avez-vous ajouté ou retiré des meubles depuis notre visite ? » C'est le bon moment pour modifier le devis d'un commun accord. Sur le trottoir, avec l'équipe qui attend, la discussion est perdue d'avance.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Ce que l'IA sait faire en cubage, et ses angles morts",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "L'IA peut reconnaître des meubles sur des images, les classer par pièce et leur attribuer un volume type tiré de votre propre barème. Vous relisez une liste déjà remplie, au lieu de la taper en visio. C'est du temps de saisie gagné et moins d'oublis entre l'appel et le devis.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Pour la mesure elle-même, restez exigeant. Le cabinet technique Theodo a publié un essai de calcul de volume à partir de vidéos : l'erreur restait inférieure à 1 % pour deux boîtes et à 3 % pour une ou trois boîtes [5]. Le résultat est flatteur, mais la zone filmée était une pièce fermée et les objets des boîtes rectangulaires [5]. Un salon habité, avec un fauteuil derrière la porte, n'a rien de comparable. Demandez à tout fournisseur un essai sur quelques chantiers à venir, avec des clients prévenus et d'accord, puis comparez avec le volume réellement chargé.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "tableau",
+          "texte": "",
+          "elements": [],
+          "entetes": [
+            "Tâche",
+            "Confier à l'IA",
+            "Garder pour vous"
+          ],
+          "lignes": [
+            [
+              "Trier les demandes reçues le week-end",
+              "Oui, avec les questions manquantes",
+              "Le choix entre vidéo et visite"
+            ],
+            [
+              "Dresser la liste des meubles visibles",
+              "Oui, à relire pièce par pièce",
+              "Les objets lourds, fragiles ou à démonter"
+            ],
+            [
+              "Calculer le volume total",
+              "Une proposition, à partir de votre barème",
+              "Le chiffre inscrit au devis"
+            ],
+            [
+              "Juger un accès ou un besoin de monte-meuble",
+              "Non",
+              "Vous, sur place en cas de doute"
+            ],
+            [
+              "Relancer le client avant le jour J",
+              "Oui, avec un message type",
+              "La négociation d'un devis modifié"
+            ]
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Pensez aussi à ce que montrent ces images : l'intérieur d'un logement, des photos de famille, parfois un coffre. La CNIL rappelle que les systèmes d'IA générative peuvent produire des résultats inexacts qui paraissent plausibles, et juge nécessaire de sécuriser le recours à une infrastructure externe par un contrat de sous-traitance [6]. N'envoyez pas la vidéo d'un client dans un assistant grand public. Prévenez-le de l'usage qui en est fait, et supprimez les images quand elles ne servent plus.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Si vous faites quelques devis par semaine dans un rayon proche, une visite sur place et un bon barème sur tableur restent difficiles à battre. L'IA se justifie quand les demandes s'empilent et que des clients signent ailleurs avant votre passage.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Mesurer l'écart, chantier après chantier",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Les marges du secteur sont sous tension, selon le Crédit Agricole [7]. Raison de plus pour surveiller les mètres cubes non facturés. Au retour du camion, demandez au chef d'équipe une seule chose : le volume réellement chargé.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "liste",
+          "texte": "Notez pour chaque chantier :",
+          "elements": [
+            "le volume du devis et le volume chargé ;",
+            "la méthode d'estimation : liste, vidéo ou visite ;",
+            "la cause de l'écart : cave, cartons, meuble ajouté, erreur de barème."
+          ],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Au bout d'une vingtaine de chantiers, le tableau commence à parler. Si la vidéo dérape surtout sur les maisons, réservez-lui les appartements. Si les cartons manquent toujours, corrigez le barème. Vous pouvez aussi regarder [ce que nous proposons aux déménageurs](/metiers/demenageur/) ou lire [comment choisir une agence IA](/blog/comment-choisir-agence-ia/) avant de recevoir des démonstrations.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Un déménageur peut-il augmenter le prix si le volume est plus important ?",
+      "reponse": "En principe non : le prix du devis est définitif, sauf modification du devis avec l'accord du client [1]. S'il s'est déplacé et a mal estimé, le professionnel assume son erreur [2]. Un supplément peut se discuter si le client a omis une cave, par exemple [3]."
+    },
+    {
+      "question": "La visite à domicile est-elle obligatoire avant un devis de déménagement ?",
+      "reponse": "Non, la loi ne l'impose pas [3]. Elle reste vivement conseillée pour une maison, un gros volume ou un accès difficile, car le déménageur y voit ce que le client oublie de signaler."
+    },
+    {
+      "question": "Comment calculer rapidement les m³ d'un déménagement ?",
+      "reponse": "Divisez la surface par deux pour un ordre de grandeur, soit 20 m³ pour 40 m² [4]. Pour un devis, passez à l'inventaire meuble par meuble, en ajoutant les cartons et les annexes."
+    },
+    {
+      "question": "Une application peut-elle calculer le volume à partir d'une vidéo ?",
+      "reponse": "Elle peut dresser une liste et proposer un volume. Un essai publié, mené dans des conditions très simples, ne garantit rien dans un logement encombré [5]. Relisez toujours la liste avant de fixer le prix."
+    }
+  ],
+  "cta_titre": "Combien de mètres cubes *offerts* cette année ?",
+  "cta_texte": "En 45 minutes, on reprend avec vous quelques devis et leurs volumes réels, puis on cherche où naît l'écart. Si un meilleur barème suffit, on vous le dit. L'audit est gratuit.",
+  "sources": [
+    {
+      "url": "https://www.justice.fr/fiche/demenagement-faire-appel-demenageur-professionnel",
+      "titre": "Déménagement : faire appel à un déménageur professionnel",
+      "editeur": "Justice.fr",
+      "extraits": [
+        {
+          "affirmation": "Devis gratuit et obligatoire avant signature.",
+          "citation": "Le déménageur doit vous remettre obligatoirement un devis gratuit avant la signature d'un contrat de déménagement"
+        },
+        {
+          "affirmation": "Volume parmi les mentions du devis.",
+          "citation": "Indication du volume du mobilier"
+        },
+        {
+          "affirmation": "Prix définitif.",
+          "citation": "mention que ce prix est définitif"
+        },
+        {
+          "affirmation": "Pas de frais supplémentaires.",
+          "citation": "Le déménageur ne peut pas facturer de frais supplémentaires"
+        },
+        {
+          "affirmation": "Exception.",
+          "citation": "modification du devis initial et avec l'accord du client"
+        }
+      ]
+    },
+    {
+      "url": "https://www.quechoisir.org/conseils-demenagement-vos-questions-nos-reponses-n57297",
+      "titre": "Déménagement - Vos questions, nos réponses",
+      "editeur": "Que Choisir Ensemble",
+      "extraits": [
+        {
+          "affirmation": "Erreur de cubage après déplacement.",
+          "citation": "il est responsable de son erreur et doit l’assumer"
+        },
+        {
+          "affirmation": "Condition : il s'est déplacé et a estimé.",
+          "citation": "le professionnel s’est déplacé et a estimé le cubage"
+        },
+        {
+          "affirmation": "Annexes à montrer.",
+          "citation": "toutes les pièces et annexes (cabanon, caves, grenier)"
+        }
+      ]
+    },
+    {
+      "url": "https://www.inc-conso.fr/content/le-demenagement-en-20-questions",
+      "titre": "Le déménagement en 20 questions",
+      "editeur": "Institut national de la consommation",
+      "extraits": [
+        {
+          "affirmation": "Volume déclaré par le client en ligne.",
+          "citation": "Si vous estimez mal le volume à charger, vous en serez responsable."
+        },
+        {
+          "affirmation": "Contexte : encadré sur le choix d'un déménageur en ligne.",
+          "citation": "Choisir son déménageur en ligne"
+        },
+        {
+          "affirmation": "Visite non imposée.",
+          "citation": "n’est pas imposée par la loi"
+        },
+        {
+          "affirmation": "Faute du client : cave non signalée.",
+          "citation": "omis de signaler l’existence d’une cave"
+        },
+        {
+          "affirmation": "Supplément possible dans ce cas.",
+          "citation": "en droit de demander un supplément de prix"
+        }
+      ]
+    },
+    {
+      "url": "https://blog.iadfrance.fr/conseil-immobilier/demenagement/comment-calculer-son-volume-de-demenagement/",
+      "titre": "Comment calculer son volume de déménagement ?",
+      "editeur": "iad France",
+      "extraits": [
+        {
+          "affirmation": "Règle de la surface divisée par deux.",
+          "citation": "diviser la surface totale de votre appartement ou maison actuel par deux"
+        },
+        {
+          "affirmation": "Exemple de l'ordre de grandeur.",
+          "citation": "Pour un logement de 40 m², comptez un cubage de 20 m³"
+        },
+        {
+          "affirmation": "Volume d'un carton.",
+          "citation": "le volume d’un carton de taille standard est de 0,1 m³"
+        }
+      ]
+    },
+    {
+      "url": "https://www.theodo.com/blog/mastering-volume-computation-of-objects-from-videos",
+      "titre": "Maîtriser le calcul de volume d'objets à partir de vidéos",
+      "editeur": "Theodo",
+      "extraits": [
+        {
+          "affirmation": "Erreur pour deux boîtes.",
+          "citation": "est inférieure à 1 %"
+        },
+        {
+          "affirmation": "Erreur pour une et trois boîtes.",
+          "citation": "cette erreur est inférieure à 3 %"
+        },
+        {
+          "affirmation": "Pièce fermée.",
+          "citation": "La zone filmée est une pièce fermée"
+        },
+        {
+          "affirmation": "Objets rectangulaires.",
+          "citation": "les objets sont des boîtes rectangulaires"
+        }
+      ]
+    },
+    {
+      "url": "https://cnil.fr/fr/les-questions-reponses-de-la-cnil-sur-lutilisation-dun-systeme-dia-generative",
+      "titre": "Les questions-réponses de la CNIL sur l’utilisation d’un système d’IA générative",
+      "editeur": "CNIL",
+      "extraits": [
+        {
+          "affirmation": "Résultats inexacts mais plausibles.",
+          "citation": "générer des résultats inexacts qui peuvent, pourtant, paraître plausibles"
+        },
+        {
+          "affirmation": "Contrat avec l'hébergeur.",
+          "citation": "il sera nécessaire de sécuriser le recours à une infrastructure externe par le biais d’un contrat de sous-traitance"
+        }
+      ]
+    },
+    {
+      "url": "https://pro.credit-agricole.fr/idees-business/demenageur/etude-de-marche-demenagement",
+      "titre": "Étude de marché des sociétés de déménagement",
+      "editeur": "Crédit Agricole",
+      "extraits": [
+        {
+          "affirmation": "Marges du secteur.",
+          "citation": "Leurs marges se maintiennent donc sous tension"
+        }
+      ]
+    }
+  ],
+  "publie_le": "2026-12-29"
+}
