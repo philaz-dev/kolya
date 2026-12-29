@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Logiciel de planning d'auto-école : libérer vos moniteurs | Kolya</title>
+<meta name="description" content="Logiciel de planning d'auto-école, règles d'annulation, liste d'attente : comment stabiliser les journées de vos moniteurs, et ce que l'IA peut y ajouter." />
+<link rel="canonical" href="https://www.kolya.fr/blog/planning-moniteurs-auto-ecole/" />
+<meta name="robots" content="index,follow,max-image-preview:large" />
+<meta property="og:type" content="article" />
+<meta property="og:locale" content="fr_FR" />
+<meta property="og:site_name" content="Kolya" />
+<meta property="og:title" content="Logiciel de planning d'auto-école : libérer vos moniteurs | Kolya" />
+<meta property="og:description" content="Logiciel de planning d'auto-école, règles d'annulation, liste d'attente : comment stabiliser les journées de vos moniteurs, et ce que l'IA peut y ajouter." />
+<meta property="og:url" content="https://www.kolya.fr/blog/planning-moniteurs-auto-ecole/" />
+<meta property="og:image" content="https://www.kolya.fr/assets/hero-auto-ecole.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="icon" type="image/png" href="../../assets/kolya-mark.png" />
+<link rel="alternate" type="application/rss+xml" title="Blog Kolya" href="https://www.kolya.fr/blog/feed.xml" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;1,300;1,400&amp;family=Plus+Jakarta+Sans:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" />
+<link rel="stylesheet" href="../../assets/kolya.css?v=9" />
+<link rel="stylesheet" href="../../assets/blog.css?v=1" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://www.kolya.fr/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://www.kolya.fr/blog/"},{"@type":"ListItem","position":3,"name":"Planning des moniteurs : ne plus le refaire chaque soir"}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","headline":"Planning des moniteurs : ne plus le refaire chaque soir","description":"Logiciel de planning d'auto-école, règles d'annulation, liste d'attente : comment stabiliser les journées de vos moniteurs, et ce que l'IA peut y ajouter.","datePublished":"2026-12-29","dateModified":"2026-12-29","inLanguage":"fr-FR","image":"https://www.kolya.fr/assets/hero-auto-ecole.jpg","author":{"@type":"Organization","name":"Kolya","url":"https://www.kolya.fr","logo":{"@type":"ImageObject","url":"https://www.kolya.fr/assets/kolya-logo.png"}},"publisher":{"@type":"Organization","name":"Kolya","url":"https://www.kolya.fr","logo":{"@type":"ImageObject","url":"https://www.kolya.fr/assets/kolya-logo.png"}},"mainEntityOfPage":"https://www.kolya.fr/blog/planning-moniteurs-auto-ecole/","citation":["https://www.inc-conso.fr/content/auto-ecole-reponses-aux-20-questions-les-plus-frequentes","https://public.codesrousseau.fr/conseils-pratiques/587-le-contrat-type-auto-ecole-passe-au-crible.html","https://www.cochrane.org/fr/CD007458/rappels-envoyes-sur-le-telephone-portable-pour-se-presenter-aux-rendez-vous-de-soins-medicaux","https://www.service-public.gouv.fr/particuliers/vosdroits/F1911","https://www.service-public.gouv.fr/particuliers/vosdroits/F990","https://payfit.com/fr/ccn/automobile/duree-du-travail/","https://www.service-public.gouv.fr/particuliers/vosdroits/F2824","https://www.lepermislibre.fr/permis-conduire/examen-permis/rdv-permis-comment-ca-marche","https://www.cnil.fr/fr/la-geolocalisation-des-vehicules-de-salaries"]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Quel est le délai pour annuler une leçon de conduite ?","acceptedAnswer":{"@type":"Answer","text":"Le repère courant est de 48 heures à l'avance : passé ce délai, la leçon non décommandée par l'élève n'est pas remboursée. Le contrat signé fait foi, notamment pour savoir s'il s'agit d'heures ouvrées et comment la force majeure est traitée."}},{"@type":"Question","name":"L'auto-école peut-elle annuler une leçon au dernier moment ?","acceptedAnswer":{"@type":"Answer","text":"Cela arrive, par exemple quand un moniteur est malade. Selon l'Institut national de la consommation, une leçon annulée par l'école moins de 48 heures avant doit être reportée et remboursée. Replacez ces élèves en priorité, juste après ceux dont l'examen approche."}},{"@type":"Question","name":"Combien d'heures par jour un moniteur peut-il travailler ?","acceptedAnswer":{"@type":"Answer","text":"En règle générale, la durée de travail effectif d'un salarié ne doit pas dépasser 10 heures par jour, avec au moins 11 heures de repos consécutives entre deux journées. Tout ce qui est fait à la disposition de l'employeur compte, pas seulement les leçons."}},{"@type":"Question","name":"Faut-il laisser les élèves réserver seuls leurs leçons ?","acceptedAnswer":{"@type":"Answer","text":"Oui, si vous cadrez : créneaux de leur moniteur référent, zone de rendez-vous, délai d'annulation visible. Gardez la main sur les leçons proches de l'examen et sur le rythme des débutants."}}]}
+</script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="arr" viewBox="0 0 14 14"><path d="M2 12L12 2M12 2H5M12 2V9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" fill="none"/></symbol>
+  <symbol id="check" viewBox="0 0 16 16"><path d="M3 8.5L6.5 12L13 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/></symbol>
+</svg>
+<nav class="nav" id="nav" aria-label="Navigation principale">
+  <div class="nav-inner">
+    <a href="../../" class="brand" aria-label="Accueil Kolya"><img src="../../assets/kolya-logo.png" width="800" height="273" alt="Kolya · Agence d'intégration IA" /></a>
+    <div class="nav-min">
+      <a href="../../">Accueil</a>
+      <a href="../../#services">Services</a>
+      <a href="../../#cas">Cas d'usage</a>
+      <a href="../../#methode">Méthode</a>
+      <a href="../../blog/" class="active">Blog</a>
+    </div>
+    <a href="../../audit-ia-gratuit/" class="btn btn-lime btn-sm nav-cta" aria-label="Réserver l'audit IA gratuit"><span class="btn-label">Audit gratuit</span><span class="btn-icon" aria-hidden="true"><svg><use href="#arr"/></svg></span></a>
+  </div>
+</nav>
+<nav class="breadcrumb" aria-label="Fil d'Ariane">
+  <div class="wrap">
+    <ol>
+      <li><a href="../../">Accueil</a></li>
+      <li><a href="../../blog/">Blog</a></li>
+      <li aria-current="page">Auto-école</li>
+    </ol>
+  </div>
+</nav>
+<main>
+<header class="article-tete">
+  <div class="wrap">
+    <span class="eyebrow"><span class="dot"></span>Auto-école · 9 min de lecture</span>
+    <h1>Planning des moniteurs : <em>ne plus le refaire chaque soir</em></h1>
+    <p class="lede">19 h 30, le dernier élève est déposé et la vraie journée de bureau commence : un désistement pour demain matin, une boîte automatique en révision, un examen à préparer. Un logiciel de planning d'auto-école range les cases des moniteurs. Il ne décide pas, à lui seul, qui reprend le créneau de 8 heures.</p>
+    <p class="mono article-date">Publié le <time datetime="2026-12-29">29 décembre 2026</time> · Kolya</p>
+    <div class="article-photo"><img src="../../assets/hero-auto-ecole.jpg" alt="" fetchpriority="high" /></div>
+  </div>
+</header>
+<div class="wrap article-grille">
+  <aside class="article-cote">
+    <div class="side-panel">
+      <h2>Dans cet article</h2>
+      <ul>
+        <li><a href="#pourquoi-le-planning-de-l-auto-ecole-ne-tient-pas-jusqu-au-lendemain">Pourquoi le planning de l'auto-école ne tient pas jusqu'au lendemain</a></li>
+        <li><a href="#annulations-appliquer-la-meme-regle-a-tout-le-monde">Annulations : appliquer la même règle à tout le monde</a></li>
+        <li><a href="#remplir-un-trou-sans-epuiser-le-moniteur">Remplir un trou sans épuiser le moniteur</a></li>
+        <li><a href="#choisir-un-logiciel-de-planning-d-auto-ecole-pour-ses-moniteurs">Choisir un logiciel de planning d'auto-école pour ses moniteurs</a></li>
+        <li><a href="#ce-que-l-ia-ajoute-et-ce-qu-elle-ne-doit-pas-decider">Ce que l'IA ajoute, et ce qu'elle ne doit pas décider</a></li>
+        <li><a href="#reprendre-la-main-en-quatre-semaines">Reprendre la main en quatre semaines</a></li>
+        <li><a href="#questions">Questions fréquentes</a></li>
+      </ul>
+      <a href="#audit" class="btn btn-dark btn-sm"><span>En parler avec nous</span><span class="btn-icon" aria-hidden="true"><svg><use href="#arr"/></svg></span></a>
+    </div>
+  </aside>
+  <article class="prose">
+    <div class="essentiel">
+      <h2>En bref</h2>
+      <p>Pour ne plus refaire le planning chaque soir, fixez d'abord vos règles : une heure limite d'annulation, une zone de rendez-vous par demi-journée et une liste d'élèves disponibles au pied levé. Paramétrez ensuite votre logiciel avec ces règles. L'IA devient utile en dernier, pour lire les messages des élèves et proposer un remplaçant, que l'école valide.</p>
+      <ul><li>Le planning se défait surtout quand un créneau se libère et que personne ne sait qui appeler.</li><li>Une annulation tardive ne se traite pas de la même façon selon qu'elle vient de l'élève ou de l'école.</li><li>Remplir chaque trou n'est pas l'objectif : la journée du moniteur a une limite légale.</li><li>Un assistant propose un échange, une personne de l'école le confirme.</li></ul>
+    </div>
+    <h2 id="pourquoi-le-planning-de-l-auto-ecole-ne-tient-pas-jusqu-au-lendemain">Pourquoi le planning de l'auto-école ne tient pas jusqu'au lendemain</h2>
+    <p>Un planning d'auto-école croise quatre contraintes à la fois : l'élève, le moniteur, la voiture et le lieu de rendez-vous. Un seul changement en déplace souvent trois autres. L'élève du lycée ne peut qu'après 17 heures, la boîte automatique est déjà prise, et le moniteur qui le suit finit à l'autre bout de la ville.</p>
+    <p>Les élèves le vivent aussi de leur côté. L'Institut national de la consommation cite, parmi les difficultés rencontrées avec une école, les annulations fréquentes de leçons et la difficulté à trouver des créneaux disponibles<sup class="renvoi"><a href="#source-1" aria-label="Source 1">1</a></sup>. Un planning instable coûte donc deux fois : à votre soirée, puis à votre réputation.</p>
+    <p>Pendant une semaine, notez chaque modification et sa cause. Les plus fréquentes méritent chacune une réponse différente.</p>
+    <div class="tableau" tabindex="0" role="region" aria-label="Ce qui casse le planning, Ce que l'on fait souvent le soir, Règle à poser une fois pour toutes"><table><thead><tr><th scope="col">Ce qui casse le planning</th><th scope="col">Ce que l'on fait souvent le soir</th><th scope="col">Règle à poser une fois pour toutes</th></tr></thead><tbody><tr><th scope="row">Un élève se décommande la veille</th><td>Appeler dix élèves au hasard</td><td>Une liste d'attente avec leurs disponibilités réelles</td></tr><tr><th scope="row">Une date d'examen tombe</th><td>Déplacer les leçons des autres</td><td>Des créneaux réservés chaque semaine aux élèves proches de l'examen</td></tr><tr><th scope="row">Un moniteur est absent</th><td>Tout annuler, puis tout replacer</td><td>Un ordre de priorité : examens proches, puis élèves déjà reportés</td></tr><tr><th scope="row">Deux rendez-vous trop éloignés</th><td>Commencer la leçon en retard</td><td>Une zone par demi-journée et par moniteur</td></tr><tr><th scope="row">Voiture en panne ou en révision</th><td>Échanger les véhicules de mémoire</td><td>La voiture est réservée comme le moniteur, dans le même outil</td></tr></tbody></table></div>
+    <h2 id="annulations-appliquer-la-meme-regle-a-tout-le-monde">Annulations : appliquer la même règle à tout le monde</h2>
+    <p>La règle existe déjà dans votre contrat. Selon l'Institut national de la consommation, une leçon que l'élève n'a pas décommandée au moins 48 heures à l'avance n'est pas remboursée. À l'inverse, si c'est l'école qui annule moins de 48 heures avant, la leçon doit être reportée et remboursée<sup class="renvoi"><a href="#source-1" aria-label="Source 1">1</a></sup>. Les Codes Rousseau réservent le cas de force majeure et parlent, eux, de 48 heures ouvrées<sup class="renvoi"><a href="#source-2" aria-label="Source 2">2</a></sup>. Relisez donc la formulation exacte de votre contrat avant de facturer une absence.</p>
+    <p>Reste à la faire vivre. Un message envoyé trois jours avant la leçon laisse en général le temps à l'élève de se décommander sans frais, et à vous de replacer quelqu'un. Si votre contrat compte en heures ouvrées, avancez-le encore pour les leçons du début de semaine. Un rappel la veille au soir évite un oubli, mais il ne vous laisse plus le temps de remplir le créneau. Si vous n'envoyez aujourd'hui que le rappel de la veille, ajoutez d'abord celui des trois jours.</p>
+    <p>Le rappel par SMS a été étudié à l'hôpital et au cabinet, pas en auto-école. Dans la revue Cochrane, il améliorait la présence aux rendez-vous médicaux par rapport à l'absence de rappel, avec un effet proche de celui d'un appel téléphonique<sup class="renvoi"><a href="#source-3" aria-label="Source 3">3</a></sup>. C'est un indice encourageant, à vérifier chez vous en comptant les lapins avant et après.</p>
+    <h2 id="remplir-un-trou-sans-epuiser-le-moniteur">Remplir un trou sans épuiser le moniteur</h2>
+    <p>Quand un créneau se libère, la tentation est d'y glisser un élève de plus, en début ou en fin de journée. Or la durée de travail effectif d'un salarié ne doit pas, en règle générale, dépasser 10 heures par jour<sup class="renvoi"><a href="#source-4" aria-label="Source 4">4</a></sup>, et il lui faut au moins 11 heures de repos consécutives entre deux journées<sup class="renvoi"><a href="#source-5" aria-label="Source 5">5</a></sup>. Entre un dernier élève tard le soir et un premier très tôt le lendemain, la marge est mince.</p>
+    <p>Le temps de travail est celui pendant lequel le salarié est à la disposition de l'employeur<sup class="renvoi"><a href="#source-4" aria-label="Source 4">4</a></sup>. Un planning qui n'affiche que les leçons donne donc une image trop légère de la journée : l'accueil d'un élève au bureau, le plein ou le trajet entre deux points de rendez-vous n'y figurent pas. Faites-les apparaître, et demandez à votre comptable ou à votre conseil social comment les décompter.</p>
+    <p>La pause compte aussi. Pour la convention des services de l'automobile, dont le champ inclut la formation des conducteurs, l'éditeur de paie PayFit indique au moins 30 minutes dès 6 heures de travail consécutives<sup class="renvoi"><a href="#source-6" aria-label="Source 6">6</a></sup>. Bloquez-la dans l'outil comme une vraie leçon, sinon c'est elle qui saute à la première urgence.</p>
+    <aside class="exemple"><span class="mono">Exemple de calcul · hypothèses à remplacer par les vôtres</span><p>Une école avec 3 moniteurs, 2 désistements tardifs par moniteur et par semaine, et 47 semaines d'activité.</p><ul><li>3 moniteurs × 2 désistements = 6 heures de conduite libérées par semaine.</li><li>Si la liste d'attente permet d'en replacer 4, il reste 2 heures vides par semaine.</li><li>4 heures × 47 semaines = 188 heures de conduite données au lieu d'être perdues sur l'année.</li><li>Remplacez ces nombres par ceux de votre propre relevé.</li></ul></aside>
+    <h2 id="choisir-un-logiciel-de-planning-d-auto-ecole-pour-ses-moniteurs">Choisir un logiciel de planning d'auto-école pour ses moniteurs</h2>
+    <p>Si votre école utilise déjà un logiciel de gestion, commencez par lui : la réservation en ligne, les rappels ou la liste d'attente y sont parfois disponibles sans avoir été activés. Changer d'outil en pleine saison d'été est rarement une bonne idée. Avant de signer ailleurs, posez ces questions pendant la démonstration, avec une de vos semaines réelles.</p>
+    <ul><li>Peut-on lier un moniteur, une voiture et un type de boîte sur le même créneau ?</li><li>L'élève voit-il seulement les créneaux qui correspondent à sa formation et à son secteur ?</li><li>Peut-on interdire à l'outil de dépasser une amplitude de journée ou de supprimer une pause ?</li><li>Le moniteur reçoit-il le changement sur son téléphone, avec un moyen de le refuser ?</li><li>Vos données d'élèves et de leçons sont-elles exportables si vous partez ?</li></ul>
+    <p>Méfiez-vous de la réservation totalement libre. Un élève qui prend ses leçons à trois semaines d'écart, avec un moniteur différent à chaque fois, remplit les cases mais progresse mal. Gardez un moniteur référent et un rythme conseillé. La formation au permis B dure au minimum 20 heures, ou 13 heures en boîte automatique<sup class="renvoi"><a href="#source-7" aria-label="Source 7">7</a></sup> : l'ordre et la régularité de ces heures restent un choix d'enseignant.</p>
+    <h2 id="ce-que-l-ia-ajoute-et-ce-qu-elle-ne-doit-pas-decider">Ce que l'IA ajoute, et ce qu'elle ne doit pas décider</h2>
+    <p>Le logiciel gère des cases. L'IA sait lire des phrases : « Bonjour, je peux pas demain mais jeudi après les cours c'est bon ». Elle peut en tirer une demande de report, chercher un élève de la liste d'attente qui habite la même zone, puis préparer les deux messages. Vous n'avez plus qu'à valider, au lieu de chercher vous-même.</p>
+    <div class="tableau" tabindex="0" role="region" aria-label="Situation, L'IA prépare, L'école décide"><table><thead><tr><th scope="col">Situation</th><th scope="col">L'IA prépare</th><th scope="col">L'école décide</th></tr></thead><tbody><tr><th scope="row">Désistement par SMS ou message vocal</th><td>Elle propose deux ou trois remplaçants compatibles</td><td>Qui prend la place</td></tr><tr><th scope="row">Élève qui demande « une heure cette semaine »</th><td>Elle liste les créneaux libres avec son référent</td><td>Le rythme de formation</td></tr><tr><th scope="row">Moniteur malade à 7 heures</th><td>Elle rédige les messages aux élèves concernés</td><td>Les leçons à sauver en priorité</td></tr><tr><th scope="row">Élève qui conteste une leçon facturée</th><td>Elle retrouve l'heure du message d'annulation</td><td>Le geste commercial ou l'application du contrat</td></tr><tr><th scope="row">Élève qui veut avancer son examen</th><td>Rien, elle transmet</td><td>L'enseignant, d'après le niveau</td></tr></tbody></table></div>
+    <p>Le dernier cas mérite une vraie prudence. Le Permis Libre, une école en ligne, signale un délai de 30 jours lorsqu'une place est annulée moins de 7 jours avant l'épreuve<sup class="renvoi"><a href="#source-8" aria-label="Source 8">8</a></sup>. Un échange automatique mal compris peut donc coûter cher à un candidat. Tenez les examens hors de portée de l'outil.</p>
+    <p>Même retenue avec la localisation des voitures, tentante pour calculer les trajets. La CNIL ne permet pas de s'en servir pour contrôler un employé en permanence, ni pour collecter sa position en dehors du temps de travail, et demande que les salariés soient informés du dispositif<sup class="renvoi"><a href="#source-9" aria-label="Source 9">9</a></sup>. Les adresses de rendez-vous suffisent en général à bâtir des zones.</p>
+    <p>Les élèves, dont certains sont mineurs, appellent la même prudence. Ne transmettez à l'outil que le nécessaire : disponibilités, secteur, type de boîte. Écartez les motifs d'absence, surtout médicaux, prévenez les élèves de cet usage et demandez où vont leurs messages. Nos <a href="../../blog/rgpd-ia-pme/">trois règles sur le RGPD et l'IA</a> aident à poser les bonnes questions.</p>
+    <p>Enfin, une école d'un ou deux moniteurs, avec des élèves réguliers, n'a sans doute pas besoin d'IA. Un agenda partagé, un rappel à trois jours et une liste d'attente tenue à jour règlent souvent l'essentiel.</p>
+    <h2 id="reprendre-la-main-en-quatre-semaines">Reprendre la main en quatre semaines</h2>
+    <ol><li><strong>Semaine 1 : relevez les causes.</strong> Notez chaque changement, son motif et l'heure à laquelle vous l'avez appris.</li><li><strong>Semaine 1 encore : relisez le contrat.</strong> Vérifiez le délai d'annulation et affichez-le au bureau comme dans vos messages.</li><li><strong>Semaine 2 : constituez la liste d'attente.</strong> Demandez à chaque élève s'il accepte d'être prévenu la veille, quels jours et à quel endroit.</li><li><strong>Semaine 3 : découpez par zones.</strong> Un secteur le matin, un autre l'après-midi, avec la pause bloquée.</li><li><strong>Semaine 4 : avancez le rappel à trois jours</strong>, ou davantage si votre délai est en heures ouvrées. Fixez aussi une heure le soir après laquelle le planning du lendemain ne bouge plus, sauf urgence.</li><li><strong>Ensuite seulement, automatisez.</strong> Si les échanges de messages occupent encore vos soirées, faites tester un assistant sur un seul moniteur.</li></ol>
+    <p>Pour aller plus loin, voyez <a href="../../metiers/auto-ecole/">ce que nous proposons aux auto-écoles</a>, ou estimez le temps passé avec le <a href="../../calculateur-roi-ia/">calculateur</a>.</p>
+    <h2 id="questions">Questions fréquentes</h2>
+    <div class="faq-list">
+      <details class="faq-item"><summary>Quel est le délai pour annuler une leçon de conduite ?</summary><div class="faq-body"><p>Le repère courant est de 48 heures à l'avance : passé ce délai, la leçon non décommandée par l'élève n'est pas remboursée<sup class="renvoi"><a href="#source-1" aria-label="Source 1">1</a></sup>. Le contrat signé fait foi, notamment pour savoir s'il s'agit d'heures ouvrées et comment la force majeure est traitée<sup class="renvoi"><a href="#source-2" aria-label="Source 2">2</a></sup>.</p></div></details>
+      <details class="faq-item"><summary>L'auto-école peut-elle annuler une leçon au dernier moment ?</summary><div class="faq-body"><p>Cela arrive, par exemple quand un moniteur est malade. Selon l'Institut national de la consommation, une leçon annulée par l'école moins de 48 heures avant doit être reportée et remboursée<sup class="renvoi"><a href="#source-1" aria-label="Source 1">1</a></sup>. Replacez ces élèves en priorité, juste après ceux dont l'examen approche.</p></div></details>
+      <details class="faq-item"><summary>Combien d'heures par jour un moniteur peut-il travailler ?</summary><div class="faq-body"><p>En règle générale, la durée de travail effectif d'un salarié ne doit pas dépasser 10 heures par jour<sup class="renvoi"><a href="#source-4" aria-label="Source 4">4</a></sup>, avec au moins 11 heures de repos consécutives entre deux journées<sup class="renvoi"><a href="#source-5" aria-label="Source 5">5</a></sup>. Tout ce qui est fait à la disposition de l'employeur compte, pas seulement les leçons.</p></div></details>
+      <details class="faq-item"><summary>Faut-il laisser les élèves réserver seuls leurs leçons ?</summary><div class="faq-body"><p>Oui, si vous cadrez : créneaux de leur moniteur référent, zone de rendez-vous, délai d'annulation visible. Gardez la main sur les leçons proches de l'examen et sur le rythme des débutants.</p></div></details>
+    </div>
+    <section class="sources" aria-labelledby="titre-sources">
+      <h2 id="titre-sources">Sources</h2>
+      <ol>
+        <li id="source-1">Institut national de la consommation, <a href="https://www.inc-conso.fr/content/auto-ecole-reponses-aux-20-questions-les-plus-frequentes" target="_blank" rel="noopener">Auto-école : réponses aux 20 questions les plus fréquentes</a></li>
+        <li id="source-2">Codes Rousseau, <a href="https://public.codesrousseau.fr/conseils-pratiques/587-le-contrat-type-auto-ecole-passe-au-crible.html" target="_blank" rel="noopener">Le contrat type de formation auto-école</a></li>
+        <li id="source-3">Cochrane, <a href="https://www.cochrane.org/fr/CD007458/rappels-envoyes-sur-le-telephone-portable-pour-se-presenter-aux-rendez-vous-de-soins-medicaux" target="_blank" rel="noopener">Rappels envoyés sur le téléphone portable pour se présenter aux rendez-vous de soins médicaux</a></li>
+        <li id="source-4">Service-Public, <a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F1911" target="_blank" rel="noopener">Durée du travail d'un salarié du secteur privé à temps plein âgé d’au moins 18 ans</a></li>
+        <li id="source-5">Service-Public, <a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F990" target="_blank" rel="noopener">Repos quotidien du salarié</a></li>
+        <li id="source-6">PayFit, <a href="https://payfit.com/fr/ccn/automobile/duree-du-travail/" target="_blank" rel="noopener">Durée du travail dans la CCN automobile : guide complet</a></li>
+        <li id="source-7">Service-Public, <a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F2824" target="_blank" rel="noopener">Permis B : voiture ou camionnette</a></li>
+        <li id="source-8">Le Permis Libre, <a href="https://www.lepermislibre.fr/permis-conduire/examen-permis/rdv-permis-comment-ca-marche" target="_blank" rel="noopener">RdvPermis : réserver l'examen du permis, mandat et délais</a></li>
+        <li id="source-9">CNIL, <a href="https://www.cnil.fr/fr/la-geolocalisation-des-vehicules-de-salaries" target="_blank" rel="noopener">La géolocalisation des véhicules des salariés</a></li>
+      </ol>
+      <p>Article préparé avec l'aide de l'intelligence artificielle à partir des sources ci-dessus, et publié sous la responsabilité de Kolya. Une erreur ? <a href="mailto:contact@kolya.fr">Écrivez-nous</a>, nous corrigeons.</p>
+    </section>
+  </article>
+</div>
+<section id="audit" class="cta">
+  <div class="wrap">
+    <div class="cta-card">
+      <div class="deco"></div>
+      <div class="inner">
+        <span class="eyebrow on-lime label">Audit gratuit · 45 minutes</span>
+        <h2>Combien de soirées <em>passées sur le planning</em> ?</h2>
+        <p class="cta-lede">En 45 minutes, on reprend avec vous une semaine réelle de planning et on repère ce qui peut se régler sans vous. Si votre logiciel actuel suffit, on vous le dit. L'audit est gratuit.</p>
+        <div class="contact-error" id="contact-error" role="alert">Une erreur est survenue. Vérifiez vos informations et réessayez.</div>
+        <div class="contact-form-wrap" id="contact-form-wrap">
+          <form class="contact-form" action="../../contact.php" method="POST">
+            <div class="row-2">
+              <div class="field"><label for="f-name">Nom</label><input id="f-name" name="name" type="text" required maxlength="100" autocomplete="name" placeholder="Camille Durand" /></div>
+              <div class="field"><label for="f-company">Entreprise <span class="opt">(optionnel)</span></label><input id="f-company" name="company" type="text" maxlength="120" autocomplete="organization" placeholder="Votre entreprise" /></div>
+            </div>
+            <div class="row-2">
+              <div class="field"><label for="f-email">Email</label><input id="f-email" name="email" type="email" required maxlength="200" autocomplete="email" placeholder="vous@votre-entreprise.fr" /></div>
+              <div class="field"><label for="f-phone">Téléphone <span class="opt">(optionnel)</span></label><input id="f-phone" name="phone" type="tel" maxlength="40" autocomplete="tel" placeholder="01 23 45 67 89" /></div>
+            </div>
+            <input type="hidden" name="sector" value="blog-auto-ecole" />
+            <div class="field"><label for="f-message">Votre situation en quelques lignes</label><textarea id="f-message" name="message" required maxlength="5000" placeholder="Votre activité, la taille de l'équipe, ce qui vous fait perdre du temps"></textarea></div>
+            <div class="field-pot" aria-hidden="true"><label for="f-website">Ne pas remplir ce champ.</label><input id="f-website" name="website" type="text" tabindex="-1" autocomplete="off" /></div>
+            <div class="submit-row">
+              <button type="submit" class="btn btn-dark"><span>Demander mon audit</span><span class="btn-icon" aria-hidden="true"><svg><use href="#arr"/></svg></span></button>
+              <p class="small">Réponse sous 24h ouvrées, sans engagement.</p>
+            </div>
+          </form>
+        </div>
+        <div class="contact-thanks" id="contact-thanks" role="status" aria-live="polite">
+          <div class="check"><svg viewBox="0 0 16 16" aria-hidden="true"><use href="#check"/></svg></div>
+          <h3>Message <em>bien reçu.</em></h3>
+          <p>On revient vers vous sous 24h ouvrées avec une proposition de créneau.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="a-lire">
+  <div class="wrap">
+    <h2>À lire <em>ensuite</em></h2>
+    <ul class="cartes">
+      <li><a class="carte" href="../../blog/estimer-volume-demenagement-devis-distance/">
+        <span class="carte-visuel"><img src="../../assets/hero-demenageur.jpg" alt="" width="1376" height="768" loading="lazy" /></span>
+        <span class="carte-texte"><span class="mono">Déménageur · 8 min</span><span class="carte-titre">Devis à distance : estimer le bon volume avant le jour J</span><span class="carte-desc">Estimer le volume d'un déménagement pour un devis à distance : questions à poser, visite en vidéo, écart à surveiller et aide réelle de l'IA au cubage.</span><time class="mono" datetime="2026-12-29">29 décembre 2026</time></span>
+      </a></li>
+      <li><a class="carte" href="../../blog/gestion-ruptures-medicaments-pharmacie-officine/">
+        <span class="carte-visuel"><img src="../../assets/hero-pharmacie.jpg" alt="" width="1376" height="768" loading="lazy" /></span>
+        <span class="carte-texte"><span class="mono">Pharmacie · 8 min</span><span class="carte-titre">Ruptures de médicaments à l'officine : libérer le téléphone</span><span class="carte-desc">Ruptures de médicaments en pharmacie d'officine : tenir une liste unique, prévenir les patients avant leur appel, et savoir ce que l'IA peut faire ou non.</span><time class="mono" datetime="2026-12-28">28 décembre 2026</time></span>
+      </a></li>
+      <li><a class="carte" href="../../blog/remplir-creneaux-creux-institut-beaute/">
+        <span class="carte-visuel"><img src="../../assets/hero-institut-beaute.jpg" alt="" width="1376" height="768" loading="lazy" /></span>
+        <span class="carte-texte"><span class="mono">Institut de beauté · 8 min</span><span class="carte-titre">Remplir les créneaux creux sans brader vos soins</span><span class="carte-desc">Agenda vide le mardi, complet le samedi : comment remplir les créneaux creux d'un institut de beauté sans brader ses soins, ni lasser ses clientes.</span><time class="mono" datetime="2026-12-28">28 décembre 2026</time></span>
+      </a></li>
+    </ul>
+    <p class="a-lire-liens"><a href="../../metiers/auto-ecole/">Ce que Kolya fait pour ce métier : auto-école</a><a href="../../blog/">Tout le blog</a></p>
+  </div>
+</section>
+</main>
+<footer class="footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand"><img src="../../assets/kolya-logo-white.png" width="800" height="339" alt="Kolya · Agence d'intégration IA" loading="lazy" /></div>
+        <p class="foot-blurb">Agence d'intégration IA pour les entreprises, à Paris et partout en France. Des solutions simples, des résultats concrets.</p>
+      </div>
+      <div class="foot-col"><h6>Agence</h6><ul><li><a href="../../">Accueil</a></li><li><a href="../../#services">Services</a></li><li><a href="../../#methode">Méthode</a></li><li><a href="../../#resultats">Résultats</a></li></ul></div>
+      <div class="foot-col"><h6>Pages clés</h6><ul><li><a href="../../agence-ia-paris/">Agence IA à Paris</a></li><li><a href="../../agence-ia-pme/">Agence IA en France</a></li><li><a href="../../metiers/">Tous les métiers</a></li><li><a href="../../blog/">Blog</a></li></ul></div>
+      <div class="foot-col"><h6>Contact</h6><ul><li><a href="../../audit-ia-gratuit/">Réserver un audit</a></li><li><a href="https://www.linkedin.com/company/kolyaparis/" target="_blank" rel="noopener">LinkedIn ↗</a></li></ul></div>
+    </div>
+    <div class="foot-word serif">Kolya<span class="dot">.</span></div>
+    <div class="foot-meta"><div>© 2026 Kolya · Des solutions simples. Des résultats concrets.</div></div>
+  </div>
+</footer>
+<script>
+(function(){const n=document.getElementById('nav');const o=()=>n.classList.toggle('scrolled',window.scrollY>16);window.addEventListener('scroll',o,{passive:true});o()})();
+(function(){const s=new URLSearchParams(location.search).get('sent');if(s===null)return;const w=document.getElementById('contact-form-wrap'),t=document.getElementById('contact-thanks'),e=document.getElementById('contact-error');if(s==='1'){w.classList.add('hide');t.classList.add('show');history.replaceState({},'',location.pathname)}else{e.classList.add('show')}setTimeout(()=>(s==='1'?t:e).scrollIntoView({behavior:'instant',block:'start'}),80)})();
+</script>
+</body>
+</html>

@@ -141,5 +141,12 @@
       "www.onisep.fr"
     ],
     "empreinte": "e89900cf1cf15c30"
+  },
+  {
+    "date": "2026-12-29",
+    "sujet": "auto-ecole|logiciel planning auto école moniteurs",
+    "statut": "publié",
+    "slug": "planning-moniteurs-auto-ecole",
+    "empreinte": "dac9101dc04972fa"
   }
 ]

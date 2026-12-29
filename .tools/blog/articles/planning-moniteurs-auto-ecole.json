@@ -1,0 +1,443 @@
+{
+  "slug": "planning-moniteurs-auto-ecole",
+  "metier": "auto-ecole",
+  "metier_label": "Auto-école",
+  "requete": "logiciel planning auto école moniteurs",
+  "titre_seo": "Logiciel de planning d'auto-école : libérer vos moniteurs",
+  "h1": "Planning des moniteurs : *ne plus le refaire chaque soir*",
+  "description": "Logiciel de planning d'auto-école, règles d'annulation, liste d'attente : comment stabiliser les journées de vos moniteurs, et ce que l'IA peut y ajouter.",
+  "chapo": "19 h 30, le dernier élève est déposé et la vraie journée de bureau commence : un désistement pour demain matin, une boîte automatique en révision, un examen à préparer. Un logiciel de planning d'auto-école range les cases des moniteurs. Il ne décide pas, à lui seul, qui reprend le créneau de 8 heures.",
+  "reponse_courte": "Pour ne plus refaire le planning chaque soir, fixez d'abord vos règles : une heure limite d'annulation, une zone de rendez-vous par demi-journée et une liste d'élèves disponibles au pied levé. Paramétrez ensuite votre logiciel avec ces règles. L'IA devient utile en dernier, pour lire les messages des élèves et proposer un remplaçant, que l'école valide.",
+  "a_retenir": [
+    "Le planning se défait surtout quand un créneau se libère et que personne ne sait qui appeler.",
+    "Une annulation tardive ne se traite pas de la même façon selon qu'elle vient de l'élève ou de l'école.",
+    "Remplir chaque trou n'est pas l'objectif : la journée du moniteur a une limite légale.",
+    "Un assistant propose un échange, une personne de l'école le confirme."
+  ],
+  "sections": [
+    {
+      "titre": "Pourquoi le planning de l'auto-école ne tient pas jusqu'au lendemain",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Un planning d'auto-école croise quatre contraintes à la fois : l'élève, le moniteur, la voiture et le lieu de rendez-vous. Un seul changement en déplace souvent trois autres. L'élève du lycée ne peut qu'après 17 heures, la boîte automatique est déjà prise, et le moniteur qui le suit finit à l'autre bout de la ville.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Les élèves le vivent aussi de leur côté. L'Institut national de la consommation cite, parmi les difficultés rencontrées avec une école, les annulations fréquentes de leçons et la difficulté à trouver des créneaux disponibles [1]. Un planning instable coûte donc deux fois : à votre soirée, puis à votre réputation.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Pendant une semaine, notez chaque modification et sa cause. Les plus fréquentes méritent chacune une réponse différente.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "tableau",
+          "texte": "",
+          "elements": [],
+          "entetes": [
+            "Ce qui casse le planning",
+            "Ce que l'on fait souvent le soir",
+            "Règle à poser une fois pour toutes"
+          ],
+          "lignes": [
+            [
+              "Un élève se décommande la veille",
+              "Appeler dix élèves au hasard",
+              "Une liste d'attente avec leurs disponibilités réelles"
+            ],
+            [
+              "Une date d'examen tombe",
+              "Déplacer les leçons des autres",
+              "Des créneaux réservés chaque semaine aux élèves proches de l'examen"
+            ],
+            [
+              "Un moniteur est absent",
+              "Tout annuler, puis tout replacer",
+              "Un ordre de priorité : examens proches, puis élèves déjà reportés"
+            ],
+            [
+              "Deux rendez-vous trop éloignés",
+              "Commencer la leçon en retard",
+              "Une zone par demi-journée et par moniteur"
+            ],
+            [
+              "Voiture en panne ou en révision",
+              "Échanger les véhicules de mémoire",
+              "La voiture est réservée comme le moniteur, dans le même outil"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Annulations : appliquer la même règle à tout le monde",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "La règle existe déjà dans votre contrat. Selon l'Institut national de la consommation, une leçon que l'élève n'a pas décommandée au moins 48 heures à l'avance n'est pas remboursée. À l'inverse, si c'est l'école qui annule moins de 48 heures avant, la leçon doit être reportée et remboursée [1]. Les Codes Rousseau réservent le cas de force majeure et parlent, eux, de 48 heures ouvrées [2]. Relisez donc la formulation exacte de votre contrat avant de facturer une absence.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Reste à la faire vivre. Un message envoyé trois jours avant la leçon laisse en général le temps à l'élève de se décommander sans frais, et à vous de replacer quelqu'un. Si votre contrat compte en heures ouvrées, avancez-le encore pour les leçons du début de semaine. Un rappel la veille au soir évite un oubli, mais il ne vous laisse plus le temps de remplir le créneau. Si vous n'envoyez aujourd'hui que le rappel de la veille, ajoutez d'abord celui des trois jours.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Le rappel par SMS a été étudié à l'hôpital et au cabinet, pas en auto-école. Dans la revue Cochrane, il améliorait la présence aux rendez-vous médicaux par rapport à l'absence de rappel, avec un effet proche de celui d'un appel téléphonique [3]. C'est un indice encourageant, à vérifier chez vous en comptant les lapins avant et après.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Remplir un trou sans épuiser le moniteur",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Quand un créneau se libère, la tentation est d'y glisser un élève de plus, en début ou en fin de journée. Or la durée de travail effectif d'un salarié ne doit pas, en règle générale, dépasser 10 heures par jour [4], et il lui faut au moins 11 heures de repos consécutives entre deux journées [5]. Entre un dernier élève tard le soir et un premier très tôt le lendemain, la marge est mince.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Le temps de travail est celui pendant lequel le salarié est à la disposition de l'employeur [4]. Un planning qui n'affiche que les leçons donne donc une image trop légère de la journée : l'accueil d'un élève au bureau, le plein ou le trajet entre deux points de rendez-vous n'y figurent pas. Faites-les apparaître, et demandez à votre comptable ou à votre conseil social comment les décompter.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "La pause compte aussi. Pour la convention des services de l'automobile, dont le champ inclut la formation des conducteurs, l'éditeur de paie PayFit indique au moins 30 minutes dès 6 heures de travail consécutives [6]. Bloquez-la dans l'outil comme une vraie leçon, sinon c'est elle qui saute à la première urgence.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "exemple",
+          "texte": "Une école avec 3 moniteurs, 2 désistements tardifs par moniteur et par semaine, et 47 semaines d'activité.",
+          "elements": [
+            "3 moniteurs × 2 désistements = 6 heures de conduite libérées par semaine.",
+            "Si la liste d'attente permet d'en replacer 4, il reste 2 heures vides par semaine.",
+            "4 heures × 47 semaines = 188 heures de conduite données au lieu d'être perdues sur l'année.",
+            "Remplacez ces nombres par ceux de votre propre relevé."
+          ],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Choisir un logiciel de planning d'auto-école pour ses moniteurs",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Si votre école utilise déjà un logiciel de gestion, commencez par lui : la réservation en ligne, les rappels ou la liste d'attente y sont parfois disponibles sans avoir été activés. Changer d'outil en pleine saison d'été est rarement une bonne idée. Avant de signer ailleurs, posez ces questions pendant la démonstration, avec une de vos semaines réelles.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "liste",
+          "texte": "",
+          "elements": [
+            "Peut-on lier un moniteur, une voiture et un type de boîte sur le même créneau ?",
+            "L'élève voit-il seulement les créneaux qui correspondent à sa formation et à son secteur ?",
+            "Peut-on interdire à l'outil de dépasser une amplitude de journée ou de supprimer une pause ?",
+            "Le moniteur reçoit-il le changement sur son téléphone, avec un moyen de le refuser ?",
+            "Vos données d'élèves et de leçons sont-elles exportables si vous partez ?"
+          ],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Méfiez-vous de la réservation totalement libre. Un élève qui prend ses leçons à trois semaines d'écart, avec un moniteur différent à chaque fois, remplit les cases mais progresse mal. Gardez un moniteur référent et un rythme conseillé. La formation au permis B dure au minimum 20 heures, ou 13 heures en boîte automatique [7] : l'ordre et la régularité de ces heures restent un choix d'enseignant.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Ce que l'IA ajoute, et ce qu'elle ne doit pas décider",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Le logiciel gère des cases. L'IA sait lire des phrases : « Bonjour, je peux pas demain mais jeudi après les cours c'est bon ». Elle peut en tirer une demande de report, chercher un élève de la liste d'attente qui habite la même zone, puis préparer les deux messages. Vous n'avez plus qu'à valider, au lieu de chercher vous-même.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "tableau",
+          "texte": "",
+          "elements": [],
+          "entetes": [
+            "Situation",
+            "L'IA prépare",
+            "L'école décide"
+          ],
+          "lignes": [
+            [
+              "Désistement par SMS ou message vocal",
+              "Elle propose deux ou trois remplaçants compatibles",
+              "Qui prend la place"
+            ],
+            [
+              "Élève qui demande « une heure cette semaine »",
+              "Elle liste les créneaux libres avec son référent",
+              "Le rythme de formation"
+            ],
+            [
+              "Moniteur malade à 7 heures",
+              "Elle rédige les messages aux élèves concernés",
+              "Les leçons à sauver en priorité"
+            ],
+            [
+              "Élève qui conteste une leçon facturée",
+              "Elle retrouve l'heure du message d'annulation",
+              "Le geste commercial ou l'application du contrat"
+            ],
+            [
+              "Élève qui veut avancer son examen",
+              "Rien, elle transmet",
+              "L'enseignant, d'après le niveau"
+            ]
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Le dernier cas mérite une vraie prudence. Le Permis Libre, une école en ligne, signale un délai de 30 jours lorsqu'une place est annulée moins de 7 jours avant l'épreuve [8]. Un échange automatique mal compris peut donc coûter cher à un candidat. Tenez les examens hors de portée de l'outil.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Même retenue avec la localisation des voitures, tentante pour calculer les trajets. La CNIL ne permet pas de s'en servir pour contrôler un employé en permanence, ni pour collecter sa position en dehors du temps de travail, et demande que les salariés soient informés du dispositif [9]. Les adresses de rendez-vous suffisent en général à bâtir des zones.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Les élèves, dont certains sont mineurs, appellent la même prudence. Ne transmettez à l'outil que le nécessaire : disponibilités, secteur, type de boîte. Écartez les motifs d'absence, surtout médicaux, prévenez les élèves de cet usage et demandez où vont leurs messages. Nos [trois règles sur le RGPD et l'IA](/blog/rgpd-ia-pme/) aident à poser les bonnes questions.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Enfin, une école d'un ou deux moniteurs, avec des élèves réguliers, n'a sans doute pas besoin d'IA. Un agenda partagé, un rappel à trois jours et une liste d'attente tenue à jour règlent souvent l'essentiel.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Reprendre la main en quatre semaines",
+      "blocs": [
+        {
+          "type": "etapes",
+          "texte": "",
+          "elements": [
+            "**Semaine 1 : relevez les causes.** Notez chaque changement, son motif et l'heure à laquelle vous l'avez appris.",
+            "**Semaine 1 encore : relisez le contrat.** Vérifiez le délai d'annulation et affichez-le au bureau comme dans vos messages.",
+            "**Semaine 2 : constituez la liste d'attente.** Demandez à chaque élève s'il accepte d'être prévenu la veille, quels jours et à quel endroit.",
+            "**Semaine 3 : découpez par zones.** Un secteur le matin, un autre l'après-midi, avec la pause bloquée.",
+            "**Semaine 4 : avancez le rappel à trois jours**, ou davantage si votre délai est en heures ouvrées. Fixez aussi une heure le soir après laquelle le planning du lendemain ne bouge plus, sauf urgence.",
+            "**Ensuite seulement, automatisez.** Si les échanges de messages occupent encore vos soirées, faites tester un assistant sur un seul moniteur."
+          ],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Pour aller plus loin, voyez [ce que nous proposons aux auto-écoles](/metiers/auto-ecole/), ou estimez le temps passé avec le [calculateur](/calculateur-roi-ia/).",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Quel est le délai pour annuler une leçon de conduite ?",
+      "reponse": "Le repère courant est de 48 heures à l'avance : passé ce délai, la leçon non décommandée par l'élève n'est pas remboursée [1]. Le contrat signé fait foi, notamment pour savoir s'il s'agit d'heures ouvrées et comment la force majeure est traitée [2]."
+    },
+    {
+      "question": "L'auto-école peut-elle annuler une leçon au dernier moment ?",
+      "reponse": "Cela arrive, par exemple quand un moniteur est malade. Selon l'Institut national de la consommation, une leçon annulée par l'école moins de 48 heures avant doit être reportée et remboursée [1]. Replacez ces élèves en priorité, juste après ceux dont l'examen approche."
+    },
+    {
+      "question": "Combien d'heures par jour un moniteur peut-il travailler ?",
+      "reponse": "En règle générale, la durée de travail effectif d'un salarié ne doit pas dépasser 10 heures par jour [4], avec au moins 11 heures de repos consécutives entre deux journées [5]. Tout ce qui est fait à la disposition de l'employeur compte, pas seulement les leçons."
+    },
+    {
+      "question": "Faut-il laisser les élèves réserver seuls leurs leçons ?",
+      "reponse": "Oui, si vous cadrez : créneaux de leur moniteur référent, zone de rendez-vous, délai d'annulation visible. Gardez la main sur les leçons proches de l'examen et sur le rythme des débutants."
+    }
+  ],
+  "cta_titre": "Combien de soirées *passées sur le planning* ?",
+  "cta_texte": "En 45 minutes, on reprend avec vous une semaine réelle de planning et on repère ce qui peut se régler sans vous. Si votre logiciel actuel suffit, on vous le dit. L'audit est gratuit.",
+  "sources": [
+    {
+      "url": "https://www.inc-conso.fr/content/auto-ecole-reponses-aux-20-questions-les-plus-frequentes",
+      "titre": "Auto-école : réponses aux 20 questions les plus fréquentes",
+      "editeur": "Institut national de la consommation",
+      "extraits": [
+        {
+          "affirmation": "Leçon non décommandée par l'élève.",
+          "citation": "toute leçon non décommandée par l’élève au moins 48 heures à l’avance n’est pas remboursée"
+        },
+        {
+          "affirmation": "Leçon annulée par l'école.",
+          "citation": "celle-ci doit être reportée et remboursée"
+        },
+        {
+          "affirmation": "Délai pour l'école.",
+          "citation": "annule une leçon moins de 48 heures à l’avance"
+        },
+        {
+          "affirmation": "Annulations fréquentes parmi les difficultés.",
+          "citation": "annulations fréquentes par l’auto-école des leçons de conduite"
+        },
+        {
+          "affirmation": "Manque de créneaux parmi les difficultés.",
+          "citation": "difficulté à trouver des créneaux disponibles"
+        }
+      ]
+    },
+    {
+      "url": "https://public.codesrousseau.fr/conseils-pratiques/587-le-contrat-type-auto-ecole-passe-au-crible.html",
+      "titre": "Le contrat type de formation auto-école",
+      "editeur": "Codes Rousseau",
+      "extraits": [
+        {
+          "affirmation": "Heures ouvrées et force majeure.",
+          "citation": "sauf cas de force majeure, toute leçon non décommandée au moins 48 heures ouvrées à l’avance sera due"
+        }
+      ]
+    },
+    {
+      "url": "https://www.cochrane.org/fr/CD007458/rappels-envoyes-sur-le-telephone-portable-pour-se-presenter-aux-rendez-vous-de-soins-medicaux",
+      "titre": "Rappels envoyés sur le téléphone portable pour se présenter aux rendez-vous de soins médicaux",
+      "editeur": "Cochrane",
+      "extraits": [
+        {
+          "affirmation": "Effet des SMS par rapport à l'absence de rappel.",
+          "citation": "amélioraient la fréquence de présentation aux rendez-vous de soins médicaux en comparaison avec l'absence de rappels"
+        },
+        {
+          "affirmation": "Effet comparable à celui d'un appel.",
+          "citation": "avaient un impact similaire sur la présentation aux rendez-vous de soins médicaux"
+        }
+      ]
+    },
+    {
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1911",
+      "titre": "Durée du travail d'un salarié du secteur privé à temps plein âgé d’au moins 18 ans",
+      "editeur": "Service-Public",
+      "extraits": [
+        {
+          "affirmation": "Durée maximale par jour.",
+          "citation": "ne doit pas dépasser la durée maximale de 10 heures par jour"
+        },
+        {
+          "affirmation": "Définition du temps de travail effectif.",
+          "citation": "à la disposition de l'employeur"
+        }
+      ]
+    },
+    {
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F990",
+      "titre": "Repos quotidien du salarié",
+      "editeur": "Service-Public",
+      "extraits": [
+        {
+          "affirmation": "Repos entre deux journées.",
+          "citation": "repos quotidien d'au moins 11 heures consécutives entre 2 journées de travail"
+        }
+      ]
+    },
+    {
+      "url": "https://payfit.com/fr/ccn/automobile/duree-du-travail/",
+      "titre": "Durée du travail dans la CCN automobile : guide complet",
+      "editeur": "PayFit",
+      "extraits": [
+        {
+          "affirmation": "Pause prévue.",
+          "citation": "au moins 30 minutes dès 6 heures de travail consécutives"
+        },
+        {
+          "affirmation": "Champ de la convention.",
+          "citation": "Formation des conducteurs"
+        }
+      ]
+    },
+    {
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2824",
+      "titre": "Permis B : voiture ou camionnette",
+      "editeur": "Service-Public",
+      "extraits": [
+        {
+          "affirmation": "Durée minimale de formation.",
+          "citation": "La durée de la formation est de 20 heures au minimum"
+        },
+        {
+          "affirmation": "Durée minimale en boîte automatique.",
+          "citation": "La durée de la formation est de 13 heures au minimum"
+        }
+      ]
+    },
+    {
+      "url": "https://www.lepermislibre.fr/permis-conduire/examen-permis/rdv-permis-comment-ca-marche",
+      "titre": "RdvPermis : réserver l'examen du permis, mandat et délais",
+      "editeur": "Le Permis Libre",
+      "extraits": [
+        {
+          "affirmation": "Délai après une annulation tardive.",
+          "citation": "30 jours de délai pour une annulation moins de 7 jours avant l'épreuve"
+        }
+      ]
+    },
+    {
+      "url": "https://www.cnil.fr/fr/la-geolocalisation-des-vehicules-de-salaries",
+      "titre": "La géolocalisation des véhicules des salariés",
+      "editeur": "CNIL",
+      "extraits": [
+        {
+          "affirmation": "Pas de contrôle permanent.",
+          "citation": "pour contrôler un employé en permanence"
+        },
+        {
+          "affirmation": "Pas de collecte hors temps de travail.",
+          "citation": "la localisation en dehors du temps de travail"
+        },
+        {
+          "affirmation": "Information des salariés.",
+          "citation": "Les employés doivent être informés"
+        }
+      ]
+    }
+  ],
+  "publie_le": "2026-12-29"
+}
