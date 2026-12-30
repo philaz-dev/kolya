@@ -1,0 +1,423 @@
+{
+  "slug": "reduire-resiliations-salle-de-sport",
+  "metier": "salles-de-sport",
+  "metier_label": "Salle de sport",
+  "requete": "réduire les résiliations salle de sport",
+  "titre_seo": "Réduire les résiliations en salle de sport : agir à temps",
+  "h1": "Résiliations : *repérer l'abonné avant qu'il décroche*",
+  "description": "Réduire les résiliations en salle de sport : quels signes surveiller au portique, quand appeler un abonné absent, quoi lui dire et ce que l'IA peut préparer.",
+  "chapo": "Le courriel de résiliation arrive un mardi, poli et définitif. En ouvrant la fiche, vous voyez que cet abonné n'a pas badgé depuis sept semaines. Personne ne l'avait remarqué, et le coach qui le suivait pensait qu'il venait le matin. Réduire les résiliations d'une salle de sport commence bien avant ce message.",
+  "reponse_courte": "Surveillez les passages, pas les résiliations. Un abonné qui venait régulièrement et ne badge plus est le premier signe utile. Concentrez vos efforts sur les nouveaux, pendant leurs premières semaines, puis appelez vite ceux qui s'arrêtent, avec une vraie proposition de reprise. L'IA peut dresser la liste et préparer les messages, un coach doit mener l'échange.",
+  "a_retenir": [
+    "L'arrêt des visites peut précéder la résiliation de plusieurs semaines : votre portique le montre déjà.",
+    "L'habitude se joue dans les premières semaines : soignez l'accueil avant de penser à l'offre de dernière minute.",
+    "Une rupture par rapport au rythme habituel de l'abonné en dit plus qu'un seuil identique pour tous.",
+    "Compliquer la sortie n'est pas de la fidélisation : la loi encadre la reconduction et la résiliation."
+  ],
+  "sections": [
+    {
+      "titre": "La résiliation arrive tard, l'absence arrive tôt",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Un départ peut se jouer en deux temps. L'abonné cesse d'abord de venir, sans l'avoir vraiment décidé : une angine, un dossier au travail, trois séances sautées. Il résilie plus tard, le jour où le prélèvement lui saute aux yeux. Entre les deux, il reste une fenêtre pour agir.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Une étude menée sur la plus grande chaîne de salles de Turquie a suivi des séries de semaines consécutives avec au moins une visite. À six semaines, environ 50 % des membres avaient déjà rompu leur série [1]. À dix-sept semaines, c'était le cas de 80 % d'entre eux [1].",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Ces taux ne sont pas les vôtres : autre pays, autres contrats, et une série rompue n'est pas une résiliation. Ils rappellent surtout que l'irrégularité est la norme, et qu'elle s'installe tôt. L'idée se vérifie facilement chez vous : pour vos vingt derniers départs, comparez la date du dernier passage et celle de la résiliation. L'écart vous dira de combien de temps vous disposiez.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Quels signaux surveiller pour réduire les résiliations en salle de sport",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Le signal le plus simple est la semaine sans passage. Votre historique de badge la contient déjà : il suffit de compter, pour chaque abonné, le nombre de semaines d'affilée où il est venu, puis de repérer celles où la série s'arrête.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Un seuil unique donne pourtant de fausses alertes. L'infirmière qui vient deux fois par mois depuis trois ans va bien. Celui qui venait quatre soirs par semaine et n'en fait plus qu'un ne va pas bien, alors qu'il reste plus assidu qu'elle. Comparez chaque abonné à lui-même.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "tableau",
+          "texte": "",
+          "elements": [],
+          "entetes": [
+            "Ce que montre le badge",
+            "Ce que cela peut vouloir dire",
+            "Premier geste"
+          ],
+          "lignes": [
+            [
+              "Nouvel inscrit, aucune visite depuis dix jours",
+              "Il n'a pas osé revenir seul sur le plateau",
+              "Un appel du coach pour fixer une séance à deux"
+            ],
+            [
+              "Habitué des cours du jeudi, absent trois jeudis",
+              "Le cours, l'horaire ou le professeur a changé",
+              "Lui demander si un autre créneau conviendrait"
+            ],
+            [
+              "Quatre visites par semaine devenues une",
+              "Blessure, lassitude ou programme terminé",
+              "Proposer un bilan et un nouveau programme"
+            ],
+            [
+              "Passages de dix minutes à l'heure de pointe",
+              "Les appareils sont pris, il repart",
+              "Lui indiquer les heures calmes, regarder l'affluence"
+            ],
+            [
+              "Ancien régulier, rien depuis un mois",
+              "L'habitude est rompue",
+              "Un appel personnel, sans promotion"
+            ]
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "L'avant-dernière ligne rappelle une limite : parfois l'abonné n'a pas décroché, c'est la salle qui l'a découragé. Aucun message ne compensera un rack en panne depuis novembre ou des vestiaires sales. Si plusieurs absents citent la même cause, réparez avant de relancer.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Les six premières semaines se gagnent sur le plateau",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "La même étude a cherché ce qui distingue, au départ, les membres qui gardent l'habitude des autres. Ses auteurs situent un point critique à six semaines, et observent que la différence la plus nette apparaît à partir de neuf visites sur cette période [1]. Cela représente une à deux séances par semaine, un objectif lisible pour un débutant.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "C'est une observation statistique, pas une recette : pousser quelqu'un à neuf visites ne garantit pas qu'il restera. Elle donne en revanche un repère à l'équipe. À la troisième semaine, un coach peut regarder la liste des nouveaux et voir lesquels en sont à deux passages.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "etapes",
+          "texte": "",
+          "elements": [
+            "**Le jour de l'inscription :** fixez la deuxième visite avant que la personne ne parte, avec un prénom de coach et une heure.",
+            "**Première semaine :** montrez trois exercices et les réglages de trois machines, pas tout le plateau.",
+            "**Troisième semaine :** le coach contacte ceux qui sont passés moins de trois fois et propose un créneau calme.",
+            "**Sixième semaine :** faites un court point sur l'objectif, puis changez une partie du programme.",
+            "**Troisième mois :** demandez ce qui manque pour continuer, et notez la réponse, sans aucun détail de santé."
+          ],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Ce suivi demande du temps de coach. S'il manque, réservez-le aux nouveaux inscrits de janvier et de septembre plutôt que de survoler tout le fichier. Et restez prudent sur l'effort : une personne qui signale une douleur ou un problème de santé doit être orientée vers son médecin, pas encouragée à revenir plus vite.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Que dire à un abonné qui ne vient plus",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Évitez les relances qui ne parlent que de la salle : nouveau cours, offre de parrainage, « vous nous manquez ». Préférez une question courte, sans reproche, signée par quelqu'un que l'abonné connaît : « Bonjour Karim, je ne vous ai pas croisé depuis le stage de dos. Tout va bien ? Si vous voulez reprendre en douceur, je suis là mardi à 18 h. »",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Préparez ensuite des réponses honnêtes. Blessé, il a besoin d'une pause. Débordé, d'un programme de trente minutes. Déménagé, d'une sortie simple. L'Institut national de la consommation rappelle que lorsqu'un abonnement est suspendu, son terme est prolongé d'autant [2] : une suspension bien expliquée peut donc convenir aux deux parties. Vérifiez ce que prévoit votre contrat, puisque c'est lui qui précise les conditions et les motifs de résiliation [2].",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Autre objection, souvent entendue au comptoir : « si on réveille les absents, ils vont résilier ». Certains, oui. Mieux vaut l'accepter que compter sur leur oubli. Commencez par les absents récents, pour lesquels une reprise reste plausible, et soyez transparent avec les plus anciens.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "exemple",
+          "texte": "Une salle de 600 abonnés à 35 € par mois, où l'on repère 20 nouveaux absents chaque mois.",
+          "elements": [
+            "20 absents × 10 minutes d'appel et de note = 200 minutes, soit 3 h 20 par mois.",
+            "Si 3 abonnés reprennent et restent six mois de plus : 3 × 6 × 35 € = 630 €.",
+            "Hypothèses à remplacer par vos chiffres. Comptez surtout combien rebadgent dans les trente jours."
+          ],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Ce que la loi impose au moment du départ",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Retenir un abonné en rendant la sortie pénible est une mauvaise idée, commercialement et juridiquement. La résiliation en ligne concerne les abonnements à reconduction tacite et à durée indéterminée, et l'Institut national de la consommation cite les salles de sport en exemple [3]. Elle vaut même pour un contrat signé sur papier, dès lors que vous proposez l'inscription en ligne au moment où l'abonné veut partir [3]. Vous devez confirmer la réception de la demande et indiquer la date à laquelle elle prend effet [3].",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Si vos contrats se reconduisent tacitement, l'abonné doit être informé par écrit chaque année de son droit de refuser, au plus tôt 3 mois et au plus tard 1 mois avant la date limite. Sans cette information, il peut résilier immédiatement et gratuitement [4]. Consacrez un message à cette seule information, avec la date limite bien visible. La proposition de bilan avec un coach partira dans un autre envoi.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Pour les relances, distinguez l'appel du coach et la promotion. Envoyer une offre commerciale par SMS ou par courriel suppose en principe un consentement préalable. Une exception existe pour une personne déjà cliente, si l'offre porte sur des services similaires de la même entreprise, et elle doit pouvoir s'y opposer simplement et gratuitement [5].",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Ce que l'IA peut préparer, et ce qu'elle doit ignorer",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Commencez sans elle. Vérifiez si votre logiciel de gestion sait sortir la liste des abonnés sans passage depuis un certain nombre de jours. Si personne n'appelle les noms de cette liste, un outil plus fin ne changera rien.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "L'IA devient utile quand la liste est trop longue ou trop brute. Elle peut comparer chaque abonné à son propre rythme, rapprocher l'absence d'un changement de planning, et résumer les dernières notes du coach avant l'appel. Elle peut aussi classer les motifs de départ écrits en texte libre, une fois retirée toute mention de santé, pour montrer que « trop de monde à 18 h » revient plus souvent que le prix.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "liste",
+          "texte": "",
+          "elements": [
+            "**À lui confier :** les dates de passage, le type d'abonnement, les cours réservés, les brouillons de message.",
+            "**À garder pour l'équipe :** l'appel, le geste commercial, toute discussion sur une blessure.",
+            "**À lui interdire :** deviner un état de santé, ou envoyer seule une relance à quelqu'un qui a demandé à partir."
+          ],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Le motif d'absence est la donnée la plus délicate. La CNIL rappelle que les données de santé des sportifs sont des données sensibles, à ne collecter que si elles sont strictement nécessaires [6]. Dans la fiche, écrivez « pause jusqu'en mars », pas « hernie discale », et relisez les notes anciennes avant de les confier à un outil. Informez aussi les abonnés que leurs passages servent à ce suivi. Notre article sur [le RGPD et l'IA](/blog/rgpd-ia-pme/) détaille les réflexes de base.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Une petite salle où le gérant connaît chaque visage n'a sans doute pas besoin d'automatiser. À partir de plusieurs centaines d'abonnés, ou d'horaires sans personnel, l'œil ne suffit plus. Vous pouvez alors regarder [ce que nous proposons aux salles de sport](/metiers/salles-de-sport/), ou lire comment [réduire les absences aux rendez-vous](/blog/patient-absent-rendez-vous-kine/) chez les kinésithérapeutes, un problème voisin.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "À partir de combien de jours d'absence faut-il relancer un abonné ?",
+      "reponse": "Comparez avec son rythme. Pour un nouvel inscrit, dix jours sans visite justifient déjà un appel. Pour un habitué, réagissez quand il manque deux ou trois séances de suite. Au bout d'un mois sans passage, un appel personnel vaut mieux qu'un message groupé."
+    },
+    {
+      "question": "Faut-il proposer une remise à un abonné qui veut résilier ?",
+      "reponse": "Pas en premier. Demandez d'abord la raison : une remise ne règle ni une blessure, ni un horaire, ni un déménagement. Une pause ou une formule plus légère répond mieux à ces cas, si votre contrat le permet."
+    },
+    {
+      "question": "Un abonné peut-il résilier sa salle de sport en ligne ?",
+      "reponse": "Oui pour un abonnement à reconduction tacite ou à durée indéterminée, si la salle propose l'inscription en ligne au moment de la demande, même quand le contrat a été signé sur papier [3]. Un préavis ou une indemnité prévus au contrat peuvent rester dus [3]. La salle doit confirmer la demande et sa date d'effet."
+    },
+    {
+      "question": "Quel indicateur suivre chaque mois ?",
+      "reponse": "Prenez les inscrits d'un même mois et regardez combien viennent encore après six semaines, puis après trois mois. Ce suivi par vague d'inscription montre si votre accueil s'améliore, ce que le nombre total d'abonnés peut masquer."
+    }
+  ],
+  "cta_titre": "Qui n'a pas badgé *depuis trois semaines* ?",
+  "cta_texte": "En 45 minutes, on regarde avec vous ce que votre logiciel sait déjà des absences et ce que l'équipe peut en faire. Si une simple liste hebdomadaire suffit, on vous le dit. L'audit est gratuit.",
+  "sources": [
+    {
+      "url": "https://arxiv.org/html/2501.01779v2",
+      "titre": "From Occasional to Steady: Habit Formation Insights From a Comprehensive Fitness Study",
+      "editeur": "arXiv",
+      "extraits": [
+        {
+          "affirmation": "Nombre de visites observé.",
+          "citation": "a member typically needed to make at least nine visits"
+        },
+        {
+          "affirmation": "Séries rompues à six semaines.",
+          "citation": "approximately 50% of members did not maintain their attendance streak at the 6-week point"
+        },
+        {
+          "affirmation": "Séries rompues à dix-sept semaines.",
+          "citation": "At the 17-week point, 80% of the member population failed to maintain their streak"
+        },
+        {
+          "affirmation": "Définition d'une série.",
+          "citation": "the number of consecutive weeks in which a member attended the gym at least once"
+        },
+        {
+          "affirmation": "Ce que mesure le seuil de neuf visites.",
+          "citation": "maximized the difference between those who maintained their gym habits and those who did not"
+        },
+        {
+          "affirmation": "Chaîne étudiée.",
+          "citation": "the biggest gym chain in Türkiye"
+        },
+        {
+          "affirmation": "Point critique à six semaines.",
+          "citation": "This 6-week milestone emerged as a critical point in the habit formation process"
+        }
+      ]
+    },
+    {
+      "url": "https://www.inc-conso.fr/node/10890",
+      "titre": "Les salles de sport et centres de remise en forme : que faire en cas de litiges ?",
+      "editeur": "Institut national de la consommation",
+      "extraits": [
+        {
+          "affirmation": "Suspension et terme du contrat.",
+          "citation": "Lorsqu’il y a suspension du contrat d’abonnement, le terme du contrat est prolongé"
+        },
+        {
+          "affirmation": "Durée de la prolongation.",
+          "citation": "pour une période égale à la durée de la suspension"
+        },
+        {
+          "affirmation": "Rôle du contrat.",
+          "citation": "Les conditions et les motifs de résiliation sont précisés dans le contrat"
+        }
+      ]
+    },
+    {
+      "url": "https://www.inc-conso.fr/content/vous-pouvez-resilier-votre-contrat-dabonnement-en-quelques-clics",
+      "titre": "Vous pouvez résilier votre contrat d'abonnement en quelques clics",
+      "editeur": "Institut national de la consommation",
+      "extraits": [
+        {
+          "affirmation": "Contrats concernés.",
+          "citation": "les contrats d'abonnement à reconduction tacite, à durée indéterminée"
+        },
+        {
+          "affirmation": "Salles de sport citées.",
+          "citation": "à durée indéterminée : salle de sport"
+        },
+        {
+          "affirmation": "Contrat papier et souscription en ligne.",
+          "citation": "que le professionnel propose la conclusion du contrat par voie électronique au moment où vous souhaitez le résilier"
+        },
+        {
+          "affirmation": "Confirmation par le professionnel.",
+          "citation": "Le professionnel doit vous confirmer la bonne réception de la notification"
+        },
+        {
+          "affirmation": "Date d'effet.",
+          "citation": "vous informer de la date à laquelle elle sera effective"
+        },
+        {
+          "affirmation": "Préavis ou indemnité.",
+          "citation": "cela sera également dû en cas de résiliation en ligne"
+        }
+      ]
+    },
+    {
+      "url": "https://www.justice.fr/fiche/on-resilier-contrat-prestation-services-tacite-reconduction",
+      "titre": "Peut-on résilier un contrat de prestation de services à tacite reconduction ?",
+      "editeur": "Justice.fr",
+      "extraits": [
+        {
+          "affirmation": "Information annuelle écrite.",
+          "citation": "Chaque année, le prestataire doit vous informer par écrit"
+        },
+        {
+          "affirmation": "Objet de l'information.",
+          "citation": "de votre droit à demander la non-reconduction du contrat"
+        },
+        {
+          "affirmation": "Fenêtre d'envoi.",
+          "citation": "au plus tôt 3 mois et au plus tard 1 mois"
+        },
+        {
+          "affirmation": "Conséquence d'un oubli.",
+          "citation": "vous pouvez résilier le contrat immédiatement et gratuitement"
+        }
+      ]
+    },
+    {
+      "url": "https://www.cnil.fr/fr/la-prospection-commerciale-par-courrier-electronique-sms-mms-et-automate-dappel",
+      "titre": "La prospection commerciale par courrier électronique, SMS-MMS et automate d’appel",
+      "editeur": "CNIL",
+      "extraits": [
+        {
+          "affirmation": "Consentement préalable.",
+          "citation": "aient donné leur consentement avant d’être démarchées"
+        },
+        {
+          "affirmation": "Personne déjà cliente.",
+          "citation": "Si la personne prospectée est déjà cliente de l’entreprise"
+        },
+        {
+          "affirmation": "Services similaires.",
+          "citation": "produits ou services similaires fournis par la même entreprise"
+        },
+        {
+          "affirmation": "Opposition.",
+          "citation": "de manière simple et gratuite"
+        }
+      ]
+    },
+    {
+      "url": "https://cnil.fr/fr/sportifs-quels-cas-et-conditions-collecte-des-donnees-de-sante",
+      "titre": "Dans quels cas et à quelles conditions des données de santé peuvent-elles être collectées sur les sportifs ?",
+      "editeur": "CNIL",
+      "extraits": [
+        {
+          "affirmation": "Données sensibles.",
+          "citation": "Les données concernant la santé sont des données sensibles"
+        },
+        {
+          "affirmation": "Minimisation.",
+          "citation": "que si elles sont strictement nécessaires"
+        }
+      ]
+    }
+  ],
+  "publie_le": "2026-12-30"
+}

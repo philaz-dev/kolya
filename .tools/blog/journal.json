@@ -169,5 +169,19 @@
       "www.abcclim.net"
     ],
     "empreinte": "7972d8fa08c12329"
+  },
+  {
+    "date": "2026-12-30",
+    "sujet": "salles-de-sport|réduire les résiliations salle de sport",
+    "statut": "publié",
+    "slug": "reduire-resiliations-salle-de-sport",
+    "empreinte": "728ae6d4f224c36f"
+  },
+  {
+    "date": "2026-12-30",
+    "sujet": "climatisation|suivi contrat entretien climatisation obligation",
+    "statut": "publié",
+    "slug": "suivi-contrats-entretien-climatisation",
+    "empreinte": "b52c2b48e2541623"
   }
 ]

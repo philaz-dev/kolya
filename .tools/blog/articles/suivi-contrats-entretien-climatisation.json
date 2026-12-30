@@ -1,0 +1,481 @@
+{
+  "slug": "suivi-contrats-entretien-climatisation",
+  "metier": "climatisation",
+  "metier_label": "Climatisation et froid",
+  "requete": "suivi contrat entretien climatisation obligation",
+  "titre_seo": "Suivi des contrats d'entretien climatisation : obligations",
+  "h1": "Contrats d'entretien : *ne plus rater une échéance*",
+  "description": "Entretien tous les deux ans, contrôle d'étanchéité, attestation, reconduction : organiser le suivi de vos contrats de climatisation sans rien oublier.",
+  "chapo": "Le tableur des contrats a commencé avec une colonne « prochaine visite ». Il en compte maintenant vingt, deux personnes le remplissent, et personne ne sait si la cellule orange veut dire « planifié » ou « à rappeler ». Le suivi d'un contrat d'entretien de climatisation mélange en réalité plusieurs obligations, qui n'ont ni le même rythme ni le même déclencheur.",
+  "reponse_courte": "Suivez chaque machine, pas seulement chaque client. Pour chacune, notez la puissance, le fluide, la charge et la date du dernier passage : ces données déterminent l'entretien périodique et le contrôle d'étanchéité. Ajoutez une troisième date, celle de la reconduction du contrat. Un tableur bien construit suffit au départ. L'IA sert ensuite à relire les fiches et à préparer les relances.",
+  "a_retenir": [
+    "L'entretien périodique dépend de la puissance, le contrôle d'étanchéité dépend du fluide et de sa charge.",
+    "Une ligne par machine évite la plupart des oublis, une ligne par client les fabrique.",
+    "Le travail n'est pas fini au départ du technicien : l'attestation et la fiche d'intervention doivent suivre.",
+    "L'IA peut relire une plaque ou une fiche, mais une personne qualifiée valide la donnée et l'échéance."
+  ],
+  "sections": [
+    {
+      "titre": "Pourquoi le tableur des contrats finit par mentir",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Un contrat signé pour un restaurant couvre rarement une seule machine. Il y a la cassette de la salle, le split du bureau, la chambre froide et, depuis l'été dernier, un groupe remplacé en urgence. Dans le tableur, tout cela tient sur une ligne au nom du restaurant, avec une seule date.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "C'est là que l'erreur naît. Le groupe remplacé n'a plus le même fluide ni la même charge, donc plus forcément la même échéance. Le technicien le sait, il l'a noté sur sa fiche. Le tableur, lui, affiche toujours l'ancienne machine.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Avant de changer d'outil, prenez dix contrats au hasard et comparez le tableur aux dernières fiches d'intervention. Si les machines ne correspondent pas, le problème vient du circuit de l'information. Un nouveau logiciel afficherait les mêmes erreurs, plus joliment.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Suivi d'un contrat d'entretien de climatisation : quelles obligations ?",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Trois calendriers se superposent. Les confondre conduit à passer trop tôt chez l'un et trop tard chez l'autre.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "tableau",
+          "texte": "",
+          "elements": [],
+          "entetes": [
+            "Échéance",
+            "Ce qui la déclenche",
+            "Rythme de base",
+            "Trace à garder"
+          ],
+          "lignes": [
+            [
+              "Entretien périodique",
+              "Puissance entre 4 kW et 70 kW [1]",
+              "Au moins tous les deux ans [1]",
+              "Attestation d'entretien [1]"
+            ],
+            [
+              "Contrôle d'étanchéité",
+              "Type de fluide et charge, en tonnes équivalent CO2 [3]",
+              "De tous les ans à chaque trimestre, sans détection permanente de fuite [3]",
+              "Fiche d'intervention [3]"
+            ],
+            [
+              "Reconduction du contrat",
+              "Date limite de non-reconduction [5]",
+              "Chaque année, si le contrat se reconduit tacitement [5]",
+              "Information écrite envoyée au client [5]"
+            ]
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Pour l'entretien périodique, la Fédération française du bâtiment rappelle deux délais faciles à manquer : l'attestation est à établir dans les quinze jours, et la première visite d'une installation neuve est due au plus tard dans les deux ans suivant la mise en service [1]. Chaque pose d'un appareil de 4 kW à 70 kW crée donc une échéance, même sans contrat signé.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Pour un système individuel dans un logement, l'initiative revient à l'occupant [1]. L'ADEME lui rappelle que l'entretien se fait aussi sous sa responsabilité, et qu'il doit conserver l'attestation deux ans au moins [2]. Si votre client est cet occupant, votre rappel l'aide à tenir une obligation qui est la sienne : dites-le-lui simplement. Pour un système collectif, l'interlocuteur est le propriétaire ou le syndicat de copropriétaires [1], et c'est lui qu'il faut prévenir.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Attention à une confusion fréquente en rendez-vous : la visite d'entretien tous les deux ans est un minimum [1]. Un contrat annuel peut se justifier par l'usage, par exemple une cuisine grasse ou une salle serveur. Avant de le présenter comme un simple choix d'exploitation, vérifiez qu'aucune autre règle n'impose un rythme plus serré : contrôle d'étanchéité, qui peut être dû tous les ans ou plus souvent [3], règles propres aux locaux qui reçoivent du public, notice ou garantie du fabricant.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Contrôles d'étanchéité : la colonne qui manque presque toujours",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Le contrôle d'étanchéité ne se calcule pas en kilos seuls. Pour les HFC, les seuils sont exprimés en tonnes équivalent CO2, c'est-à-dire la charge de fluide multipliée par son potentiel de réchauffement, le PRP [3]. Deux machines de même taille peuvent donc suivre deux calendriers différents.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "tableau",
+          "texte": "",
+          "elements": [],
+          "entetes": [
+            "Charge en équivalent CO2 [3]",
+            "Sans détection permanente",
+            "Avec détection reliée à une alarme"
+          ],
+          "lignes": [
+            [
+              "De 5 à 50 tonnes",
+              "Tous les ans",
+              "Intervalle qui peut être doublé"
+            ],
+            [
+              "De 50 à 500 tonnes",
+              "Tous les semestres",
+              "Intervalle qui peut être doublé"
+            ],
+            [
+              "Au-delà de 500 tonnes",
+              "Chaque trimestre",
+              "Intervalle qui peut être doublé"
+            ]
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "La Fédération française du bâtiment rappelle la même logique à propos du règlement européen sur les gaz fluorés : une périodicité comprise entre trois et douze mois selon la charge, qui peut aller jusqu'à vingt-quatre mois avec une détection permanente. Le contrôle est aussi à refaire après toute modification ayant une incidence sur le circuit [4]. Une intervention sur le circuit peut donc créer une nouvelle échéance, que le bureau doit connaître.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "exemple",
+          "texte": "Deux machines chez le même client, avec des PRP arrondis choisis pour le calcul : 700 pour le fluide A et 2 000 pour le fluide B.",
+          "elements": [
+            "Machine A, 3 kg : 3 × 700 ÷ 1 000 = 2,1 tonnes équivalent CO2, en dessous de la première tranche du tableau.",
+            "Machine B, 3 kg : 3 × 2 000 ÷ 1 000 = 6 tonnes équivalent CO2, dans la première tranche.",
+            "Même client, même charge en kilos, mais deux suivis différents.",
+            "Refaites le calcul avec la charge et le PRP lus sur vos propres étiquettes."
+          ],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Bonne nouvelle, l'information est souvent sous vos yeux : l'étiquette de l'équipement indique la présence de fluides fluorés en poids [6]. Deux familles demandent en revanche une vérification dans le règlement en vigueur avant d'appliquer ce tableau : les équipements hermétiques et les machines chargées en HFO. Donnez-leur une case à part, pour que votre formule ne les classe pas toute seule.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Si une fuite est trouvée, le délai change d'échelle. Si les travaux ne peuvent se faire dans un délai inférieur à quatre jours ouvrés, l'équipement doit être mis à l'arrêt et le réseau vidangé [3]. La même fédération rappelle aussi de ne jamais recharger un circuit réputé fuyard [6]. Cette urgence n'a rien à faire dans une colonne « observations ». Elle doit créer une tâche, avec un nom et une date.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Construire un suivi qui tient, même dans un tableur",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "En dessous d'une centaine de machines suivies par une seule personne, un tableur propre reste défendable. Il lui faut une ligne par équipement et des colonnes qui servent à calculer, pas à raconter.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "liste",
+          "texte": "",
+          "elements": [
+            "**Identité** : client, site, emplacement précis, marque, modèle, numéro de série.",
+            "**Calcul** : puissance, fluide, PRP, charge en kilos, équipement hermétique ou non, détection permanente de fuite ou non.",
+            "**Dates** : mise en service, dernier entretien, dernier contrôle d'étanchéité, date limite de non-reconduction.",
+            "**Preuves** : lien vers l'attestation, lien vers la dernière fiche d'intervention signée.",
+            "**Suite** : une seule prochaine action, une seule personne responsable."
+          ],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "La date de reconduction mérite un vrai rappel. La fiche de Justice.fr s'adresse au particulier : chaque année, son prestataire doit l'informer par écrit de son droit à la non-reconduction, au plus tôt 3 mois et au plus tard 1 mois avant la date limite. À défaut, il peut résilier immédiatement et gratuitement [5]. Un oubli de courrier fragilise donc des contrats que vous pensiez acquis. Pour un restaurant, un commerce ou tout autre client professionnel, la situation peut être différente : faites vérifier par votre conseil la règle et les clauses qui s'appliquent.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Gardez enfin l'historique des charges et des appoints par machine, même lorsque le client change de contrat. C'est lui qui montre qu'un groupe perd un peu de fluide chaque été, ce qu'une fiche isolée ne révèle pas.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Où l'IA aide, et où le frigoriste garde la main",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Le calcul des échéances n'a pas besoin d'IA. Une formule fait très bien ce travail, et de façon plus prévisible. L'IA devient intéressante en amont, là où l'information arrive en vrac : photo de plaque de travers, fiche manuscrite, message vocal laissé depuis un toit.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "tableau",
+          "texte": "",
+          "elements": [],
+          "entetes": [
+            "Situation",
+            "L'IA prépare",
+            "Qui valide"
+          ],
+          "lignes": [
+            [
+              "Photo d'une plaque signalétique",
+              "Fluide, charge et numéro de série proposés dans la fiche machine",
+              "Le technicien, avant de quitter le site"
+            ],
+            [
+              "Fiche d'intervention scannée",
+              "Écarts signalés avec le parc enregistré : autre fluide, machine inconnue",
+              "La personne qui gère les contrats"
+            ],
+            [
+              "Ajouts de fluide répétés sur un même groupe",
+              "Une alerte avec l'historique des appoints",
+              "Le frigoriste, qui cherche la fuite"
+            ],
+            [
+              "Visite à caler avant l'été",
+              "Un message au client avec deux dates possibles",
+              "Le planning"
+            ],
+            [
+              "Attestation à envoyer",
+              "Un brouillon rempli depuis le compte rendu",
+              "L'intervenant, responsable de son contenu"
+            ]
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Le risque principal est un chiffre mal lu. Un 1,8 kg devenu 7,8 kg, ou un R-32 lu à la place d'un R-410A, et l'échéance devient fausse avec un air très sérieux. Exigez que la photo reste attachée à la donnée et que toute charge modifiée soit confirmée par quelqu'un. L'outil ne doit jamais conclure qu'un appareil est étanche : c'est le résultat d'un contrôle sur place, pas d'une lecture de document.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Pensez aussi aux données. Un parc de machines contient des adresses, des codes d'accès et parfois le numéro personnel d'un gardien. Ne transmettez à l'outil que ce qui sert au suivi. Nos [trois règles sur le RGPD et l'IA](/blog/rgpd-ia-pme/) donnent les questions à poser au fournisseur.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Passer du tableur subi au suivi fiable en cinq étapes",
+      "blocs": [
+        {
+          "type": "etapes",
+          "texte": "",
+          "elements": [
+            "**Séparez les machines.** Une ligne par équipement, en commençant par les sites qui en ont le plus.",
+            "**Complétez fluide et charge.** Demandez aux techniciens une photo de plaque à chaque passage plutôt qu'une campagne spéciale.",
+            "**Calculez les trois dates.** Entretien, étanchéité et reconduction, chacune dans sa colonne.",
+            "**Remontez les échéances.** Affichez les trois prochains mois et placez les visites souples hors des semaines de forte chaleur.",
+            "**Fermez la boucle.** Une visite n'est « faite » que lorsque l'attestation ou la fiche est rangée au bon endroit."
+          ],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Si après cela les fiches restent illisibles ou en retard, c'est le bon moment pour tester une lecture automatique sur un seul technicien. Vous pouvez voir [ce que nous proposons aux entreprises de climatisation](/metiers/climatisation/) et estimer le temps de saisie avec le [calculateur](/calculateur-roi-ia/).",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "L'entretien d'une climatisation est-il obligatoire tous les ans ?",
+      "reponse": "Non, pas au titre de l'entretien périodique : pour une puissance comprise entre 4 kW et 70 kW, la visite est due au moins tous les deux ans [1]. Un contrôle d'étanchéité peut toutefois être exigé plus souvent selon le fluide et sa charge [3]."
+    },
+    {
+      "question": "Quel document remettre au client après l'entretien ?",
+      "reponse": "Une attestation d'entretien, établie dans les quinze jours [1]. L'ADEME indique à l'occupant de la garder deux ans au moins [2]. Pour un contrôle d'étanchéité, une fiche d'intervention est également obligatoire [3]."
+    },
+    {
+      "question": "Comment savoir si une climatisation est soumise au contrôle d'étanchéité ?",
+      "reponse": "Multipliez la charge en kilos par le PRP du fluide, puis divisez par 1 000 pour l'obtenir en tonnes. Entre 5 et 50 tonnes équivalent CO2 de HFC, le contrôle est annuel sans détection permanente, puis il se rapproche avec la charge [3]. Pour un équipement hermétique ou un fluide HFO, vérifiez la règle particulière."
+    },
+    {
+      "question": "Que se passe-t-il si j'oublie d'annoncer la reconduction du contrat ?",
+      "reponse": "Selon Justice.fr, un client particulier qui n'a pas été informé dans les délais peut résilier immédiatement et gratuitement [5]. Pour un client professionnel, vérifiez le contrat et la règle applicable avec votre conseil. Programmez l'envoi au début de la fenêtre, 3 mois avant la date limite, pour garder une marge."
+    }
+  ],
+  "cta_titre": "Combien d'échéances *dorment dans votre tableur* ?",
+  "cta_texte": "En 45 minutes, on parcourt avec vous quelques contrats réels et on repère où l'information se perd entre le terrain et le bureau. Si un tableur mieux rangé suffit, on vous le dit. L'audit est gratuit.",
+  "sources": [
+    {
+      "url": "https://www.ffbatiment.fr/techniques-batiment/equipements-techniques/chauffage-ventilation-climatisation/dossier-bam/entretien-obligatoire",
+      "titre": "PAC et systèmes de climatisation : entretien obligatoire",
+      "editeur": "Fédération française du bâtiment",
+      "extraits": [
+        {
+          "affirmation": "Puissances concernées.",
+          "citation": "Toutes celles dont la puissance est comprise entre 4 kW et 70 kW sont concernées"
+        },
+        {
+          "affirmation": "Fréquence minimale.",
+          "citation": "effectuées au moins une fois tous les deux ans"
+        },
+        {
+          "affirmation": "Délai de l'attestation.",
+          "citation": "Une attestation d’entretien devra être établie dans les quinze jours"
+        },
+        {
+          "affirmation": "Initiative, système individuel.",
+          "citation": "à l'initiative de l'occupant du logement pour les systèmes individuels"
+        },
+        {
+          "affirmation": "Initiative, système collectif.",
+          "citation": "du propriétaire ou du syndicat de copropriétaires de l'immeuble"
+        },
+        {
+          "affirmation": "Première visite d'une installation neuve.",
+          "citation": "au plus tard dans les deux ans suivant la mise en service"
+        }
+      ]
+    },
+    {
+      "url": "https://librairie.ademe.fr/ged/8309/fiche-entretien-pompe-chaleur-climatiseur.pdf",
+      "titre": "L’entretien des pompes à chaleur et des climatiseurs",
+      "editeur": "ADEME",
+      "extraits": [
+        {
+          "affirmation": "Initiative de l'occupant.",
+          "citation": "l’entretien s’effectue à votre initiative et sous votre responsabilité"
+        },
+        {
+          "affirmation": "Conservation de l'attestation.",
+          "citation": "Vous devez la conserver pendant deux ans au moins"
+        }
+      ]
+    },
+    {
+      "url": "https://www.ffbatiment.fr/techniques-batiment/equipements-techniques/chauffage-ventilation-climatisation/dossier-bam/de-nouvelles-regles-de-controle-d-etancheite-pour-les-equipements-contenant-des-hfc",
+      "titre": "Fluides frigorigènes : de nouvelles règles de contrôle d’étanchéité pour les équipements contenant des HFC",
+      "editeur": "Fédération française du bâtiment",
+      "extraits": [
+        {
+          "affirmation": "De 5 à 50 tonnes.",
+          "citation": "tous les ans pour les équipements dont la charge est comprise entre 5 et 50 t eq. CO2"
+        },
+        {
+          "affirmation": "De 50 à 500 tonnes.",
+          "citation": "tous les semestres, de 50 à 500 t eq. CO2"
+        },
+        {
+          "affirmation": "Au-delà de 500 tonnes.",
+          "citation": "chaque trimestre, au-delà de 500 t eq. CO2"
+        },
+        {
+          "affirmation": "Intervalle doublé.",
+          "citation": "le laps de temps entre deux vérifications peut être doublé"
+        },
+        {
+          "affirmation": "Condition du doublement.",
+          "citation": "si des dispositifs permanents de détection de fuites reliés à une alarme sont en place"
+        },
+        {
+          "affirmation": "Calcul de l'équivalent CO2.",
+          "citation": "le produit du potentiel de réchauffement de la planète (PRP)"
+        },
+        {
+          "affirmation": "Charge multipliée.",
+          "citation": "avec la charge de fluide utilisée"
+        },
+        {
+          "affirmation": "Délai des travaux après une fuite.",
+          "citation": "dans un délai inférieur à quatre jours ouvrés"
+        },
+        {
+          "affirmation": "Arrêt et vidange.",
+          "citation": "mettre l’ensemble de l’équipement réfrigérant à l’arrêt et de vidanger le réseau"
+        },
+        {
+          "affirmation": "Fiche d'intervention.",
+          "citation": "la production d’une fiche d’intervention est obligatoire"
+        }
+      ]
+    },
+    {
+      "url": "https://www.ffbatiment.fr/actualites-batiment/actualite-bam/gaz-fluores-rappel-dispositions-essentielles-reglement-europeen-f-gas-iii",
+      "titre": "Gaz fluorés : rappel des dispositions essentielles du règlement européen F-Gas III",
+      "editeur": "Fédération française du bâtiment",
+      "extraits": [
+        {
+          "affirmation": "Périodicité.",
+          "citation": "comprise entre trois et douze mois en fonction de la charge en fluide frigorigène"
+        },
+        {
+          "affirmation": "Avec détection permanente.",
+          "citation": "peut aller jusqu’à vingt-quatre mois si celui-ci est doté d’un système de détection permanente de fuite"
+        },
+        {
+          "affirmation": "Après modification.",
+          "citation": "à la suite de modifications ayant une incidence sur le circuit"
+        }
+      ]
+    },
+    {
+      "url": "https://www.justice.fr/fiche/on-resilier-contrat-prestation-services-tacite-reconduction",
+      "titre": "Peut-on résilier un contrat de prestation de services à tacite reconduction ?",
+      "editeur": "Justice.fr",
+      "extraits": [
+        {
+          "affirmation": "Information annuelle écrite.",
+          "citation": "Chaque année, le prestataire doit vous informer par écrit"
+        },
+        {
+          "affirmation": "Objet de l'information.",
+          "citation": "de votre droit à demander la non-reconduction du contrat"
+        },
+        {
+          "affirmation": "Fenêtre d'envoi.",
+          "citation": "au plus tôt 3 mois et au plus tard 1 mois"
+        },
+        {
+          "affirmation": "Conséquence d'un oubli.",
+          "citation": "vous pouvez résilier le contrat immédiatement et gratuitement"
+        }
+      ]
+    },
+    {
+      "url": "https://www.ffbatiment.fr/techniques-batiment/equipements-techniques/chauffage-ventilation-climatisation/dossier-bam/foire-aux-questions",
+      "titre": "Les interventions sur les fluides frigorigènes : foire aux questions",
+      "editeur": "Fédération française du bâtiment",
+      "extraits": [
+        {
+          "affirmation": "Contenu de l'étiquette.",
+          "citation": "la présence de fluides fluorés en poids (kg)"
+        },
+        {
+          "affirmation": "Interdit de recharger.",
+          "citation": "jamais recharger un circuit réputé fuyard"
+        }
+      ]
+    }
+  ],
+  "publie_le": "2026-12-30"
+}
