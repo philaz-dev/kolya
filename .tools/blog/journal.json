@@ -148,5 +148,26 @@
     "statut": "publié",
     "slug": "planning-moniteurs-auto-ecole",
     "empreinte": "dac9101dc04972fa"
+  },
+  {
+    "date": "2026-12-30",
+    "sujet": "salles-de-sport|réduire les résiliations salle de sport",
+    "statut": "écarté",
+    "raison": "Page source illisible (réponse 403) : https://www.scielo.br/j/rbce/a/WtzM3gBFRkcrqY7xKZsVNnm/",
+    "illisibles": [
+      "www.scielo.br"
+    ],
+    "empreinte": "27d74cc7e5fca894"
+  },
+  {
+    "date": "2026-12-30",
+    "sujet": "climatisation|suivi contrat entretien climatisation obligation",
+    "statut": "écarté",
+    "raison": "Page source illisible (réponse 403) : https://travail-industrie.com/outils/calculateur-teqco2-controle-etancheite / Page source illisible (fetch failed) : https://www.abcclim.net/f-gas-detenteur-equipement.html",
+    "illisibles": [
+      "travail-industrie.com",
+      "www.abcclim.net"
+    ],
+    "empreinte": "7972d8fa08c12329"
   }
 ]
