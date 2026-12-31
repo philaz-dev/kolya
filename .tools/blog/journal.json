@@ -183,5 +183,19 @@
     "statut": "publié",
     "slug": "suivi-contrats-entretien-climatisation",
     "empreinte": "b52c2b48e2541623"
+  },
+  {
+    "date": "2026-12-31",
+    "sujet": "dentiste|confirmation rendez-vous cabinet dentaire automatique",
+    "statut": "écarté",
+    "raison": "Citation absente de https://pubmed.ncbi.nlm.nih.gov/11800450/ : « there was a 62% reduction in broken appointments among patients who received a confirmation call ». / Citation absente de https://pubmed.ncbi.nlm.nih.gov/11800450/ : « (26%) could not be contacted by telephone ». / Citation absente de https://pubmed.ncbi.nlm.nih.gov/11800450/ : « no significant difference between confirmation calls placed one or two working days prior ».",
+    "empreinte": "927af7752ab6f663"
+  },
+  {
+    "date": "2026-12-31",
+    "sujet": "plombier|faire un devis plomberie plus vite",
+    "statut": "publié",
+    "slug": "faire-devis-plomberie-plus-vite",
+    "empreinte": "b8ef102263035a73"
   }
 ]
