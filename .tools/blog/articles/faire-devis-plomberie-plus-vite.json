@@ -1,0 +1,462 @@
+{
+  "slug": "faire-devis-plomberie-plus-vite",
+  "metier": "plombier",
+  "metier_label": "Plombier",
+  "requete": "faire un devis plomberie plus vite",
+  "titre_seo": "Faire un devis de plomberie plus vite, sans rien oublier",
+  "h1": "Devis de plomberie : *répondre avant que le client signe ailleurs*",
+  "description": "Relevé sur place, modèles par chantier, mentions obligatoires, relance : la méthode pour envoyer vos devis de plomberie plus vite, sans erreur de prix.",
+  "chapo": "La visite s'est bien passée, le client était pressé, vous avez promis le devis « dans la semaine ». Puis il y a eu une fuite, un chauffe-eau, une pièce à aller chercher. Quand le devis part enfin, la réponse tombe : c'est déjà signé avec un autre.",
+  "reponse_courte": "Pour faire un devis de plomberie plus vite, relevez toujours les mêmes informations pendant la visite, puis partez d'un modèle par type de chantier, avec vos prix déjà à jour. Il ne reste qu'à ajuster les quantités, l'accès et les imprévus. L'IA peut transformer vos notes vocales en brouillon, mais le prix et la signature restent à vous.",
+  "a_retenir": [
+    "Le retard vient rarement du calcul : il vient des informations qui manquent une fois rentré au dépôt.",
+    "Quelques modèles bien tenus suffisent souvent à couvrir les chantiers qui reviennent.",
+    "Aller vite ne dispense d'aucune mention : déchets, taux de TVA et durée de validité se préparent dans le modèle.",
+    "L'IA prépare le brouillon à partir de vos notes. Elle ne connaît ni la colonne d'eau de l'immeuble ni votre marge."
+  ],
+  "sections": [
+    {
+      "titre": "Pourquoi vos devis de plomberie partent trop tard",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Chronométrez le devis d'un remplacement de chauffe-eau. Le chiffrage lui-même va vite. Ce qui prend la soirée, c'est de retrouver la photo du groupe de sécurité, de se rappeler si l'évacuation était en PVC ou en cuivre, et de rappeler le client pour connaître l'étage. Le devis attend une information que vous aviez sous les yeux trois jours plus tôt.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Pendant ce temps, le client compare. Effy, qui met en relation particuliers et artisans, indique qu'un particulier demande en moyenne 3 devis à différentes entreprises [6]. Ce chiffre n'est pas propre à la plomberie. La plateforme Habitatpresto affirme de son côté qu'un devis envoyé sous 24 heures a deux fois plus de chances d'être signé qu'un devis envoyé après plusieurs jours [7]. Elle ne détaille pas sa méthode et elle vit de la mise en relation : prenez-le comme un ordre d'idée, pas comme une loi.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "La vitesse ne fait pas tout. Selon Effy, 63 % des particuliers choisissent un professionnel simplement parce qu'ils ont eu un bon contact avec lui [6]. Un devis rapide prolonge ce bon contact. Un silence de dix jours l'efface.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Relever une seule fois, pendant la visite",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Le meilleur gain de temps se trouve chez le client. Habitatpresto le rappelle aux artisans : un devis fiable ne se construit pas à distance [7]. Autant que la visite serve à tout prendre, dans le même ordre à chaque fois.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "tableau",
+          "texte": "",
+          "elements": [],
+          "entetes": [
+            "Chantier",
+            "À relever avant de partir",
+            "L'oubli qui coûte cher"
+          ],
+          "lignes": [
+            [
+              "Remplacement d'un chauffe-eau",
+              "Capacité, fixation, type de mur, place du groupe de sécurité, évacuation, alimentation électrique",
+              "L'accès : escalier étroit, combles, ballon à vider sans évacuation proche"
+            ],
+            [
+              "Création d'une douche",
+              "Hauteur disponible sous le receveur, distance à la chute, nature du sol",
+              "La pente d'évacuation, qui peut imposer un autre receveur"
+            ],
+            [
+              "Recherche et réparation de fuite",
+              "Compteur qui tourne ou non, traces, matériau des tubes, réseau encastré",
+              "La remise en état du mur ou du carrelage, à inclure ou à exclure clairement"
+            ],
+            [
+              "Remplacement d'un WC ou d'un lavabo",
+              "Entraxe, sortie verticale ou horizontale, état du robinet d'arrêt",
+              "Le robinet d'arrêt grippé, qui oblige à couper toute la colonne"
+            ]
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Ajoutez trois photos systématiques : la vue d'ensemble, le raccordement et la plaque de l'appareil. Puis dictez une note de trente secondes dans le camion, avant de démarrer. C'est à ce moment que vous savez encore que le voisin du dessous a déjà eu un dégât des eaux.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Faire un devis plomberie plus vite avec des modèles par chantier",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Listez vos vingt derniers devis. Vous y retrouverez sans doute les mêmes familles : ballon, mitigeur, WC, douche, réseau à reprendre. Chaque famille mérite un modèle complet, pas une ligne « fourniture et pose » que vous réécrivez à chaque fois.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Habitatpresto conseille un détail des prestations poste par poste : démontage, fourniture, pose, évacuation [5]. Pour un chauffe-eau, son exemple prévoit la coupure d'eau et d'électricité, la vidange complète et la dépose de l'ancien appareil [5]. Ces lignes sont celles qu'on oublie quand on part d'une page blanche.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "liste",
+          "texte": "",
+          "elements": [
+            "**Le socle** : dépose, fourniture, pose, raccordement, essai, évacuation de l'ancien matériel.",
+            "**Les options** : réducteur de pression, siphon, reprise d'alimentation, coffrage.",
+            "**Les variables** : étage, accès, longueur de tube, matériau existant, temps de coupure.",
+            "**Les limites** : ce qui n'est pas compris, par exemple la peinture ou la reprise du carrelage."
+          ],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Reste le prix des fournitures. Choisissez un jour fixe pour mettre à jour les vingt articles que vous posez le plus. Un modèle rapide avec un tarif périmé vous fait perdre de l'argent plus vite, voilà tout.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "exemple",
+          "texte": "Hypothèses à remplacer par les vôtres : 6 devis par semaine, 1 h 15 chacun en partant d'une page blanche, 30 minutes avec un modèle et un relevé complet.",
+          "elements": [
+            "Aujourd'hui : 6 × 75 minutes = 450 minutes, soit 7 h 30 par semaine.",
+            "Avec modèles : 6 × 30 minutes = 180 minutes, soit 3 h par semaine.",
+            "Écart : 4 h 30 par semaine, avant de compter le temps passé à tenir les modèles à jour."
+          ],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Ce que la rapidité ne permet pas de sauter",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Pour les prestations de dépannage, de réparation et d'entretien, le devis est obligatoire [1]. Il devient un contrat dès qu'il est signé par les deux parties [1]. Une erreur envoyée vite reste donc une erreur, et elle vous engage. Mettez les mentions dans le modèle une bonne fois.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "tableau",
+          "texte": "",
+          "elements": [],
+          "entetes": [
+            "À prévoir dans le modèle",
+            "Ce que disent les sources",
+            "Votre réflexe"
+          ],
+          "lignes": [
+            [
+              "Détail des prix",
+              "Décompte de chaque prestation en quantité et en prix unitaire [1]",
+              "Pas de forfait opaque : une ligne par poste"
+            ],
+            [
+              "Déplacement",
+              "Les frais de déplacement figurent sur le devis s'ils existent [2]",
+              "Une ligne toujours présente, même à zéro"
+            ],
+            [
+              "Prix du devis",
+              "Indiquer sa gratuité ou son caractère payant [2]",
+              "Le dire aussi au téléphone, avant la visite"
+            ],
+            [
+              "Déchets",
+              "Estimation de la quantité, des coûts de gestion et d'enlèvement, points de collecte prévus [3]",
+              "Un réglage par défaut par chantier, à ajuster"
+            ],
+            [
+              "TVA réduite",
+              "Le CERFA n'est plus exigé, une mention sur le devis ou la facture suffit [4]",
+              "Une mention prête, à garder seulement si le logement et les travaux y ont droit"
+            ],
+            [
+              "Validité",
+              "La durée de validité de l'offre doit apparaître [1]",
+              "Une durée courte si vos prix d'achat bougent"
+            ]
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Pour la TVA, la CAPEB précise que la déclaration du client porte notamment sur des locaux d'habitation achevés depuis plus de deux ans [4]. Ce n'est pas la seule condition à vérifier : en cas de doute sur un taux, demandez à votre comptable avant l'envoi. Ce tableau ne remplace pas non plus la liste complète des mentions, à vérifier sur Service-Public.gouv.fr.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Dernier point, la rétractation. Service-Public.gouv.fr évoque un délai de 14 jours calendaires, qui ne s'applique pas aux travaux et réparations d'urgence [1]. Tout dépend des conditions de signature. Faites valider votre formulation une fois, par votre organisation professionnelle ou votre conseil, plutôt que d'improviser au cas par cas.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Où l'IA fait gagner du temps, et où elle se trompe",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Avec un relevé propre et des modèles tenus, l'IA devient utile. Vous dictez : « ballon 200 litres, deuxième étage sans ascenseur, groupe à changer, prévoir réducteur ». L'outil choisit le modèle, remplit les quantités, signale que la nature du mur manque et prépare le message d'envoi. Vous relisez sur le téléphone avant la visite suivante.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Sans modèles, c'est une autre histoire. Un assistant à qui l'on demande « fais-moi un devis de salle de bains » produira un document très présentable, avec des prix sortis de nulle part. La CNIL le dit nettement : ces systèmes peuvent donner des résultats inexacts qui paraissent pourtant plausibles [8]. Interdisez-lui d'inventer un tarif : un article absent de votre liste doit rester vide et vous être signalé.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "liste",
+          "texte": "",
+          "elements": [
+            "**À vous** : le prix final, la marge, le choix technique, l'accord avec les règles de l'immeuble.",
+            "**À l'outil** : la mise en forme, le rappel des informations manquantes, le brouillon du message, la date de relance.",
+            "**À protéger** : codes d'accès, numéros et photos du logement. Ne les confiez pas à un assistant grand public. La CNIL recommande de ne jamais y partager de données personnelles [8]."
+          ],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Si vous faites trois devis par mois, ne cherchez pas d'IA. Deux modèles dans votre logiciel actuel et une fiche de visite suffiront. Le sujet devient sérieux quand plusieurs personnes chiffrent, ou quand les demandes s'empilent plus vite que les soirées.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Passer à des devis envoyés à temps, en cinq étapes",
+      "blocs": [
+        {
+          "type": "etapes",
+          "texte": "",
+          "elements": [
+            "**Mesurez le délai réel.** Pour vos dix derniers devis, notez la date de visite, la date d'envoi et la réponse du client.",
+            "**Écrivez la fiche de visite.** Une page, les mêmes cases, les trois photos. Testez-la sur cinq chantiers.",
+            "**Montez trois modèles.** Commencez par les travaux que vous faites le plus, avec les mentions déjà en place.",
+            "**Annoncez une date.** « Vous l'aurez jeudi soir » vaut mieux qu'un « rapidement ». Si une pièce attend un prix fournisseur, prévenez.",
+            "**Programmez la relance.** Effy conseille d'attendre 2 à 4 jours ouvrés après l'envoi [6]. Un appel court suffit : le devis est-il clair, manque-t-il quelque chose ?"
+          ],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Au bout d'un mois, comparez les délais. S'ils n'ont pas bougé alors que les modèles sont prêts, le blocage est ailleurs, souvent dans les prix fournisseurs ou dans la relecture par une seule personne. Vous pouvez voir [comment nous travaillons avec les artisans](/metiers/artisans/) et, pour l'étape d'après, notre guide sur la [facture électronique dans le bâtiment](/blog/facture-electronique-artisan-batiment/).",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Combien de temps pour envoyer un devis de plomberie ?",
+      "reponse": "Pour un chantier courant, visez un ou deux jours après la visite, et annoncez une date. Habitatpresto, plateforme de mise en relation, met en avant un envoi sous 24 heures [7]. Pour une salle de bains complète, mieux vaut une date tenue qu'un devis bâclé."
+    },
+    {
+      "question": "Peut-on faire un devis de plomberie à partir de photos ?",
+      "reponse": "Les photos aident à préparer la visite ou à donner une première idée. Habitatpresto estime qu'un devis fiable ne se construit pas à distance [7]. L'accès, l'état du robinet d'arrêt ou la pente d'évacuation se vérifient mal sur une image."
+    },
+    {
+      "question": "Le devis est-il obligatoire pour un dépannage de plomberie ?",
+      "reponse": "Oui, il est obligatoire pour les prestations de dépannage, de réparation et d'entretien [1]. L'Institut national de la consommation précise qu'il est remis sur papier ou sur un autre support durable [2]."
+    },
+    {
+      "question": "ChatGPT peut-il faire mes devis de plomberie ?",
+      "reponse": "Il peut mettre en forme vos notes ou rédiger un message. Il ne connaît pas vos prix d'achat, et un résultat faux peut sembler plausible [8]. Retirez d'abord le nom, l'adresse, le téléphone et les codes d'accès du client. Gardez pour vous vos prix d'achat et votre marge, et relisez chaque ligne avant l'envoi."
+    }
+  ],
+  "cta_titre": "Vos devis attendent-ils *le dimanche soir* ?",
+  "cta_texte": "En 45 minutes, on suit avec vous le trajet d'un devis récent, de la visite à l'envoi, et on repère où il s'est arrêté. Si trois bons modèles suffisent, on vous le dit. L'audit est gratuit.",
+  "sources": [
+    {
+      "url": "https://www.service-public.gouv.fr/particuliers/actualites/A16830",
+      "titre": "Doit-on signer un devis ou un contrat avant de faire réaliser des travaux dans son logement ?",
+      "editeur": "Service-Public.gouv.fr",
+      "extraits": [
+        {
+          "affirmation": "Devis obligatoire pour le dépannage.",
+          "citation": "obligatoire pour les prestations de dépannage, de réparation et d'entretien"
+        },
+        {
+          "affirmation": "Valeur de contrat après signature.",
+          "citation": "Le devis devient un contrat dès qu’il est signé par les 2 parties"
+        },
+        {
+          "affirmation": "Décompte détaillé.",
+          "citation": "Décompte détaillé de chaque prestation en quantité et en prix unitaire"
+        },
+        {
+          "affirmation": "Validité.",
+          "citation": "Durée de validité de l'offre"
+        },
+        {
+          "affirmation": "Rétractation.",
+          "citation": "dans un délai de 14 jours calendaires"
+        },
+        {
+          "affirmation": "Exception d'urgence.",
+          "citation": "Ce délai ne s'applique pas aux travaux et réparations d'urgence"
+        }
+      ]
+    },
+    {
+      "url": "https://www.inc-conso.fr/content/prestations-de-depannage-de-reparation-et-dentretien-une-meilleure-information-sur-les-prix",
+      "titre": "Prestations de dépannage, de réparation et d'entretien : une meilleure information sur les prix",
+      "editeur": "Institut national de la consommation",
+      "extraits": [
+        {
+          "affirmation": "Frais de déplacement.",
+          "citation": "les frais de déplacement s'ils existent"
+        },
+        {
+          "affirmation": "Devis gratuit ou payant.",
+          "citation": "la gratuité ou le caractère payant du devis"
+        },
+        {
+          "affirmation": "Support du devis.",
+          "citation": "sur papier ou sur un autre support durable"
+        }
+      ]
+    },
+    {
+      "url": "https://www.ffbatiment.fr/gestion-entreprise/devis-publicite-relations-clients/devis-bon-de-commande/dossier/mentions-dechets-dans-les-devis-de-travaux",
+      "titre": "Mentions déchets dans les devis de travaux",
+      "editeur": "Fédération française du bâtiment",
+      "extraits": [
+        {
+          "affirmation": "Mentions obligatoires.",
+          "citation": "certaines mentions déchets doivent obligatoirement figurer dans vos devis de travaux"
+        },
+        {
+          "affirmation": "Quantité.",
+          "citation": "Une estimation de la quantité totale de déchets"
+        },
+        {
+          "affirmation": "Coûts.",
+          "citation": "Une estimation des coûts associés aux modalités de gestion et d'enlèvement de ces déchets"
+        },
+        {
+          "affirmation": "Points de collecte.",
+          "citation": "Le ou les points de collecte"
+        }
+      ]
+    },
+    {
+      "url": "https://www.capeb.fr/actualites/-rappel-tva-reduite-fin-des-attestations-cerfa",
+      "titre": "(Rappel) TVA réduite : fin des attestations CERFA",
+      "editeur": "CAPEB",
+      "extraits": [
+        {
+          "affirmation": "Fin du CERFA.",
+          "citation": "Les attestations CERFA ne sont plus exigées"
+        },
+        {
+          "affirmation": "Mention suffisante.",
+          "citation": "une simple mention sur le devis ou la facture suffit"
+        },
+        {
+          "affirmation": "Déclaration du client.",
+          "citation": "doivent comporter une déclaration du client"
+        },
+        {
+          "affirmation": "Logement de plus de deux ans.",
+          "citation": "locaux à usage d’habitation achevés depuis plus de deux ans"
+        }
+      ]
+    },
+    {
+      "url": "https://www.habitatpresto.com/pro/conseils/pratiques/comment-faire-devis-plomberie",
+      "titre": "Comment faire un devis de plomberie ? Mentions, TVA, calcul & exemples",
+      "editeur": "Habitatpresto",
+      "extraits": [
+        {
+          "affirmation": "Détail par poste.",
+          "citation": "Détail des prestations poste par poste (démontage, fourniture, pose, évacuation"
+        },
+        {
+          "affirmation": "Exemple du chauffe-eau.",
+          "citation": "coupure eau et électricité, vidange complète"
+        },
+        {
+          "affirmation": "Dépose.",
+          "citation": "Dépose de l’ancien chauffe-eau"
+        }
+      ]
+    },
+    {
+      "url": "https://www.effy.fr/pro/developpement-activite/relance-devis",
+      "titre": "Relance devis : comment relancer efficacement un client après envoi d'un devis ?",
+      "editeur": "Effy",
+      "extraits": [
+        {
+          "affirmation": "Trois devis en moyenne.",
+          "citation": "il demande en moyenne 3 devis à différentes entreprises"
+        },
+        {
+          "affirmation": "Bon contact.",
+          "citation": "63 % des particuliers choisissent un professionnel simplement parce qu'ils ont eu un bon contact avec lui"
+        },
+        {
+          "affirmation": "Délai de relance.",
+          "citation": "2 à 4 jours ouvrés après l'envoi du devis"
+        }
+      ]
+    },
+    {
+      "url": "https://www.habitatpresto.com/pro/conseils/pratiques/conclure-devis",
+      "titre": "Comment faire signer un devis travaux en 24 h ? 14 méthodes",
+      "editeur": "Habitatpresto",
+      "extraits": [
+        {
+          "affirmation": "Devis rapide.",
+          "citation": "un devis envoyé sous 24 heures a deux fois plus de chances d’être signé qu’un devis envoyé après plusieurs jours"
+        },
+        {
+          "affirmation": "Pas à distance.",
+          "citation": "Un devis fiable ne se construit pas à distance"
+        }
+      ]
+    },
+    {
+      "url": "https://cnil.fr/fr/les-questions-reponses-de-la-cnil-sur-lutilisation-dun-systeme-dia-generative",
+      "titre": "Les questions-réponses de la CNIL sur l’utilisation d’un système d’IA générative",
+      "editeur": "CNIL",
+      "extraits": [
+        {
+          "affirmation": "Résultats inexacts mais plausibles.",
+          "citation": "générer des résultats inexacts qui peuvent, pourtant, paraître plausibles"
+        },
+        {
+          "affirmation": "Données personnelles.",
+          "citation": "ne jamais partager d’informations confidentielles telles que des données personnelles"
+        }
+      ]
+    }
+  ],
+  "publie_le": "2026-12-31"
+}
