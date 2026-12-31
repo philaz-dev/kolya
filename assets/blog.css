@@ -130,3 +130,11 @@ main em { font-style: italic; font-weight: 300; }
 @media (prefers-reduced-motion: reduce) {
   .carte:hover .carte-visuel img { transform: none; }
 }
+
+/* Captures d'écran dans un article */
+.capture { margin: 2.2em 0; }
+.capture > div { padding: clamp(12px, 2vw, 22px); border-radius: 24px; background: var(--soft); }
+.capture > div a { display: block; cursor: zoom-in; }
+.capture img { display: block; width: 100%; height: auto; border-radius: 12px; box-shadow: 0 14px 36px -20px rgba(14,14,12,.4); }
+.capture.duo > div { display: grid; grid-template-columns: 1.5fr 1fr; gap: clamp(14px, 3vw, 32px); align-items: center; padding: clamp(18px, 4vw, 44px) clamp(18px, 7vw, 72px); }
+.capture figcaption { margin-top: 12px; font-size: 14px; line-height: 1.55; color: var(--muted); }

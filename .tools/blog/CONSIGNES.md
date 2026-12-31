@@ -64,6 +64,7 @@ L'article rend service même à quelqu'un qui n'appellera jamais Kolya : il dit 
 | `a_retenir` | 3 ou 4 points |
 | `sections[]` | `titre`, `blocs[]` |
 | `blocs[]` | `type` (`paragraphe`, `liste`, `etapes`, `tableau`, `exemple`), `texte`, `elements`, `entetes`, `lignes` ; tous présents, vides si inutiles |
+| `blocs[]` de type `image` | réservé aux articles saisis à la main : `elements` = chemins (`assets/…`), `entetes` = textes alternatifs, `lignes` = `[largeur, hauteur]`, `texte` = légende |
 | `faq[]` | `question`, `reponse` |
 | `cta_titre`, `cta_texte` | question liée au problème, puis proposition de l'audit gratuit de 45 minutes |
 | `sources[]` | `url` (https), `titre`, `editeur`, `extraits[]` avec `affirmation` et `citation` |

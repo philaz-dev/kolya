@@ -7,7 +7,7 @@ import { nombreDeMots } from "./controle.mjs";
 
 const PAR_PAGE = 24;
 const MIN_POUR_PAGE_METIER = 3;
-const V_CSS = 1;
+const V_CSS = 2;
 const IMAGE_DEFAUT = "assets/hero-photo.jpg";
 
 const ech = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
@@ -130,6 +130,12 @@ function rendreBloc(b, racine) {
       return `${intro}<ul>${lis}</ul>`;
     case "etapes":
       return `${intro}<ol>${lis}</ol>`;
+    // Captures : elements = chemins des images, entetes = textes alternatifs, texte = légende.
+    case "image":
+      return `<figure class="capture${b.elements.length > 1 ? " duo" : ""}"><div>${b.elements.map((src, i) => {
+        const [l, h] = b.lignes[i];
+        return `<a href="${racine}${ech(src)}"><img src="${racine}${ech(src)}" width="${ech(l)}" height="${ech(h)}" alt="${ech(typo(b.entetes[i]))}" loading="lazy" /></a>`;
+      }).join("")}</div><figcaption>${r(b.texte)}</figcaption></figure>`;
     case "exemple":
       return `<aside class="exemple"><span class="mono">Exemple de calcul · hypothèses à remplacer par les vôtres</span>${intro}${lis ? `<ul>${lis}</ul>` : ""}</aside>`;
     case "tableau":

@@ -46,6 +46,22 @@
           "lignes": []
         },
         {
+          "type": "image",
+          "texte": "Un registre de factures : chaque ligne rejoint un chantier. Toutes les captures de cet article viennent d'une app réalisée par Kolya, avec un chantier et des prix fictifs.",
+          "elements": [
+            "assets/app-chantier-factures-pres.webp"
+          ],
+          "entetes": [
+            "Cinq factures avec leur date, leur fournisseur, leur montant et leur chantier"
+          ],
+          "lignes": [
+            [
+              "1304",
+              "529"
+            ]
+          ]
+        },
+        {
           "type": "paragraphe",
           "texte": "Le premier outil à créer est là, dans la ligne qui revient le plus souvent.",
           "elements": [],
@@ -107,6 +123,22 @@
           "elements": [],
           "entetes": [],
           "lignes": []
+        },
+        {
+          "type": "image",
+          "texte": "Une méthode de chiffrage propre à l'entreprise : on dessine la porte-fenêtre, les cotes suivent.",
+          "elements": [
+            "assets/app-chantier-fenetre.webp"
+          ],
+          "entetes": [
+            "Outil de chiffrage d'une porte-fenêtre cintrée à quatre vantaux, avec son dessin coté"
+          ],
+          "lignes": [
+            [
+              "1500",
+              "718"
+            ]
+          ]
         }
       ]
     },
@@ -132,6 +164,22 @@
           "lignes": []
         },
         {
+          "type": "image",
+          "texte": "La cote est posée sur la photo, avec la pièce et l'élément concernés. À droite, les mesures prises d'avance.",
+          "elements": [
+            "assets/app-chantier-releve.webp"
+          ],
+          "entetes": [
+            "Photo d'une fenêtre avec quatre cotes en millimètres et trois mesures en attente"
+          ],
+          "lignes": [
+            [
+              "1500",
+              "885"
+            ]
+          ]
+        },
+        {
           "type": "paragraphe",
           "texte": "Le planning mérite une attention particulière. La FFB le dit simplement : « Gérer les plannings sur papier rend difficiles le suivi » [2]. Un planning utile relie les lots entre eux. Si la maçonnerie prend du retard, la plomberie et la peinture se décalent aussi, et vous le voyez le jour même.",
           "elements": [],
@@ -139,11 +187,49 @@
           "lignes": []
         },
         {
+          "type": "image",
+          "texte": "Les flèches relient les lots. Déplacer la maçonnerie déplace tous les suivants.",
+          "elements": [
+            "assets/app-chantier-planning.webp"
+          ],
+          "entetes": [
+            "Planning de chantier avec huit lots reliés par des flèches"
+          ],
+          "lignes": [
+            [
+              "1500",
+              "896"
+            ]
+          ]
+        },
+        {
           "type": "paragraphe",
           "texte": "Et les ouvriers ? Un QR code affiché dans la pièce suffit. Ils le scannent et voient les tâches, les photos et les plans, sans compte à créer et sans voir les prix. Pour des écrans réels, regardez [cette app de chantier, filmée geste par geste](/cas-clients/application-gestion-chantier/).",
           "elements": [],
           "entetes": [],
           "lignes": []
+        },
+        {
+          "type": "image",
+          "texte": "À gauche, l'affiche à coller dans la pièce. À droite, ce que voit l'ouvrier après l'avoir scannée. Le code fonctionne : [ouvrez la vue ouvrier](/app-chantier/qr/).",
+          "elements": [
+            "assets/app-chantier-affiche-qr.webp",
+            "assets/video/app-chantier-ouvrier.webp"
+          ],
+          "entetes": [
+            "Affiche avec un QR code pour le séjour",
+            "Page du séjour sur téléphone, avec une photo annotée et les tâches à faire"
+          ],
+          "lignes": [
+            [
+              "1100",
+              "1556"
+            ],
+            [
+              "780",
+              "1688"
+            ]
+          ]
         }
       ]
     },
@@ -156,6 +242,22 @@
           "elements": [],
           "entetes": [],
           "lignes": []
+        },
+        {
+          "type": "image",
+          "texte": "Le repère « Mail » signale les tâches nées d'un message.",
+          "elements": [
+            "assets/app-chantier-taches.webp"
+          ],
+          "entetes": [
+            "Liste de tâches du jour, dont deux portent le repère Mail"
+          ],
+          "lignes": [
+            [
+              "1476",
+              "467"
+            ]
+          ]
         },
         {
           "type": "paragraphe",
@@ -174,6 +276,22 @@
           ],
           "entetes": [],
           "lignes": []
+        },
+        {
+          "type": "image",
+          "texte": "Le document que reçoit le client, au logo de l'entreprise, une fois les prix relus et validés.",
+          "elements": [
+            "assets/app-chantier-devis-pdf.webp"
+          ],
+          "entetes": [
+            "Devis en PDF avec un logo neutre, les lots, les quantités et les prix"
+          ],
+          "lignes": [
+            [
+              "1460",
+              "1045"
+            ]
+          ]
         },
         {
           "type": "paragraphe",
@@ -332,5 +450,6 @@
       ]
     }
   ],
-  "publie_le": "2026-12-31"
+  "publie_le": "2026-12-31",
+  "image": "assets/blog-app-chantier.jpg"
 }
