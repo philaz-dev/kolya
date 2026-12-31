@@ -220,7 +220,7 @@ ${jsonLd({ "@type": "FAQPage", mainEntity: a.faq.map((q) => ({ "@type": "Questio
     <span class="eyebrow"><span class="dot"></span>${ech(a.metier_label)} · ${minutes(a)} min de lecture</span>
     <h1>${r(a.h1)}</h1>
     <p class="lede">${r(a.chapo)}</p>
-    <p class="mono article-date">Publié le <time datetime="${a.publie_le}">${dateLongue(a.publie_le)}</time> · Kolya</p>
+    <p class="mono article-date">Publié le <time datetime="${a.publie_le}">${dateLongue(a.publie_le)}</time>${a.modifie_le ? ` · Mis à jour le <time datetime="${a.modifie_le}">${dateLongue(a.modifie_le)}</time>` : ""} · Kolya</p>
     ${img ? `<div class="article-photo"><img src="${racine}${img}" alt="" fetchpriority="high" /></div>` : ""}
   </div>
 </header>

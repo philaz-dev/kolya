@@ -1,0 +1,381 @@
+{
+  "slug": "comment-choisir-agence-ia",
+  "metier": "projet-ia",
+  "metier_label": "Projet IA",
+  "requete": "comment choisir une agence IA",
+  "titre_seo": "Comment choisir une agence IA : 8 critères avant de signer",
+  "h1": "Comment choisir une agence IA : *8 critères avant de signer*",
+  "description": "Périmètre, devis, données, propriété du code, sortie du contrat : 8 critères et les questions à poser pour choisir une agence IA sans vous tromper.",
+  "description_google": "Comment choisir une agence IA pour votre PME : 8 critères, les questions à poser, les signaux d'alerte et une méthode pour comparer les devis.",
+  "chapo": "Trois rendez-vous, trois démonstrations réussies, trois devis qui ne parlent pas de la même chose. Vous n'êtes pas informaticien et vous devez pourtant trancher. Voici comment choisir une agence IA sur ce qui se vérifie, plutôt que sur la qualité de sa présentation.",
+  "reponse_courte": "Pour choisir une agence IA, partez d'un problème précis, puis comparez deux ou trois prestataires sur les mêmes points : qui réalise le travail, ce que le prix comprend, où vont vos données, à qui appartient l'outil et comment on arrête. Demandez un essai sur vos propres cas avant de vous engager. Une réponse floue sur la sortie du contrat suffit à écarter une offre.",
+  "a_retenir": [
+    "Un problème écrit en trois lignes vaut mieux qu'un cahier des charges copié ailleurs.",
+    "Comparez le coût sur deux ans, pas le prix de départ.",
+    "Données, propriété et fin de contrat se règlent par écrit, avant de commencer.",
+    "Si un logiciel du commerce répond au besoin, vous n'avez pas besoin d'agence."
+  ],
+  "sections": [
+    {
+      "titre": "Avez-vous vraiment besoin d'une agence IA ?",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Précision utile : Kolya est une agence, nous avons donc un intérêt dans votre décision. C'est une raison de plus pour commencer par cette question.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Beaucoup d'entreprises n'utilisent pas encore l'IA, et la plupart n'y voient pas d'intérêt pour elles : c'est ce que déclarent 71 % des non-utilisatrices interrogées par l'Insee [1]. Elles ont parfois raison. Et celles qui s'équipent passent surtout par des logiciels du commerce prêts à l'emploi [1]. Avant d'appeler un prestataire, regardez donc si votre logiciel de caisse, d'agenda ou de facturation ne propose pas déjà la fonction.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "tableau",
+          "texte": "",
+          "elements": [],
+          "entetes": [
+            "Votre situation",
+            "Le plus raisonnable"
+          ],
+          "lignes": [
+            [
+              "Le besoin est courant : rappels de rendez-vous, relances de factures",
+              "Un logiciel du commerce, ou une option de celui que vous avez déjà"
+            ],
+            [
+              "L'équipe a les outils mais s'en sert peu",
+              "Une [formation courte](/formation-ia-pme/), sans développement"
+            ],
+            [
+              "La tâche revient rarement, ou change à chaque fois",
+              "Ne rien automatiser pour l'instant"
+            ],
+            [
+              "Vos outils ne se parlent pas, ou la tâche suit vos propres règles",
+              "Une agence ou un indépendant, sur un périmètre réduit"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Les 8 critères pour choisir une agence IA",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Posez les mêmes questions à chacun, dans le même ordre, et notez les réponses. L'écart entre deux agences se voit rarement dans la démonstration. Il se voit dans la précision des réponses.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "tableau",
+          "texte": "",
+          "elements": [],
+          "entetes": [
+            "Critère",
+            "La question à poser",
+            "Une bonne réponse",
+            "Le signal d'alerte"
+          ],
+          "lignes": [
+            [
+              "1. Compréhension du problème",
+              "Que feriez-vous en premier, et pourquoi ?",
+              "On vous interroge sur votre journée avant de parler d'outil",
+              "La solution est présentée avant vos réponses"
+            ],
+            [
+              "2. Qui fait le travail",
+              "Qui sera mon interlocuteur, et qui réalise l'outil ?",
+              "Des noms, et le rôle de chaque sous-traitant",
+              "« Nos équipes », sans plus de détail"
+            ],
+            [
+              "3. Preuves",
+              "Puis-je appeler une entreprise pour qui vous avez réalisé un projet proche ?",
+              "Un contact, ou l'aveu franc que ce serait une première",
+              "Des logos, aucun nom à joindre"
+            ],
+            [
+              "4. Périmètre",
+              "Qu'est-ce qui n'est pas compris dans ce prix ?",
+              "Une liste écrite des exclusions",
+              "« On verra en avançant »"
+            ],
+            [
+              "5. Coût dans la durée",
+              "Combien vais-je payer chaque mois, et qu'est-ce qui fait varier ce montant ?",
+              "Abonnements, consommation et entretien chiffrés séparément",
+              "Un prix de départ seul"
+            ],
+            [
+              "6. Données",
+              "Où vont mes données, et qui peut les lire ?",
+              "La liste des fournisseurs, le lieu d'hébergement, un contrat",
+              "« C'est sécurisé »"
+            ],
+            [
+              "7. Erreurs",
+              "Que se passe-t-il quand l'outil se trompe ?",
+              "Des cas prévus, un relais humain, un journal consultable",
+              "« Il ne se trompe pas »"
+            ],
+            [
+              "8. Sortie",
+              "Si j'arrête dans un an, qu'est-ce que je garde ?",
+              "Accès, données et documentation remis, délai de préavis écrit",
+              "Tout s'éteint avec l'abonnement"
+            ]
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Aucune agence ne coche tout. Une petite structure sera plus disponible, mais demandez ce qui se passe si votre interlocuteur s'absente. Une grande rassure sur la continuité, mais vérifiez que la personne rencontrée suivra le projet. Une jeune agence peut être un bon choix, si elle le dit et réduit le premier périmètre en conséquence.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Comparer les devis sur deux ans, pas sur le prix de départ",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Deux offres peuvent être classées dans un ordre au départ, et dans l'ordre inverse deux ans plus tard. Demandez à chaque prestataire de séparer quatre lignes : la mise en place, les abonnements aux services utilisés, la consommation liée au volume, l'entretien. Notre article sur [le coût d'un agent IA](/blog/cout-agent-ia-pme/) détaille ce que recouvre chacune.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "exemple",
+          "texte": "Deux offres pour le même besoin, comparées sur 24 mois.",
+          "elements": [
+            "Offre A : 6 000 € de mise en place, puis 150 € par mois. Total : 6 000 + 24 × 150 = 9 600 €.",
+            "Offre B : 3 500 € de mise en place, puis 400 € par mois. Total : 3 500 + 24 × 400 = 13 100 €.",
+            "L'offre B, la moins chère à la signature, coûte 3 500 € de plus au bout de deux ans.",
+            "Ces montants sont inventés pour illustrer la méthode, ce ne sont ni des tarifs Kolya ni des prix de marché."
+          ],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Ajoutez le temps de votre équipe : répondre aux questions, fournir des exemples, tester, corriger. Une agence qui n'en parle pas l'a oublié, ou préfère que vous le découvriez.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Données personnelles : ce qui doit être écrit avant de commencer",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Si l'outil manipule des noms, des numéros ou des messages de votre clientèle, l'agence agit le plus souvent comme sous-traitant au sens du RGPD. Un contrat écrit, ou un autre acte juridique, est alors obligatoire entre vous et elle [2]. La CNIL déconseille de commencer la prestation avant de l'avoir signé [3].",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "liste",
+          "texte": "Vérifiez que ce contrat traite au moins ces points :",
+          "elements": [
+            "l'objet, la durée et la finalité du traitement, avec les obligations de chacun [3] ;",
+            "la restitution et la destruction des données en fin de contrat [3] ;",
+            "les autres prestataires de la chaîne, dont le fournisseur du modèle d'IA : la responsabilité de vérifier leurs garanties reste la vôtre [2] ;",
+            "la localisation réelle des données, surtout si l'outil repose sur des services de cloud [3]."
+          ],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Autre point à prévoir si l'outil parle à votre clientèle : depuis le 2 août 2026, les chatbots et autres systèmes interactifs doivent indiquer aux gens qu'ils ont affaire à une IA [4]. Demandez à l'agence comment elle l'affiche. Pour le reste, voyez [les règles RGPD à connaître](/blog/rgpd-ia-pme/).",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "À qui appartient l'outil une fois payé ?",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "C'est la question la plus oubliée, et la réponse surprend. Pour un logiciel réalisé sur commande, payer ne suffit pas : le client n'acquiert pas les droits sur l'œuvre, sauf contrat de licence ou de cession [5]. Et une cession de droits d'auteur doit être rédigée par écrit, en énumérant les droits cédés [6].",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Vous n'avez pas toujours besoin d'être propriétaire. Une licence peut suffire, à condition de pouvoir continuer à utiliser l'outil, le faire modifier par quelqu'un d'autre et récupérer vos données. Faites relire cette clause par un avocat si l'outil devient central dans votre activité.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "liste",
+          "texte": "Dans tous les cas, demandez que soient à votre nom :",
+          "elements": [
+            "les comptes chez les fournisseurs techniques, avec votre moyen de paiement ;",
+            "le nom de domaine et le numéro de téléphone utilisés ;",
+            "les consignes données à l'IA et la documentation, dans un format lisible sans l'agence."
+          ],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Choisir en cinq étapes",
+      "blocs": [
+        {
+          "type": "etapes",
+          "texte": "Comptez deux à trois semaines, sans y passer vos soirées.",
+          "elements": [
+            "**Écrivez le problème en trois lignes** : la tâche, qui la fait, le temps qu'elle prend. Pas de solution à ce stade.",
+            "**Rencontrez deux ou trois prestataires**, avec les huit questions du tableau. Au-delà, vous comparerez des souvenirs.",
+            "**Donnez à chacun les mêmes dix cas réels**, noms effacés, dont deux ou trois tordus. Regardez ce qui se passe sur les cas difficiles.",
+            "**Commencez petit** : une seule tâche, un critère de réussite chiffré par vous, une date de bilan.",
+            "**Relisez la sortie avant le prix** : préavis, restitution des données, propriété. C'est là que se cachent les mauvaises surprises."
+          ],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Si aucune offre ne vous convainc, attendre est une décision valable. Le problème écrit à la première étape vous servira de toute façon.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Combien de temps faut-il pour choisir une agence IA ?",
+      "reponse": "Deux à trois semaines suffisent en général pour un premier projet limité : quelques jours pour décrire le problème, deux ou trois rendez-vous, puis un essai sur vos propres cas. Méfiez-vous d'une remise qui expire le lendemain."
+    },
+    {
+      "question": "Agence IA ou indépendant : que choisir ?",
+      "reponse": "Un indépendant convient bien à un outil simple et bien délimité. Une agence se justifie quand il faut plusieurs compétences ou une continuité dans le temps. Dans les deux cas, demandez qui reprend le projet en cas d'absence, et exigez une documentation."
+    },
+    {
+      "question": "Faut-il choisir une agence spécialisée dans son métier ?",
+      "reponse": "C'est un avantage quand votre activité suit des règles particulières, comme la santé ou le droit. Ailleurs, la capacité à comprendre votre façon de travailler compte davantage. Testez-la sur vos cas réels plutôt que sur une liste de références."
+    },
+    {
+      "question": "Que faire si l'agence refuse un essai sur mes propres cas ?",
+      "reponse": "Demandez pourquoi. Un essai a un coût, il peut donc être limité ou facturé, et c'est normal. En revanche, une agence qui ne veut montrer que sa démonstration préparée ne vous donne pas de quoi décider."
+    }
+  ],
+  "cta_titre": "Mettez-nous *à l'épreuve*",
+  "cta_texte": "Venez à l'audit gratuit de 45 minutes avec les huit questions de cet article et posez-les-nous. Si un logiciel du commerce ou une autre agence vous convient mieux, nous vous le dirons.",
+  "sources": [
+    {
+      "url": "https://www.insee.fr/fr/statistiques/fichier/version-html/9025878/IP2120.pdf",
+      "titre": "Les technologies de l'information et de la communication dans les entreprises en 2025",
+      "editeur": "Insee",
+      "extraits": [
+        {
+          "affirmation": "71 % des entreprises qui n'utilisent pas l'IA n'en voient pas l'utilité",
+          "citation": "indiquent pour 71 % qu'elles n'en voient pas l'utilité"
+        },
+        {
+          "affirmation": "Les entreprises achètent surtout des logiciels prêts à l'emploi",
+          "citation": "l'achat de logiciels ou systèmes du commerce prêts à l'emploi"
+        }
+      ]
+    },
+    {
+      "url": "https://cnil.fr/fr/node/167268",
+      "titre": "Responsable du traitement, sous-traitants : comment bien identifier son rôle ?",
+      "editeur": "CNIL",
+      "extraits": [
+        {
+          "affirmation": "Le contrat écrit est obligatoire",
+          "citation": "Un contrat écrit, ou un autre acte juridique, est obligatoire entre le responsable et le sous-traitant."
+        },
+        {
+          "affirmation": "La vérification des garanties reste au responsable",
+          "citation": "la responsabilité de vérifier ces garanties incombent toujours au responsable du traitement"
+        }
+      ]
+    },
+    {
+      "url": "https://cnil.fr/fr/securite-gerer-la-sous-traitance",
+      "titre": "Sécurité : Gérer la sous-traitance",
+      "editeur": "CNIL",
+      "extraits": [
+        {
+          "affirmation": "Contenu du contrat",
+          "citation": "l'objet, la durée, la finalité du traitement ainsi que les obligations des parties"
+        },
+        {
+          "affirmation": "Fin de contrat",
+          "citation": "les conditions de restitution et de destruction des données en fin du contrat"
+        },
+        {
+          "affirmation": "Ne pas commencer sans contrat",
+          "citation": "Entamer la prestation de sous-traitance sans avoir signé un contrat avec le prestataire"
+        },
+        {
+          "affirmation": "Localisation",
+          "citation": "sans garantie quant à la localisation géographique effective des données"
+        }
+      ]
+    },
+    {
+      "url": "https://digital-strategy.ec.europa.eu/fr/news/commission-starts-enforcing-ai-act-rules-and-new-transparency-requirements-2-august",
+      "titre": "La Commission commence à faire appliquer les règles de la législation sur l'IA et les nouvelles exigences de transparence le 2 août",
+      "editeur": "Commission européenne",
+      "extraits": [
+        {
+          "affirmation": "Les chatbots doivent se signaler",
+          "citation": "obligeant certains systèmes d'IA à informer les utilisateurs lorsqu'ils interagissent avec l'IA"
+        },
+        {
+          "affirmation": "Date",
+          "citation": "À partir du 2 août 2026"
+        }
+      ]
+    },
+    {
+      "url": "https://www.normandie-univ.fr/wp-content/uploads/sites/72/2020/11/La_protection_des_logiciels.pdf",
+      "titre": "La protection des logiciels",
+      "editeur": "Normandie Université",
+      "extraits": [
+        {
+          "affirmation": "Le client n'acquiert pas les droits sur une commande",
+          "citation": "le client n'acquiert aucunement les droits sur l'œuvre"
+        },
+        {
+          "affirmation": "Il faut une licence ou une cession",
+          "citation": "il faut conclure un contrat de licence ou de cession"
+        }
+      ]
+    },
+    {
+      "url": "https://www.justice.fr/fiche/contrat-cession-droits-auteur",
+      "titre": "Contrat de cession de droits d'auteur",
+      "editeur": "Justice.fr",
+      "extraits": [
+        {
+          "affirmation": "La cession est écrite et énumère les droits",
+          "citation": "doit être rédigé par écrit et doit énumérer limitativement les droits cédés"
+        }
+      ]
+    }
+  ],
+  "publie_le": "2026-06-19",
+  "modifie_le": "2026-12-31"
+}
