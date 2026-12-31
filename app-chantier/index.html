@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1" />
-<title>Application de chantier pour iPhone, iPad et ordinateur — Kolya</title>
-<meta name="description" content="Devis sur plan, relevé de cotes, planning et factures dans une seule app, adaptée à votre entreprise du bâtiment. Sur iPhone, iPad et ordinateur." />
+<title>Application de devis et de suivi de chantier — Kolya</title>
+<meta name="description" content="Devis plus rapide, compte rendu avec photos, commandes, factures et réception : une seule app pour les entreprises du bâtiment, sur iPhone, iPad et ordinateur." />
 <meta name="theme-color" content="#C5F548" />
 <meta name="robots" content="index,follow,max-image-preview:large" />
 <link rel="icon" type="image/png" href="../assets/kolya-mark.png" />
@@ -12,12 +12,12 @@
 <meta property="og:type" content="website" />
 <meta property="og:locale" content="fr_FR" />
 <meta property="og:site_name" content="Kolya" />
-<meta property="og:title" content="Votre chantier tient dans une app" />
-<meta property="og:description" content="Devis sur plan, relevé de cotes, planning et factures dans une seule app, adaptée à votre entreprise du bâtiment. Sur iPhone, iPad et ordinateur." />
+<meta property="og:title" content="Vos devis, sans y passer la soirée" />
+<meta property="og:description" content="Devis plus rapide, compte rendu avec photos, commandes, factures et réception : une seule app pour les entreprises du bâtiment, sur iPhone, iPad et ordinateur." />
 <meta property="og:url" content="https://www.kolya.fr/app-chantier/" />
-<meta property="og:image" content="https://www.kolya.fr/assets/app-chantier-landing-og.jpg" />
+<meta property="og:image" content="https://www.kolya.fr/assets/app-chantier-devis-og.jpg" />
 <meta name="twitter:card" content="summary_large_image" />
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Faut-il abandonner nos logiciels actuels ?", "acceptedAnswer": {"@type": "Answer", "text": "Non. On commence par ce qui vous prend le plus de temps, par exemple le devis ou le relevé. Le reste peut suivre, ou rester comme il est."}}, {"@type": "Question", "name": "Sur quels appareils ça marche ?", "acceptedAnswer": {"@type": "Answer", "text": "Sur iPhone, iPad et ordinateur, avec le même compte. L'app s'ouvre dans le navigateur et s'ajoute à l'écran d'accueil : il n'y a rien à télécharger sur l'App Store."}}, {"@type": "Question", "name": "Mes ouvriers devront-ils apprendre un logiciel ?", "acceptedAnswer": {"@type": "Answer", "text": "Non. Ils scannent le QR code affiché dans la pièce et voient leurs tâches, les photos et les plans. Sans compte, et sans voir vos prix."}}, {"@type": "Question", "name": "L'IA peut-elle se tromper ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui, comme tout le monde. Elle propose, vous relisez, vous validez. Elle ne peut ni modifier un devis signé, ni supprimer quoi que ce soit."}}, {"@type": "Question", "name": "Combien ça coûte ?", "acceptedAnswer": {"@type": "Answer", "text": "Le prix dépend de ce que l'on adapte pour vous. Il vous est donné après l'audit gratuit, une fois vos besoins connus."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Faut-il abandonner nos logiciels actuels ?", "acceptedAnswer": {"@type": "Answer", "text": "Non. On commence par ce qui vous prend le plus de temps, par exemple le devis ou le compte rendu. Le reste peut suivre, ou rester comme il est."}}, {"@type": "Question", "name": "Sur quels appareils ça marche ?", "acceptedAnswer": {"@type": "Answer", "text": "Sur iPhone, iPad et ordinateur, avec le même compte. L'app s'ouvre dans le navigateur et s'ajoute à l'écran d'accueil : il n'y a rien à télécharger sur l'App Store."}}, {"@type": "Question", "name": "Mes ouvriers devront-ils apprendre un logiciel ?", "acceptedAnswer": {"@type": "Answer", "text": "Non. Ils scannent le QR code affiché dans la pièce et voient leurs tâches, les photos et les plans. Sans compte, et sans voir vos prix."}}, {"@type": "Question", "name": "L'IA peut-elle se tromper ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui, comme tout le monde. Elle propose, vous relisez, vous validez. Elle ne peut ni modifier un devis signé, ni supprimer quoi que ce soit."}}, {"@type": "Question", "name": "Combien ça coûte ?", "acceptedAnswer": {"@type": "Answer", "text": "Le prix dépend de ce que l'on adapte pour vous. Il vous est donné après l'audit gratuit, une fois vos besoins connus."}}]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500&display=swap" />
@@ -27,9 +27,34 @@
 .tete { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.12fr); gap: clamp(32px, 5vw, 80px); align-items: center; padding-top: 28px; }
 .tete h1 { font-size: clamp(42px, 5.4vw, 84px); line-height: 1; letter-spacing: -.045em; }
 .tete .lede { font-size: clamp(18px, 1.4vw, 21px); margin-top: 26px; max-width: 27em; }
-.tete-vue { position: relative; padding: 0 0 clamp(40px, 5vw, 72px) clamp(40px, 7vw, 110px); }
-.tete-vue > img { width: 100%; aspect-ratio: 5 / 6; max-height: 74vh; object-fit: cover; object-position: 48% 50%; }
-.tete-vue .iphone { position: absolute; left: 0; bottom: 0; width: 37%; max-width: 250px; }
+.tete-vue { position: relative; }
+.tete-vue > img { width: 100%; object-fit: cover; }
+.tete-vue { padding: 0 0 clamp(48px, 6vw, 96px) clamp(28px, 5vw, 80px); }
+.tete-vue .ipad { position: absolute; left: 0; bottom: 0; width: 84%; }
+.tete-vue > img { aspect-ratio: 1; max-height: 68vh; object-position: 48% 20%; }
+.scene-lots { align-self: stretch; background: #E4E2D8; display: grid; align-items: center; padding: clamp(24px, 3vw, 48px); }
+.scene-lots img, .scene-cmd img { padding: 14px; background: #FCFCF8; border-radius: 14px; box-shadow: 0 18px 44px -18px rgba(14,14,12,.35); }
+.scene-voix { height: clamp(300px, 31vw, 440px); background: #DCE5E0; display: grid; align-items: center; padding: clamp(28px, 4vw, 64px); }
+.scene-voix p { font: 400 clamp(28px, 3vw, 44px)/1.18 var(--titres); letter-spacing: -.03em; color: var(--encre); text-wrap: balance; }
+.scene-cmd, .scene-acte, .scene-plan, .scene-cotes { height: clamp(280px, 28vw, 400px); overflow: hidden; display: grid; align-items: center; }
+.scene-cmd { background: #EADFD2; padding: 0 0 0 clamp(20px, 3vw, 44px); justify-items: start; }
+.scene-cmd img { width: 860px; max-width: none; border-radius: 14px 0 0 14px; }
+.scene-acte { background: #DCE1E8; align-items: start; padding: clamp(16px, 1.6vw, 24px) clamp(28px, 6.4vw, 104px) 0; }
+.scene-acte img { box-shadow: 0 10px 50px -12px rgba(14,14,12,.3); }
+.scene-plan { background: #FBFBF6; }
+.scene-cotes { background: #0E0E0C; }
+.scene-cotes .clip, .scene-cotes video { height: 100%; }
+.scene-cotes video { object-fit: cover; object-position: 38% 50%; }
+.reste { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(24px, 3.4vw, 56px); margin-top: clamp(32px, 4vw, 56px); }
+.reste p { margin-top: 8px; max-width: 26em; }
+.rendu { background: #EDF3DC; overflow: hidden; }
+.rendu-grille { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: clamp(32px, 6vw, 96px); align-items: center; padding-top: clamp(56px, 6vw, 96px); padding-bottom: clamp(56px, 6vw, 96px); }
+.rendu-texte p { margin-top: 24px; max-width: 30em; font-size: clamp(17px, 1.3vw, 19px); }
+.rendu-vue { position: relative; aspect-ratio: 1.12; }
+.rendu-vue > img { position: absolute; width: 54%; box-shadow: 0 18px 50px -18px rgba(14,14,12,.35); }
+.rendu-vue .dessous { right: 0; top: 0; }
+.rendu-vue .dessus { left: 27%; top: 7%; }
+.rendu-vue .iphone { position: absolute; left: 0; bottom: 0; width: 29%; }
 .appareil-texte p { margin-top: 8px; max-width: 30em; }
 .etal { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(16px, 1.7vw, 24px); }
 .etal article { background: #F3F2EC; display: flex; flex-direction: column; justify-content: space-between; overflow: hidden; }
@@ -44,8 +69,6 @@
 .scene-fenetre .prix { position: absolute; left: clamp(16px, 2vw, 32px); bottom: clamp(16px, 2.4vw, 36px); width: min(36%, 290px); border-radius: 12px; box-shadow: 0 18px 44px -14px rgba(14,14,12,.32); }
 .scene-devis { height: clamp(300px, 31vw, 440px); overflow: hidden; padding: clamp(28px, 3.4vw, 52px) clamp(28px, 5vw, 80px) 0; background: #E4E2D8; }
 .scene-devis img { width: 100%; padding: 0 6%; background: #fff; box-shadow: 0 10px 50px -12px rgba(14,14,12,.3); }
-.scene-taches { height: clamp(300px, 31vw, 440px); overflow: hidden; background: #DCE5E0; display: flex; align-items: center; padding-left: clamp(24px, 3vw, 48px); }
-.scene-taches img { width: 780px; max-width: none; padding: 14px 18px; background: #FCFCF8; border-radius: 14px 0 0 14px; box-shadow: 0 18px 44px -18px rgba(14,14,12,.35); }
 .scene-factures { background: #E6E3EA; align-self: stretch; display: grid; align-items: center; padding: clamp(24px, 3.4vw, 56px); }
 .scene-factures img { width: 100%; padding: 14px 18px; background: #FCFCF8; border-radius: 14px; box-shadow: 0 18px 44px -18px rgba(14,14,12,.35); }
 .ouvrier { background: var(--encre); color: #D5D5D0; overflow: hidden; }
@@ -72,7 +95,7 @@
 .lien { color: var(--encre); font-weight: 500; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 5px; text-decoration-color: var(--citron-vif); }
 .apres-cases { margin-top: 32px; }
 @media (max-width: 860px) {
-  .ouvrier-grille, .etal, .etal .large, .etal .inverse, .tete, .methode .cases { grid-template-columns: minmax(0, 1fr); }
+  .ouvrier-grille, .rendu-grille, .reste, .etal, .etal .large, .etal .inverse, .tete, .methode .cases { grid-template-columns: minmax(0, 1fr); }
   .etal .inverse .mots { order: 0; }
   .ouvrier-vue { padding-right: 32%; }
   .ouvrier-vue .iphone { width: 38%; bottom: -8%; }
@@ -84,10 +107,16 @@
   .scene-factures img { width: 620px; max-width: none; border-radius: 14px 0 0 14px; }
   .scene-fenetre { padding: 20px 20px 200px; }
   .scene-fenetre .prix { width: min(80%, 270px); left: 20px; bottom: 20px; }
-  .scene-taches, .scene-devis { height: auto; max-height: 330px; }
-  .scene-taches { padding-block: 32px; }
-  .scene-taches img { width: 640px; }
-  .tete-vue > img { aspect-ratio: 1; }
+        .tete-vue > img { max-height: none; }
+  .rendu-texte { order: -1; }
+  .rendu-vue .iphone .clip { padding: 5px; border-radius: 24px; }
+  .rendu-vue .iphone video { border-radius: 19px; }
+  .rendu-vue .iphone .clip::before { top: 9px; height: 10px; }
+  .rendu-vue .clip-bouton { right: 10px; bottom: 12px; }
+  .scene-lots { padding-right: 0; overflow: hidden; justify-items: start; }
+  .scene-lots img { width: 700px; max-width: none; border-radius: 14px 0 0 14px; }
+  .scene-voix, .scene-cmd, .scene-plan { height: 260px; }
+  .scene-cmd img { width: 680px; }
 }
 </style>
 </head>
@@ -98,10 +127,10 @@
   <div class="nav-inner">
     <a href="../" class="brand" aria-label="Accueil Kolya"><img src="../assets/kolya-logo.png" width="800" height="273" alt="Kolya · Agence d'intégration IA" /></a>
     <div class="nav-min">
-      <a href="#appareils">Les appareils</a>
+      <a href="#devis">Le devis</a>
+      <a href="#compte-rendu">Le compte rendu</a>
+      <a href="#suivi">Le suivi</a>
       <a href="#ouvrier">Les ouvriers</a>
-      <a href="#fonctions">Ce qu'elle fait</a>
-      <a href="#methode">Pour vous</a>
       <a href="#questions">Questions</a>
     </div>
     <a href="#contact" class="btn btn-lime btn-sm nav-cta" aria-label="Demander une démonstration gratuite"><span class="btn-label">Voir l'app</span><span class="btn-icon" aria-hidden="true"><svg><use href="#arr"/></svg></span></a>
@@ -111,25 +140,72 @@
 <main id="contenu">
 <header class="wrap tete">
   <div>
-    <h1>Votre chantier tient dans une app.</h1>
-    <p class="lede">Devis sur plan, relevé de cotes, planning, factures. Sur l'iPhone, l'iPad et l'ordinateur, avec le logo et les prix de votre entreprise.</p>
-    <div class="ctas"><a href="#contact" class="btn btn-lime">Demander une démonstration</a><a href="#appareils" class="btn btn-ghost">Voir l'app</a></div>
-    <p class="hero-note">45 minutes, gratuit, sans engagement.</p>
+    <h1>Vos devis, sans y passer la soirée.</h1>
+    <p class="lede">Une app pour les entreprises du bâtiment. Elle accélère le devis, fait le compte rendu avec vos photos et suit le chantier jusqu'à la réception.</p>
+    <div class="ctas"><a href="#contact" class="btn btn-lime">Demander une démonstration</a><a href="#devis" class="btn btn-ghost">Voir l'app</a></div>
+    <p class="hero-note">45 minutes, gratuit, sans engagement. Sur iPhone, iPad et ordinateur.</p>
   </div>
   <div class="tete-vue">
-    <img src="../assets/hero-electricien.jpg" width="1376" height="768" fetchpriority="high" alt="Artisan debout dans un appartement en travaux, son téléphone à la main" />
-    <div class="iphone"><span class="clip"><video src="../assets/video/app-chantier-iphone.mp4" poster="../assets/video/app-chantier-iphone.webp" width="720" height="1558" muted loop playsinline preload="none" aria-label="Vidéo sur iPhone : une mesure est glissée sur la photo d'une fenêtre"></video></span></div>
+    <img src="../assets/hero-electricien.jpg" width="1376" height="768" fetchpriority="high" alt="Artisan dans un appartement en travaux" />
+    <div class="ipad"><span class="clip"><video src="../assets/video/app-chantier-ipad.mp4" poster="../assets/video/app-chantier-ipad.webp" width="1400" height="972" muted loop playsinline preload="none" aria-label="Vidéo sur iPad : on touche le plan pour poser des spots, chacun s'ajoute au devis"></video></span></div>
   </div>
 </header>
 
-<section class="bloc" id="appareils">
+<section class="bloc fonctions" id="devis">
   <div class="wrap">
-    <h2 class="bloc-tete">La même app, du chantier au bureau.</h2>
-    <div class="appareils">
-      <div><div class="iphone"><span class="clip"><video src="../assets/video/app-chantier-iphone.mp4" poster="../assets/video/app-chantier-iphone.webp" width="720" height="1558" muted loop playsinline preload="none" aria-label="Vidéo sur iPhone : une mesure est glissée sur la photo d'une fenêtre"></video></span></div><div class="appareil-texte"><h3>Sur le chantier, l'iPhone</h3><p>On photographie, on mesure, on dicte. La cote est posée sur la photo avant de quitter la pièce.</p></div></div>
-      <div><div class="ipad"><span class="clip"><video src="../assets/video/app-chantier-ipad.mp4" poster="../assets/video/app-chantier-ipad.webp" width="1400" height="972" muted loop playsinline preload="none" aria-label="Vidéo sur iPad : des spots sont posés au doigt sur le plan de l'appartement"></video></span></div><div class="appareil-texte"><h3>Chez le client, l'iPad</h3><p>On pose les prises et les spots sur le plan, avec lui. Le devis se remplit en même temps.</p></div></div>
-      <div><div class="ordi"><span class="clip"><video src="../assets/video/app-chantier-ordi.mp4" poster="../assets/video/app-chantier-ordi.webp" width="1440" height="900" muted loop playsinline preload="none" aria-label="Vidéo sur ordinateur : un lot du planning est décalé et les suivants se recalent"></video></span></div><div class="appareil-texte"><h3>Au bureau, l'ordinateur</h3><p>On ajuste le planning, on suit la marge, on envoie le devis. Tout ce qui a été saisi dehors est déjà là.</p></div></div>
+    <h2 class="bloc-tete">Le devis se remplit pendant que vous parlez du projet.</h2>
+    <div class="etal">
+      <article class="large"><div class="mots"><h3>Touchez le plan, la ligne s'ajoute</h3><p>Une prise posée sur le plan, et la quantité, la pièce et le prix suivent. Pour un sol ou un mur, la surface est déjà calculée. La marge reste visible, lot par lot.</p></div>
+        <div class="scene-lots"><img src="../assets/app-chantier-lots.webp" width="1448" height="402" loading="lazy" alt="Six lots de travaux, chacun avec son prix d'achat, sa marge et son prix de vente" /></div></article>
+      <article><div class="scene-voix"><p>«&nbsp;Parquet chêne dans les deux chambres, avec 8&nbsp;% de chutes.&nbsp;»</p></div>
+        <div class="mots"><h3>Dictez, les lignes se préparent</h3><p>L'app retrouve les pièces et leurs surfaces. Pour une salle de bain ou une cuisine, quelques questions suffisent à préparer toutes les lignes.</p></div></article>
+      <article><div class="scene-devis"><img src="../assets/app-chantier-pdf.webp" width="1300" height="1083" loading="lazy" alt="Devis au logo de l'entreprise, avec les lots et les prix" /></div>
+        <div class="mots"><h3>Le PDF du sous-traitant devient votre devis</h3><p>Déposez-le sur le bon lot. L'IA lit les lignes, vous réglez la marge et vous relisez. Le client reçoit un document à votre logo et signe en ligne.</p></div></article>
+      <article class="large"><div class="mots"><h3>Dessinez la fenêtre, le prix suit</h3><p>Forme, vantaux, petits bois, couleur : le dessin coté change à l'écran. Le tarif du fournisseur, la pose et votre marge donnent le prix.</p></div>
+        <div class="scene-fenetre"><span class="clip"><video src="../assets/video/app-chantier-dessin.mp4" poster="../assets/video/app-chantier-dessin.webp" width="1058" height="904" muted loop playsinline preload="none" aria-label="Vidéo : le dessin coté d'une porte-fenêtre change de forme et de couleur"></video></span><img class="prix" src="../assets/app-chantier-prix.webp" width="760" height="388" loading="lazy" alt="Prix de vente 4 631 euros hors taxes, avec le détail de la fourniture, de la pose et de la marge" /></div></article>
     </div>
+  </div>
+</section>
+
+<section class="bloc" id="compte-rendu">
+  <div class="rendu">
+    <div class="wrap rendu-grille">
+      <div class="rendu-vue">
+        <img class="dessous" src="../assets/app-chantier-rapport-2.webp" width="900" height="1273" loading="lazy" alt="Page du compte rendu : raccord sous évier, en cours, avec le nom du plombier et l'échéance" />
+        <img class="dessus" src="../assets/app-chantier-rapport-1.webp" width="900" height="1273" loading="lazy" alt="Page du compte rendu : cheminée entourée en rouge, à faire, avec le nom du peintre et l'échéance" />
+        <div class="iphone"><span class="clip"><video src="../assets/video/app-chantier-compte-rendu.mp4" poster="../assets/video/app-chantier-compte-rendu.webp" width="720" height="1558" muted loop playsinline preload="none" aria-label="Vidéo sur iPhone : on entoure une cheminée sur la photo, puis on ajoute une flèche"></video></span></div>
+      </div>
+      <div class="rendu-texte">
+        <h2>Le compte rendu est prêt en sortant du chantier.</h2>
+        <p>Vous photographiez, vous entourez, vous dictez la remarque. Chacune a sa pièce, son responsable et sa date.</p>
+        <p>Le rapport sort en PDF, avec les photos, les tâches et leur place sur le plan. Une fois le travail repris, la photo d'avant et celle d'après se retrouvent côte à côte.</p>
+        <p>Votre client peut aussi consulter les photos et les tâches par un lien.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="bloc fonctions" id="suivi">
+  <div class="wrap">
+    <h2 class="bloc-tete">Ensuite, elle suit le chantier jusqu'à la réception.</h2>
+    <div class="etal">
+      <article><div class="scene-cmd"><img src="../assets/app-chantier-commandes.webp" width="1682" height="481" loading="lazy" alt="Quatre commandes : à commander, commandée, réceptionnée, livrée" /></div>
+        <div class="mots"><h3>Commandes</h3><p>Du besoin dans une pièce jusqu'à la livraison, fournisseur par fournisseur.</p></div></article>
+      <article><div class="scene-acte"><img src="../assets/app-chantier-reception.webp" width="1100" height="790" loading="lazy" alt="Procès-verbal de réception avec trois réserves, dont une levée" /></div>
+        <div class="mots"><h3>Réception</h3><p>Le procès-verbal et ses réserves se signent sur place ou à distance. Chaque réserve levée est cochée.</p></div></article>
+      <article class="large inverse"><div class="mots"><h3>Factures</h3><p>L'IA relève le fournisseur, les montants et la TVA. Vous validez, et la facture rejoint son chantier. L'app signale un doublon ou un RIB qui a changé.</p></div>
+        <div class="scene-factures"><img src="../assets/app-chantier-factures-pres.webp" width="1304" height="529" loading="lazy" alt="Cinq factures, avec leur montant et leur chantier" /></div></article>
+      <article><div class="scene-plan"><span class="clip"><video src="../assets/video/app-chantier-planning.mp4" poster="../assets/video/app-chantier-planning.webp" width="1440" height="592" muted loop playsinline preload="none" aria-label="Vidéo : la maçonnerie est décalée, tous les lots suivants se recalent"></video></span></div>
+        <div class="mots"><h3>Planning</h3><p>Un lot prend du retard, les suivants se décalent. Vous voyez les conséquences le jour même.</p></div></article>
+      <article><div class="scene-cotes"><span class="clip"><video src="../assets/video/app-chantier-releve.mp4" poster="../assets/video/app-chantier-releve.webp" width="1440" height="780" muted loop playsinline preload="none" aria-label="Vidéo : une mesure est glissée sur sa cote, sur la photo d'une fenêtre"></video></span></div>
+        <div class="mots"><h3>Prises de cotes</h3><p>Sur une photo, un plan ou un croquis. Le menuisier reçoit un rapport coté, pièce par pièce.</p></div></article>
+    </div>
+    <div class="reste">
+      <div><h3>Sous-traitance</h3><p>Contrats préparés et signés à distance, devis et règlements suivis.</p></div>
+      <div><h3>Marge</h3><p>Ventes, dépenses, acomptes reçus et reste à payer, chantier par chantier.</p></div>
+      <div><h3>Mails</h3><p>L'assistant propose des tâches à partir de vos mails. Vous gardez celles qui comptent.</p></div>
+    </div>
+    <p class="apres-cases"><a class="lien" href="../cas-clients/application-gestion-chantier/">Voir toute l'app, écran par écran</a></p>
   </div>
 </section>
 
@@ -150,30 +226,13 @@
   </div>
 </section>
 
-<section class="bloc fonctions" id="fonctions">
+<section class="bloc" id="appareils">
   <div class="wrap">
-    <h2 class="bloc-tete">Le travail du soir, fait dans la journée.</h2>
-    <div class="etal">
-      <article class="large"><div class="mots"><h3>Dessinez la fenêtre, le prix suit</h3><p>Forme, vantaux, petits bois, couleur : le dessin coté change à l'écran. Le tarif du fournisseur, la pose et votre marge donnent le prix.</p></div>
-        <div class="scene-fenetre"><span class="clip"><video src="../assets/video/app-chantier-dessin.mp4" poster="../assets/video/app-chantier-dessin.webp" width="1058" height="904" muted loop playsinline preload="none" aria-label="Vidéo : le dessin coté d'une porte-fenêtre change de forme et de couleur"></video></span><img class="prix" src="../assets/app-chantier-prix.webp" width="760" height="388" loading="lazy" alt="Prix de vente 4 631 euros hors taxes, avec le détail de la fourniture, de la pose et de la marge" /></div></article>
-      <article><div class="scene-devis"><img src="../assets/app-chantier-pdf.webp" width="1300" height="1083" loading="lazy" alt="Devis au logo de l'entreprise, avec les lots et les prix" /></div>
-        <div class="mots"><h3>Le PDF du sous-traitant devient votre devis</h3><p>Déposez-le sur le bon lot. L'IA lit les lignes, vous réglez la marge et vous relisez. Le client signe en ligne.</p></div></article>
-      <article><div class="scene-taches"><img src="../assets/app-chantier-taches.webp" width="1476" height="467" loading="lazy" alt="Liste de tâches, dont deux nées d'un mail" /></div>
-        <div class="mots"><h3>Vos mails deviennent des tâches</h3><p>L'assistant propose une liste, vous gardez ce qui compte. Chaque tâche rejoint son chantier, avec un lien vers le mail d'origine.</p></div></article>
-      <article class="large inverse"><div class="mots"><h3>Les factures trouvent leur chantier</h3><p>L'IA relève le fournisseur, les montants et la TVA. Vous validez. L'app signale une facture déjà enregistrée ou un RIB qui a changé.</p></div>
-        <div class="scene-factures"><img src="../assets/app-chantier-factures-pres.webp" width="1304" height="529" loading="lazy" alt="Cinq factures, avec leur montant et leur chantier" /></div></article>
-    </div>
-    <p class="apres-cases"><a class="lien" href="../cas-clients/application-gestion-chantier/">Voir toute l'app, écran par écran</a></p>
-  </div>
-</section>
-
-<section class="bloc">
-  <div class="wrap deux-col">
-    <h2 class="fixe">Chacun reçoit ce qu'il lui faut.</h2>
-    <div>
-      <div class="pain"><h3>Un lien pour le client</h3><p>Il lit et signe son devis à distance. La signature est horodatée et verrouille le document.</p></div>
-      <div class="pain"><h3>Un rapport pour le menuisier</h3><p>Les photos cotées partent en PDF, pièce par pièce, situées sur le plan.</p></div>
-      <div class="pain"><h3>La marge sous les yeux du dirigeant</h3><p>Ventes, dépenses, acomptes reçus et reste à payer, chantier par chantier.</p></div>
+    <h2 class="bloc-tete">La même app, du chantier au bureau.</h2>
+    <div class="appareils">
+      <div><div class="iphone"><span class="clip"><video src="../assets/video/app-chantier-iphone.mp4" poster="../assets/video/app-chantier-iphone.webp" width="720" height="1558" muted loop playsinline preload="none" aria-label="Vidéo sur iPhone : une mesure est glissée sur la photo d'une fenêtre"></video></span></div><div class="appareil-texte"><h3>Sur le chantier, l'iPhone</h3><p>On photographie, on mesure, on dicte. La cote est posée sur la photo avant de quitter la pièce.</p></div></div>
+      <div><div class="ipad"><span class="clip"><video src="../assets/video/app-chantier-ipad.mp4" poster="../assets/video/app-chantier-ipad.webp" width="1400" height="972" muted loop playsinline preload="none" aria-label="Vidéo sur iPad : des spots sont posés au doigt sur le plan de l'appartement"></video></span></div><div class="appareil-texte"><h3>Chez le client, l'iPad</h3><p>On pose les prises et les spots sur le plan, avec lui. Le devis se remplit en même temps.</p></div></div>
+      <div><div class="ordi"><span class="clip"><video src="../assets/video/app-chantier-ordi.mp4" poster="../assets/video/app-chantier-ordi.webp" width="1440" height="900" muted loop playsinline preload="none" aria-label="Vidéo sur ordinateur : un lot du planning est décalé et les suivants se recalent"></video></span></div><div class="appareil-texte"><h3>Au bureau, l'ordinateur</h3><p>On ajuste le planning, on suit la marge, on envoie le devis. Tout ce qui a été saisi dehors est déjà là.</p></div></div>
     </div>
   </div>
 </section>
@@ -182,7 +241,7 @@
   <div class="wrap">
     <h2 class="bloc-tete">On l'adapte à votre entreprise.</h2>
     <div class="cases">
-      <article class="etape"><span class="etape-num">1</span><h3>On regarde votre journée</h3><p>Vos devis, vos relevés, vos relances. On repère ce qui vous prend le plus de temps.</p></article>
+      <article class="etape"><span class="etape-num">1</span><h3>On regarde votre journée</h3><p>Vos devis, vos comptes rendus, vos commandes. On repère ce qui vous prend le plus de temps.</p></article>
       <article class="etape"><span class="etape-num">2</span><h3>On règle l'app pour vous</h3><p>Votre logo, vos corps de métier, vos fournisseurs, vos prix. On retire ce qui ne vous sert pas.</p></article>
       <article class="etape"><span class="etape-num">3</span><h3>Vous l'essayez sur un vrai chantier</h3><p>On corrige avec vous ce qui accroche, puis on passe à la suite.</p></article>
     </div>
@@ -193,7 +252,7 @@
   <div class="wrap deux-col">
     <h2 class="fixe">Avant de vous décider.</h2>
     <div>
-      <details><summary>Faut-il abandonner nos logiciels actuels ?</summary><p>Non. On commence par ce qui vous prend le plus de temps, par exemple le devis ou le relevé. Le reste peut suivre, ou rester comme il est.</p></details><details><summary>Sur quels appareils ça marche ?</summary><p>Sur iPhone, iPad et ordinateur, avec le même compte. L'app s'ouvre dans le navigateur et s'ajoute à l'écran d'accueil : il n'y a rien à télécharger sur l'App Store.</p></details><details><summary>Mes ouvriers devront-ils apprendre un logiciel ?</summary><p>Non. Ils scannent le QR code affiché dans la pièce et voient leurs tâches, les photos et les plans. Sans compte, et sans voir vos prix.</p></details><details><summary>L'IA peut-elle se tromper ?</summary><p>Oui, comme tout le monde. Elle propose, vous relisez, vous validez. Elle ne peut ni modifier un devis signé, ni supprimer quoi que ce soit.</p></details><details><summary>Combien ça coûte ?</summary><p>Le prix dépend de ce que l'on adapte pour vous. Il vous est donné après l'audit gratuit, une fois vos besoins connus.</p></details>
+      <details><summary>Faut-il abandonner nos logiciels actuels ?</summary><p>Non. On commence par ce qui vous prend le plus de temps, par exemple le devis ou le compte rendu. Le reste peut suivre, ou rester comme il est.</p></details><details><summary>Sur quels appareils ça marche ?</summary><p>Sur iPhone, iPad et ordinateur, avec le même compte. L'app s'ouvre dans le navigateur et s'ajoute à l'écran d'accueil : il n'y a rien à télécharger sur l'App Store.</p></details><details><summary>Mes ouvriers devront-ils apprendre un logiciel ?</summary><p>Non. Ils scannent le QR code affiché dans la pièce et voient leurs tâches, les photos et les plans. Sans compte, et sans voir vos prix.</p></details><details><summary>L'IA peut-elle se tromper ?</summary><p>Oui, comme tout le monde. Elle propose, vous relisez, vous validez. Elle ne peut ni modifier un devis signé, ni supprimer quoi que ce soit.</p></details><details><summary>Combien ça coûte ?</summary><p>Le prix dépend de ce que l'on adapte pour vous. Il vous est donné après l'audit gratuit, une fois vos besoins connus.</p></details>
     </div>
   </div>
 </section>
@@ -237,7 +296,7 @@
 
             <div class="field">
               <label for="f-message">Votre situation en quelques lignes</label>
-              <textarea id="f-message" name="message" required maxlength="5000" placeholder="Votre métier, la taille de l'équipe, ce qui vous prend le plus de temps : les devis, les relevés, les factures..."></textarea>
+              <textarea id="f-message" name="message" required maxlength="5000" placeholder="Votre métier, la taille de l'équipe, ce qui vous prend le plus de temps : les devis, les comptes rendus, le suivi des commandes..."></textarea>
             </div>
 
             <input type="hidden" name="sector" value="app-chantier" />
@@ -248,7 +307,7 @@
 
             <div class="submit-row">
               <button type="submit" class="btn btn-dark">Demander ma démonstration</button>
-              <p>Réponse sous 24h ouvrées. Pas de démarchage, pas d'appel interminable.</p>
+              <p>Réponse sous 24h ouvrées. Gratuit et sans engagement.</p>
             </div>
           </form>
         </div>
