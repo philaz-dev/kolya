@@ -31,12 +31,36 @@
 .tete-vue > img { width: 100%; aspect-ratio: 5 / 6; max-height: 74vh; object-fit: cover; object-position: 48% 50%; }
 .tete-vue .iphone { position: absolute; left: 0; bottom: 0; width: 37%; max-width: 250px; }
 .appareil-texte p { margin-top: 8px; max-width: 30em; }
-.fonctions .cases { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-.fonction .media { aspect-ratio: 3 / 2; overflow: hidden; background: #F4F4F0; border-bottom: 1px solid var(--trait); }
-.fonction .media .clip, .fonction .media video, .fonction .media img { width: 100%; height: 100%; object-fit: cover; object-position: 0 0; }
-.fonction div + div { padding: clamp(24px, 2.8vw, 44px); }
-.fonction h3 { font-size: clamp(24px, 2.3vw, 34px); letter-spacing: -.025em; }
-.fonction p { margin-top: 14px; max-width: 36em; }
+.etal { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(16px, 1.7vw, 24px); }
+.etal article { background: #F3F2EC; display: flex; flex-direction: column; justify-content: space-between; overflow: hidden; }
+.etal .large { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 8fr); align-items: center; }
+.etal .inverse { grid-template-columns: minmax(0, 8fr) minmax(0, 5fr); }
+.etal .inverse .mots { order: 2; }
+.mots { padding: clamp(26px, 3.2vw, 52px); }
+.mots h3 { font-size: clamp(26px, 2.5vw, 37px); line-height: 1.12; letter-spacing: -.03em; }
+.mots p { margin-top: 16px; max-width: 30em; }
+.scene-fenetre { position: relative; background: #FBF8F3; align-self: stretch; display: grid; align-items: center; padding: clamp(20px, 2.6vw, 40px) clamp(20px, 2.6vw, 40px) clamp(20px, 2.6vw, 40px) 40%; }
+.scene-fenetre video { background: none; }
+.scene-fenetre .prix { position: absolute; left: clamp(16px, 2vw, 32px); bottom: clamp(16px, 2.4vw, 36px); width: min(36%, 290px); border-radius: 12px; box-shadow: 0 18px 44px -14px rgba(14,14,12,.32); }
+.scene-devis { height: clamp(300px, 31vw, 440px); overflow: hidden; padding: clamp(28px, 3.4vw, 52px) clamp(28px, 5vw, 80px) 0; background: #E4E2D8; }
+.scene-devis img { width: 100%; padding: 0 6%; background: #fff; box-shadow: 0 10px 50px -12px rgba(14,14,12,.3); }
+.scene-taches { height: clamp(300px, 31vw, 440px); overflow: hidden; background: #DCE5E0; display: flex; align-items: center; padding-left: clamp(24px, 3vw, 48px); }
+.scene-taches img { width: 780px; max-width: none; padding: 14px 18px; background: #FCFCF8; border-radius: 14px 0 0 14px; box-shadow: 0 18px 44px -18px rgba(14,14,12,.35); }
+.scene-factures { background: #E6E3EA; align-self: stretch; display: grid; align-items: center; padding: clamp(24px, 3.4vw, 56px); }
+.scene-factures img { width: 100%; padding: 14px 18px; background: #FCFCF8; border-radius: 14px; box-shadow: 0 18px 44px -18px rgba(14,14,12,.35); }
+.ouvrier { background: var(--encre); color: #D5D5D0; overflow: hidden; }
+.ouvrier-grille { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.12fr); gap: clamp(32px, 5vw, 80px); align-items: center; padding-top: clamp(56px, 6vw, 96px); padding-bottom: clamp(56px, 6vw, 96px); }
+.ouvrier h2 { color: #fff; }
+.ouvrier-texte > p { margin-top: 24px; max-width: 30em; font-size: clamp(17px, 1.3vw, 19px); }
+.ouvrier .essai { padding-top: 24px; border-top: 1px solid rgba(255,255,255,.22); }
+.ouvrier .essai strong, .ouvrier .lien { color: #fff; font-weight: 500; }
+.ouvrier .lien { display: inline-block; padding: 4px 0; }
+.ouvrier-vue { position: relative; padding: 0 22% 0 0; }
+.affiche { width: 100%; max-width: 480px; }
+.ouvrier-vue .iphone { position: absolute; right: 0; bottom: -5%; width: 42%; max-width: 250px; }
+.ouvrier-vue .iphone video { padding-top: 26px; background: #0A0A0A; }
+.ouvrier-vue .iphone .clip { outline: 1px solid rgba(255,255,255,.28); }
+@media (max-width: 860px) { .grand { display: none; } }
 .methode .cases { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .questions details { border-top: 1px solid var(--trait); }
 .questions details:last-child { border-bottom: 1px solid var(--trait); }
@@ -48,7 +72,21 @@
 .lien { color: var(--encre); font-weight: 500; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 5px; text-decoration-color: var(--citron-vif); }
 .apres-cases { margin-top: 32px; }
 @media (max-width: 860px) {
-  .tete, .fonctions .cases, .methode .cases { grid-template-columns: minmax(0, 1fr); }
+  .ouvrier-grille, .etal, .etal .large, .etal .inverse, .tete, .methode .cases { grid-template-columns: minmax(0, 1fr); }
+  .etal .inverse .mots { order: 0; }
+  .ouvrier-vue { padding-right: 32%; }
+  .ouvrier-vue .iphone { width: 38%; bottom: -8%; }
+  .ouvrier-vue .iphone .clip { padding: 5px; border-radius: 24px; }
+  .ouvrier-vue .iphone video { border-radius: 19px; padding-top: 14px; }
+  .ouvrier-vue .iphone .clip::before { top: 9px; height: 10px; }
+  .ouvrier-vue .clip-bouton { right: 10px; bottom: 12px; }
+  .scene-factures { padding-right: 0; overflow: hidden; justify-items: start; }
+  .scene-factures img { width: 620px; max-width: none; border-radius: 14px 0 0 14px; }
+  .scene-fenetre { padding: 20px 20px 200px; }
+  .scene-fenetre .prix { width: min(80%, 270px); left: 20px; bottom: 20px; }
+  .scene-taches, .scene-devis { height: auto; max-height: 330px; }
+  .scene-taches { padding-block: 32px; }
+  .scene-taches img { width: 640px; }
   .tete-vue > img { aspect-ratio: 1; }
 }
 </style>
@@ -61,6 +99,7 @@
     <a href="../" class="brand" aria-label="Accueil Kolya"><img src="../assets/kolya-logo.png" width="800" height="273" alt="Kolya · Agence d'intégration IA" /></a>
     <div class="nav-min">
       <a href="#appareils">Les appareils</a>
+      <a href="#ouvrier">Les ouvriers</a>
       <a href="#fonctions">Ce qu'elle fait</a>
       <a href="#methode">Pour vous</a>
       <a href="#questions">Questions</a>
@@ -94,14 +133,35 @@
   </div>
 </section>
 
+<section class="bloc" id="ouvrier">
+  <div class="ouvrier">
+    <div class="wrap ouvrier-grille">
+      <div class="ouvrier-texte">
+        <h2>L'ouvrier scanne, il sait quoi faire.</h2>
+        <p>Une affiche est collée dans chaque pièce. Il la scanne avec son téléphone et voit ses tâches, les photos annotées et les fiches techniques.</p>
+        <p>Rien à installer, pas de compte, aucun prix visible. Vous changez une tâche au bureau, il la voit en actualisant la page.</p>
+        <p class="essai"><strong>Essayez.</strong> <span class="grand">Scannez cette affiche avec votre téléphone.</span> <a class="lien" href="qr/">Ouvrir la vue ouvrier</a></p>
+      </div>
+      <div class="ouvrier-vue">
+        <img class="affiche" src="../assets/app-chantier-affiche-qr.webp" width="1100" height="1556" loading="lazy" alt="Affiche à coller dans le séjour, avec un QR code à scanner pour voir les tâches de la pièce" />
+        <div class="iphone"><span class="clip"><video src="../assets/video/app-chantier-ouvrier.mp4" poster="../assets/video/app-chantier-ouvrier.webp" width="780" height="1688" muted loop playsinline preload="none" aria-label="Vidéo sur iPhone : la page de la pièce défile, avec une photo annotée puis les tâches à faire"></video></span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="bloc fonctions" id="fonctions">
   <div class="wrap">
     <h2 class="bloc-tete">Le travail du soir, fait dans la journée.</h2>
-    <div class="cases">
-      <article class="fonction"><div class="media"><span class="clip"><video src="../assets/video/app-chantier-fenetre.mp4" poster="../assets/video/app-chantier-fenetre.webp" width="1240" height="866" muted loop playsinline preload="none" aria-label="Vidéo : une porte-fenêtre change de forme et de couleur, son dessin coté se met à jour"></video></span></div><div><h3>Dessinez la fenêtre, le prix suit</h3><p>Forme, vantaux, petits bois, couleur : le dessin coté change à l'écran. Le tarif fournisseur, la pose et la marge donnent le prix, prêt à entrer dans le devis.</p></div></article>
-      <article class="fonction"><div class="media"><img src="../assets/app-chantier-pdf.webp" width="1300" height="1083" loading="lazy" alt="Devis PDF avec logo, lots et totaux" /></div><div><h3>Le PDF du sous-traitant devient votre devis</h3><p>Déposez-le sur le bon lot. L'IA lit les lignes, vous réglez la marge et vous relisez. Le client reçoit un devis à votre logo, à signer en ligne.</p></div></article>
-      <article class="fonction"><div class="media"><span class="clip"><video src="../assets/video/app-chantier-taches.mp4" poster="../assets/video/app-chantier-taches.webp" width="1080" height="760" muted loop playsinline preload="none" aria-label="Vidéo : trois tâches du jour sont choisies dans une liste, certaines viennent des mails"></video></span></div><div><h3>Vos mails deviennent des tâches</h3><p>L'assistant propose une liste, vous gardez ce qui compte. Chaque tâche rejoint son chantier, avec un lien vers le mail d'origine.</p></div></article>
-      <article class="fonction"><div class="media"><img src="../assets/app-chantier-factures.webp" width="1500" height="819" loading="lazy" alt="Registre de factures affectées à un chantier ou aux frais généraux" /></div><div><h3>Les factures trouvent leur chantier</h3><p>L'IA relève le fournisseur, les montants et la TVA. Vous validez. L'app signale une facture déjà enregistrée ou un RIB qui a changé.</p></div></article>
+    <div class="etal">
+      <article class="large"><div class="mots"><h3>Dessinez la fenêtre, le prix suit</h3><p>Forme, vantaux, petits bois, couleur : le dessin coté change à l'écran. Le tarif du fournisseur, la pose et votre marge donnent le prix.</p></div>
+        <div class="scene-fenetre"><span class="clip"><video src="../assets/video/app-chantier-dessin.mp4" poster="../assets/video/app-chantier-dessin.webp" width="1058" height="904" muted loop playsinline preload="none" aria-label="Vidéo : le dessin coté d'une porte-fenêtre change de forme et de couleur"></video></span><img class="prix" src="../assets/app-chantier-prix.webp" width="760" height="388" loading="lazy" alt="Prix de vente 4 631 euros hors taxes, avec le détail de la fourniture, de la pose et de la marge" /></div></article>
+      <article><div class="scene-devis"><img src="../assets/app-chantier-pdf.webp" width="1300" height="1083" loading="lazy" alt="Devis au logo de l'entreprise, avec les lots et les prix" /></div>
+        <div class="mots"><h3>Le PDF du sous-traitant devient votre devis</h3><p>Déposez-le sur le bon lot. L'IA lit les lignes, vous réglez la marge et vous relisez. Le client signe en ligne.</p></div></article>
+      <article><div class="scene-taches"><img src="../assets/app-chantier-taches.webp" width="1476" height="467" loading="lazy" alt="Liste de tâches, dont deux nées d'un mail" /></div>
+        <div class="mots"><h3>Vos mails deviennent des tâches</h3><p>L'assistant propose une liste, vous gardez ce qui compte. Chaque tâche rejoint son chantier, avec un lien vers le mail d'origine.</p></div></article>
+      <article class="large inverse"><div class="mots"><h3>Les factures trouvent leur chantier</h3><p>L'IA relève le fournisseur, les montants et la TVA. Vous validez. L'app signale une facture déjà enregistrée ou un RIB qui a changé.</p></div>
+        <div class="scene-factures"><img src="../assets/app-chantier-factures-pres.webp" width="1304" height="529" loading="lazy" alt="Cinq factures, avec leur montant et leur chantier" /></div></article>
     </div>
     <p class="apres-cases"><a class="lien" href="../cas-clients/application-gestion-chantier/">Voir toute l'app, écran par écran</a></p>
   </div>
@@ -109,9 +169,8 @@
 
 <section class="bloc">
   <div class="wrap deux-col">
-    <h2 class="fixe">Toute l'équipe suit, chacun à sa façon.</h2>
+    <h2 class="fixe">Chacun reçoit ce qu'il lui faut.</h2>
     <div>
-      <div class="pain"><h3>Un QR code par pièce pour les ouvriers</h3><p>Ils le scannent et voient leurs tâches, les photos et les fiches techniques. Sans compte, et sans voir un seul prix.</p></div>
       <div class="pain"><h3>Un lien pour le client</h3><p>Il lit et signe son devis à distance. La signature est horodatée et verrouille le document.</p></div>
       <div class="pain"><h3>Un rapport pour le menuisier</h3><p>Les photos cotées partent en PDF, pièce par pièce, situées sur le plan.</p></div>
       <div class="pain"><h3>La marge sous les yeux du dirigeant</h3><p>Ventes, dépenses, acomptes reçus et reste à payer, chantier par chantier.</p></div>
