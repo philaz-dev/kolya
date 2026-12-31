@@ -70,6 +70,17 @@ L'article rend service même à quelqu'un qui n'appellera jamais Kolya : il dit 
 
 Un nouveau sujet : `metier` (slug d'une page `/metiers/` si elle existe), `metier_label`, `probleme`, `requete`. Il croise un métier et un problème précis du quotidien, correspond à une vraie recherche Google, et n'appelle pas le même article qu'un sujet existant.
 
+## Sujets d'intention d'achat
+
+Ils visent un dirigeant qui s'apprête à choisir un outil ou un prestataire (choisir, comparer, prix, devis, audit, intégrateur). Le métier `projet-ia` regroupe ceux qui ne dépendent pas d'un métier.
+
+- Dans la file, un sujet sur deux est d'intention d'achat. Garder cette alternance en proposant de nouveaux sujets, à partir de vraies recherches Google.
+- Aider à décider, même contre Kolya : dire quand un logiciel du commerce, une solution interne ou l'absence d'IA suffit.
+- Kolya vend ces prestations : le dire dans l'article. Ne jamais se présenter comme le meilleur choix, ni noter, classer ou dénigrer un concurrent nommé.
+- Aucun prix de Kolya ni « prix du marché » sans source. À défaut, expliquer ce qui fait varier le coût et proposer un calcul dans un bloc `exemple`.
+- Le tableau sert à comparer : critère, question à poser, réponse attendue, signal d'alerte.
+- Pour `projet-ia`, le critère « propre au métier » devient « propre à la décision à prendre ». Ne pas refaire `/blog/comment-choisir-agence-ia/` ni `/blog/cout-agent-ia-pme/` : y renvoyer.
+
 ## Relecture
 
 Tu es relecteur en chef et vérificateur. Refuse la publication si tu trouves au moins un de ces défauts :

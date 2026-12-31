@@ -108,10 +108,22 @@
     "requete": "confirmation rendez-vous cabinet dentaire automatique"
   },
   {
+    "metier": "projet-ia",
+    "metier_label": "Projet IA",
+    "probleme": "Vous cherchez quelqu'un pour créer un outil sur mesure, sans savoir à quel type de prestataire vous adresser",
+    "requete": "créer un agent IA sur mesure pour son entreprise"
+  },
+  {
     "metier": "hotel",
     "metier_label": "Hôtel indépendant",
     "probleme": "Les mêmes questions arrivent dix fois par jour sur trois canaux",
     "requete": "répondre aux questions clients hôtel automatiquement"
+  },
+  {
+    "metier": "auto-ecole",
+    "metier_label": "Auto-école",
+    "probleme": "Vous hésitez entre un logiciel d'auto-école du commerce et un outil adapté à votre organisation",
+    "requete": "choisir un logiciel auto-école"
   },
   {
     "metier": "fleuriste",
@@ -120,10 +132,22 @@
     "requete": "organiser commandes fête des mères fleuriste"
   },
   {
+    "metier": "projet-ia",
+    "metier_label": "Projet IA",
+    "probleme": "Trois devis reçus, trois périmètres différents, impossible de les comparer",
+    "requete": "comparer les devis d'une agence IA"
+  },
+  {
     "metier": "marches",
     "metier_label": "Commerce de marché",
     "probleme": "La file s'allonge et des clients repartent",
     "requete": "réduire file d'attente stand marché"
+  },
+  {
+    "metier": "relation-client",
+    "metier_label": "Relation client",
+    "probleme": "Vous voulez fidéliser et vous hésitez entre une agence, un logiciel et une solution interne",
+    "requete": "agence fidélisation client ou logiciel"
   },
   {
     "metier": "geometre",
@@ -132,16 +156,22 @@
     "requete": "gagner du temps rédaction rapport géomètre expert"
   },
   {
+    "metier": "artisans",
+    "metier_label": "Artisan du bâtiment",
+    "probleme": "Vous voulez automatiser vos devis et vous ne savez pas ce que l'IA fait vraiment, ni ce que cela implique",
+    "requete": "devis automatique IA artisan"
+  },
+  {
     "metier": "coach-sportif",
     "metier_label": "Coach sportif",
     "probleme": "Le suivi des clients entre les séances repose sur des messages éparpillés",
     "requete": "suivi client coach sportif entre les séances"
   },
   {
-    "metier": "elevage-canin",
-    "metier_label": "Élevage canin",
-    "probleme": "Les demandes de chiots se ressemblent et prennent les soirées",
-    "requete": "gérer liste attente chiots élevage"
+    "metier": "projet-ia",
+    "metier_label": "Projet IA",
+    "probleme": "On vous propose un audit IA et vous ne savez pas ce qu'il doit contenir ni ce qu'il vaut",
+    "requete": "audit IA entreprise que doit-il contenir"
   },
   {
     "metier": "sav",
@@ -150,10 +180,22 @@
     "requete": "réduire appels suivi dossier service après vente"
   },
   {
+    "metier": "kinesitherapeute",
+    "metier_label": "Kinésithérapeute",
+    "probleme": "Vous voulez changer d'agenda en ligne et les offres se ressemblent",
+    "requete": "choisir un agenda en ligne kiné"
+  },
+  {
     "metier": "finance",
     "metier_label": "Gestion et trésorerie",
     "probleme": "On découvre le trou de trésorerie quand il est là",
     "requete": "prévision trésorerie petite entreprise IA"
+  },
+  {
+    "metier": "institut-beaute",
+    "metier_label": "Institut de beauté",
+    "probleme": "Vous envisagez un assistant qui réserve et relance à votre place, sans savoir s'il convient à votre institut",
+    "requete": "agent IA salon de beauté prise de rendez-vous"
   },
   {
     "metier": "commercial",
@@ -162,10 +204,22 @@
     "requete": "compte rendu visite commerciale automatique"
   },
   {
+    "metier": "projet-ia",
+    "metier_label": "Projet IA",
+    "probleme": "Vous devez justifier la dépense avant de signer",
+    "requete": "calculer le retour sur investissement d'un projet IA"
+  },
+  {
     "metier": "relation-client",
     "metier_label": "Relation client",
     "probleme": "Les avis Google restent sans réponse",
     "requete": "répondre aux avis google avec IA"
+  },
+  {
+    "metier": "garage",
+    "metier_label": "Garage automobile",
+    "probleme": "Vous cherchez un outil de rendez-vous et de planning d'atelier, et vous craignez de vous tromper",
+    "requete": "logiciel rendez-vous atelier automobile"
   },
   {
     "metier": "menuisier",
@@ -174,10 +228,22 @@
     "requete": "chiffrage agencement sur mesure menuiserie logiciel"
   },
   {
+    "metier": "restaurants",
+    "metier_label": "Restaurant",
+    "probleme": "On vous démarche pour un assistant qui prend les réservations au téléphone",
+    "requete": "assistant IA réservation restaurant"
+  },
+  {
     "metier": "paysagiste",
     "metier_label": "Paysagiste",
     "probleme": "Les contrats d'entretien se renouvellent sans qu'on les suive",
     "requete": "gestion contrats entretien espaces verts"
+  },
+  {
+    "metier": "projet-ia",
+    "metier_label": "Projet IA",
+    "probleme": "Vous avez déjà un logiciel métier et vous voulez y ajouter de l'IA sans tout changer",
+    "requete": "intégrer l'IA dans un logiciel métier existant"
   },
   {
     "metier": "restaurants",
@@ -186,10 +252,22 @@
     "requete": "calculer coût matière plat restaurant automatiquement"
   },
   {
+    "metier": "sav",
+    "metier_label": "Service après-vente",
+    "probleme": "Vous comparez des solutions de service après-vente avec IA",
+    "requete": "solution gestion SAV avec IA"
+  },
+  {
     "metier": "artisans",
     "metier_label": "Artisan du bâtiment",
     "probleme": "Les devis envoyés restent sans réponse et personne ne relance",
     "requete": "relancer un devis sans réponse artisan"
+  },
+  {
+    "metier": "veterinaires",
+    "metier_label": "Vétérinaire",
+    "probleme": "Votre logiciel de clinique vieillit et vous comparez les offres et leurs coûts cachés",
+    "requete": "logiciel vétérinaire prix comparer"
   },
   {
     "metier": "garage",
@@ -198,10 +276,22 @@
     "requete": "relance entretien véhicule client garage"
   },
   {
+    "metier": "projet-ia",
+    "metier_label": "Projet IA",
+    "probleme": "Intégrateur, société de services ou indépendant : vous ne savez pas qui appeler",
+    "requete": "intégrateur IA ou freelance"
+  },
+  {
     "metier": "veterinaires",
     "metier_label": "Vétérinaire",
     "probleme": "Les comptes rendus de consultation se rédigent après la fermeture",
     "requete": "compte rendu consultation vétérinaire dictée IA"
+  },
+  {
+    "metier": "commercial",
+    "metier_label": "Équipe commerciale",
+    "probleme": "On vous vend un agent commercial IA et vous voulez savoir ce qu'il sait vraiment faire",
+    "requete": "agent IA commercial B2B"
   },
   {
     "metier": "boulangerie",
@@ -210,10 +300,22 @@
     "requete": "gérer les commandes boulangerie sans cahier"
   },
   {
+    "metier": "projet-ia",
+    "metier_label": "Projet IA",
+    "probleme": "Vous refusez que vos données partent chez un fournisseur extérieur",
+    "requete": "IA auto-hébergée en entreprise"
+  },
+  {
     "metier": "agence-immobiliere",
     "metier_label": "Agence immobilière",
     "probleme": "Les annonces se ressemblent toutes et prennent du temps à écrire",
     "requete": "rédiger annonce immobilière avec IA mentions obligatoires"
+  },
+  {
+    "metier": "finance",
+    "metier_label": "Gestion et trésorerie",
+    "probleme": "Vous voulez un pilotage financier plus fin et vous hésitez entre logiciel, expert-comptable et outil sur mesure",
+    "requete": "outil pilotage financier petite entreprise"
   },
   {
     "metier": "expert-comptable",
@@ -222,10 +324,22 @@
     "requete": "IA cabinet comptable répondre questions clients"
   },
   {
+    "metier": "projet-ia",
+    "metier_label": "Projet IA",
+    "probleme": "Vous hésitez entre former l'équipe et faire intégrer un outil",
+    "requete": "formation IA ou intégration en entreprise"
+  },
+  {
     "metier": "avocat",
     "metier_label": "Cabinet d'avocat",
     "probleme": "Relire des contrats standards prend la matinée",
     "requete": "IA analyse de contrat avocat confidentialité"
+  },
+  {
+    "metier": "projet-ia",
+    "metier_label": "Projet IA",
+    "probleme": "Vous avez dix idées d'usage et un seul budget",
+    "requete": "par quel cas d'usage IA commencer en entreprise"
   },
   {
     "metier": "hotel",
@@ -306,40 +420,10 @@
     "requete": "convertir séance essai en abonnement salle de sport"
   },
   {
-    "metier": "pharmacie",
-    "metier_label": "Pharmacie",
-    "probleme": "Les préparations d'ordonnances arrivent toutes à 18 heures",
-    "requete": "envoi ordonnance à l'avance pharmacie organisation"
-  },
-  {
-    "metier": "electricien",
-    "metier_label": "Électricien",
-    "probleme": "Les attestations et documents de fin de chantier traînent",
-    "requete": "documents fin de chantier électricien consuel"
-  },
-  {
     "metier": "institut-beaute",
     "metier_label": "Institut de beauté",
     "probleme": "Les clientes ne reviennent pas après la première visite",
     "requete": "fidéliser clientes institut de beauté"
-  },
-  {
-    "metier": "climatisation",
-    "metier_label": "Climatisation et froid",
-    "probleme": "Un technicien se déplace pour une panne qui se réglait à distance",
-    "requete": "diagnostic panne climatisation à distance client"
-  },
-  {
-    "metier": "auto-ecole",
-    "metier_label": "Auto-école",
-    "probleme": "Les élèves annulent la veille et l'heure est perdue",
-    "requete": "annulation leçon de conduite moins de 48 heures"
-  },
-  {
-    "metier": "demenageur",
-    "metier_label": "Déménageur",
-    "probleme": "Les litiges de casse se règlent sans preuve",
-    "requete": "litige déménagement preuve état des lieux photos"
   },
   {
     "metier": "plombier",
@@ -358,5 +442,41 @@
     "metier_label": "Boutique en ligne",
     "probleme": "Les retours et questions de livraison occupent toute la matinée",
     "requete": "automatiser service client petite boutique en ligne"
+  },
+  {
+    "metier": "elevage-canin",
+    "metier_label": "Élevage canin",
+    "probleme": "Les demandes de chiots se ressemblent et prennent les soirées",
+    "requete": "gérer liste attente chiots élevage"
+  },
+  {
+    "metier": "pharmacie",
+    "metier_label": "Pharmacie",
+    "probleme": "Les préparations d'ordonnances arrivent toutes à 18 heures",
+    "requete": "envoi ordonnance à l'avance pharmacie organisation"
+  },
+  {
+    "metier": "electricien",
+    "metier_label": "Électricien",
+    "probleme": "Les attestations et documents de fin de chantier traînent",
+    "requete": "documents fin de chantier électricien consuel"
+  },
+  {
+    "metier": "climatisation",
+    "metier_label": "Climatisation et froid",
+    "probleme": "Un technicien se déplace pour une panne qui se réglait à distance",
+    "requete": "diagnostic panne climatisation à distance client"
+  },
+  {
+    "metier": "auto-ecole",
+    "metier_label": "Auto-école",
+    "probleme": "Les élèves annulent la veille et l'heure est perdue",
+    "requete": "annulation leçon de conduite moins de 48 heures"
+  },
+  {
+    "metier": "demenageur",
+    "metier_label": "Déménageur",
+    "probleme": "Les litiges de casse se règlent sans preuve",
+    "requete": "litige déménagement preuve état des lieux photos"
   }
 ]

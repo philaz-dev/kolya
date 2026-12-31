@@ -33,6 +33,7 @@ const PHOTOS_VOISINES = {
   "coach-sportif": "assets/hero-salles-de-sport.jpg",
   fleuriste: "assets/carre/levier-automatisation.webp",
   menuisier: "assets/hero-artisans.jpg",
+  "projet-ia": "assets/carre/levier-operations.webp",
   "relation-client": "assets/carre/levier-relation-client.webp",
 };
 

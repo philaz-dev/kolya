@@ -264,7 +264,7 @@ ${formulaire(a, racine)}
     </ul>
     <p class="a-lire-liens">${[
       pageMetier && `<a href="${racine}metiers/${a.metier}/">Ce que Kolya fait pour ce métier : ${ech(a.metier_label.toLowerCase())}</a>`,
-      pagesMetier.has(a.metier) && `<a href="${racine}blog/metier/${a.metier}/">Tous les articles ${ech(a.metier_label.toLowerCase())}</a>`,
+      pagesMetier.has(a.metier) && `<a href="${racine}blog/metier/${a.metier}/">Tous les articles ${ech(a.metier_label.toLowerCase().replace(/\bia\b/g, "IA"))}</a>`,
       `<a href="${racine}blog/">Tout le blog</a>`,
     ].filter(Boolean).join("")}</p>
   </div>
@@ -383,7 +383,7 @@ export function rendreTout() {
     ecrire(`blog/metier/${m.slug}/index.html`, liste({
       racine: "../../../", metiers, actif: m.slug, articles: m.articles,
       chemin: `/blog/metier/${m.slug}/`,
-      titre: `${m.label} et IA : tous nos articles | Blog Kolya`,
+      titre: `${/\bIA\b/.test(m.label) ? m.label : `${m.label} et IA`} : tous nos articles | Blog Kolya`,
       description: `${m.label} : les problèmes du quotidien que l'IA aide à régler, avec les sources, les limites et par où commencer.`,
       eyebrow: `Blog · ${m.label}`,
       h1: `${ech(m.label)} : <em>l'IA au concret.</em>`,
