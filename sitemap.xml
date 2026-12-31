@@ -56,6 +56,18 @@
     <priority>0.85</priority>
   </url>
   <url>
+    <loc>https://www.kolya.fr/cas-clients/application-gestion-chantier/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://www.kolya.fr/app-chantier/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
     <loc>https://www.kolya.fr/cas-clients/auto-ecole-avenir-rouen/</loc>
     <lastmod>2026-06-19</lastmod>
     <changefreq>monthly</changefreq>
@@ -75,6 +87,7 @@
   </url>
   <!-- blog:debut -->
   <url><loc>https://www.kolya.fr/blog/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://www.kolya.fr/blog/application-chantier-sur-mesure-batiment/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://www.kolya.fr/blog/confirmer-rendez-vous-cabinet-dentaire/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://www.kolya.fr/blog/faire-devis-plomberie-plus-vite/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://www.kolya.fr/blog/reduire-resiliations-salle-de-sport/</loc><lastmod>2026-12-30</lastmod></url>

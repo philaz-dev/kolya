@@ -1,0 +1,336 @@
+{
+  "slug": "application-chantier-sur-mesure-batiment",
+  "metier": "artisans",
+  "metier_label": "Artisan du bâtiment",
+  "requete": "application gestion de chantier sur mesure",
+  "titre_seo": "Application de chantier sur mesure : par où commencer",
+  "h1": "Une application de chantier *à la mesure* de votre entreprise",
+  "description": "Devis, relevés, planning, factures : comment choisir entre un logiciel du marché et une application de chantier sur mesure, et quoi vérifier avant de signer.",
+  "chapo": "Le devis est dans un logiciel, les photos dans une messagerie, les cotes dans un carnet. Avant d'ajouter un outil de plus, il faut savoir quel geste vous coûte le plus cher.",
+  "reponse_courte": "Prenez un logiciel du marché si votre besoin est courant, comme la facturation. Pensez au sur mesure quand vos gestes de chantier passent d'un outil à l'autre et que vous ressaisissez tout. Commencez par un seul geste, testez-le sur un vrai chantier, et faites écrire dans le contrat à qui appartient le code.",
+  "a_retenir": [
+    "Le bon point de départ est un geste précis, pas une liste de fonctions.",
+    "L'app doit servir sur le téléphone au chantier autant que sur l'ordinateur au bureau.",
+    "L'IA lit, propose et prépare. Une personne valide les prix et les engagements.",
+    "Payer un développement ne vous rend pas propriétaire du code : cela s'écrit."
+  ],
+  "sections": [
+    {
+      "titre": "Partir du geste qui vous coûte le plus",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Une entreprise du bâtiment vit entre deux lieux. Au chantier, on mesure, on photographie, on décide. Au bureau, on ressaisit. C'est ce passage qui prend les soirées.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "La Fédération française du bâtiment range le numérique par usages, avec onze fiches pratiques. On y trouve « Faire des métrés sur plan », « Communiquer avec le chantier » ou « Gérer son planning chantier à l'aide du numérique » [1]. L'idée est bonne à reprendre : ne cherchez pas un logiciel, cherchez l'usage qui coince.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "liste",
+          "texte": "Pendant une semaine, notez chaque information que vous écrivez deux fois. Les plus fréquentes :",
+          "elements": [
+            "une cote relevée sur un carnet, puis recopiée dans un mail au menuisier ;",
+            "une quantité comptée sur le plan, puis saisie dans le devis ;",
+            "le devis d'un sous-traitant, retapé ligne à ligne ;",
+            "une demande reçue par mail, puis oubliée ;",
+            "une facture à rattacher au bon chantier."
+          ],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Le premier outil à créer est là, dans la ligne qui revient le plus souvent.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Logiciel du marché ou application sur mesure ?",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Les deux ont leur place. Un logiciel du marché est prêt tout de suite et suit les règles qui changent pour tout le monde. Une application sur mesure épouse votre façon de travailler, mais elle demande du temps au départ et quelqu'un pour l'entretenir.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "tableau",
+          "texte": "",
+          "elements": [],
+          "entetes": [
+            "Votre situation",
+            "Logiciel du marché",
+            "Sur mesure"
+          ],
+          "lignes": [
+            [
+              "Besoin courant : comptabilité, facturation",
+              "Le bon choix",
+              "Rarement utile"
+            ],
+            [
+              "Vous chiffrez d'une façon qui vous est propre",
+              "Vous vous adaptez à l'outil",
+              "L'outil reprend votre méthode"
+            ],
+            [
+              "Vous ressaisissez entre plusieurs outils",
+              "À vérifier selon les liens possibles",
+              "Une seule saisie, si c'est prévu"
+            ],
+            [
+              "Il vous le faut la semaine prochaine",
+              "Oui",
+              "Non"
+            ],
+            [
+              "Vous voulez votre logo et vos mots partout",
+              "Selon l'éditeur",
+              "Oui"
+            ]
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Beaucoup d'entreprises gardent leur logiciel comptable et font créer le reste. Dans ce cas, la FFB invite à « s'assurer de l'interopérabilité entre les différents outils » [2]. En clair : demandez comment les données passent de l'un à l'autre avant de vous engager.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Ce que l'app doit savoir faire sur le chantier",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Une app de chantier se juge debout, avec une main occupée. Le même outil doit fonctionner sur trois écrans, chacun pour son moment.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "liste",
+          "texte": "",
+          "elements": [
+            "**Le téléphone, sur le chantier.** On photographie une fenêtre, on trace la cote sur la photo, on dicte la valeur. La pièce et le meuble sont notés au passage.",
+            "**La tablette, chez le client.** On pose les prises et les spots sur le plan, devant lui, et le devis se remplit.",
+            "**L'ordinateur, au bureau.** On règle la marge, on décale un lot du planning, on envoie le document."
+          ],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Le planning mérite une attention particulière. La FFB le dit simplement : « Gérer les plannings sur papier rend difficiles le suivi » [2]. Un planning utile relie les lots entre eux. Si la maçonnerie prend du retard, la plomberie et la peinture se décalent aussi, et vous le voyez le jour même.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Et les ouvriers ? Un QR code affiché dans la pièce suffit. Ils le scannent et voient les tâches, les photos et les plans, sans compte à créer et sans voir les prix. Pour des écrans réels, regardez [cette app de chantier, filmée geste par geste](/cas-clients/application-gestion-chantier/).",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "La place de l'IA, et ses limites",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "L'IA est utile là où il faut lire et recopier. Elle comprend une phrase dictée, lit un devis en PDF, relève les montants d'une facture ou trie les mails du matin. Pour ce dernier point, voyez aussi [comment trier des demandes de dépannage](/blog/trier-demandes-depannage-electricien/).",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Elle ne doit pas tout faire. Trois règles évitent les mauvaises surprises :",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "etapes",
+          "texte": "",
+          "elements": [
+            "**Elle n'invente pas une surface.** Elle comprend « le sol du séjour », mais c'est le plan qui donne les mètres carrés.",
+            "**Elle montre avant d'écrire.** Un changement de prix s'affiche, vous acceptez, puis il est enregistré.",
+            "**Elle ne touche pas à un document signé.**"
+          ],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Demandez à voir ces règles en action pendant la démonstration. Une promesse ne suffit pas, il faut un écran qui refuse.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Les deux points à faire écrire dans le contrat",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "**À qui appartient le code.** Commander un logiciel ne suffit pas à en devenir propriétaire. Bpifrance Création le rappelle : sans contrat de cession, « le prestataire reste propriétaire du code livré » [3]. Selon votre projet, une cession ou un droit d'usage peut convenir. L'important est de le savoir avant de payer, et de prévoir comment récupérer vos données si vous partez.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Qui traite les données de vos clients.** Une app de chantier contient des noms, des adresses et des photos d'intérieurs. Si le prestataire l'héberge ou la maintient, il peut être sous-traitant au sens du RGPD. La CNIL précise qu'un contrat écrit, ou un autre acte juridique, « est obligatoire entre le responsable et le sous-traitant » [4]. Notre guide sur [le RGPD et l'IA](/blog/rgpd-ia-pme/) détaille la suite.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Pour un contrat important, faites relire ces deux clauses par un avocat.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Par où commencer, sans tout changer",
+      "blocs": [
+        {
+          "type": "etapes",
+          "texte": "",
+          "elements": [
+            "**Choisissez un geste.** Le relevé de cotes, par exemple, ou le devis sur plan.",
+            "**Montrez-le.** Une vidéo de vous en train de le faire vaut mieux qu'un cahier des charges.",
+            "**Essayez sur un chantier en cours,** avec la personne qui s'en servira.",
+            "**Corrigez, puis passez au geste suivant.** Gardez l'ancienne méthode tant que la nouvelle n'est pas sûre."
+          ],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "C'est aussi l'avis de la FFB, qui conseille de « toujours tester la solution choisie avant de s'engager » [2]. Un outil abandonné au bout d'un mois coûte plus cher qu'un carnet.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Pour voir à quoi cela ressemble sur iPhone, iPad et ordinateur, une page présente [l'app de chantier que nous adaptons aux entreprises du bâtiment](/app-chantier/).",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Une application sur mesure remplace-t-elle mon logiciel de comptabilité ?",
+      "reponse": "Pas forcément, et ce n'est pas le meilleur début. Gardez la comptabilité où elle est et confiez à l'app ce qui se passe avant : relevés, devis, planning, tri des factures."
+    },
+    {
+      "question": "Faut-il passer par l'App Store ?",
+      "reponse": "Non. Une application web s'ouvre dans le navigateur et s'ajoute à l'écran d'accueil du téléphone. Les mises à jour arrivent sans rien télécharger."
+    },
+    {
+      "question": "Que se passe-t-il si le prestataire arrête ?",
+      "reponse": "Tout dépend du contrat. Vérifiez trois choses : la cession du code ou le droit de le faire maintenir par un autre, l'accès à l'hébergement, et l'export de vos données."
+    },
+    {
+      "question": "Combien coûte une application de chantier sur mesure ?",
+      "reponse": "Le prix dépend du nombre de gestes à couvrir et des outils à relier. Demandez un prix pour le premier geste seulement, puis décidez de la suite après l'avoir essayé."
+    }
+  ],
+  "cta_titre": "Quel geste vous fait *perdre vos soirées* ?",
+  "cta_texte": "45 minutes pour regarder votre façon de travailler et trouver le premier geste à confier à une app. Gratuit et sans engagement.",
+  "sources": [
+    {
+      "url": "https://www.ffbatiment.fr/actualites-batiment/actualite-ba/developpement-numerique-fiches-pratiques-entreprises",
+      "titre": "Développement numérique : des fiches pratiques pour les entreprises",
+      "editeur": "Fédération française du bâtiment",
+      "extraits": [
+        {
+          "affirmation": "Fiche métrés.",
+          "citation": "Faire des métrés sur plan"
+        },
+        {
+          "affirmation": "Fiche communication.",
+          "citation": "Communiquer avec le chantier"
+        },
+        {
+          "affirmation": "Fiche planning.",
+          "citation": "Gérer son planning chantier à l'aide du numérique"
+        },
+        {
+          "affirmation": "Onze fiches.",
+          "citation": "Nos 11 fiches pratiques numériques sont là pour vous aider"
+        }
+      ]
+    },
+    {
+      "url": "https://www.ffbatiment.fr/actualites-batiment/actualite-bam/gagner-temps-et-efficacite-grace-au-bon-outil-numerique",
+      "titre": "Gagner en temps et en efficacité grâce au bon outil numérique",
+      "editeur": "Fédération française du bâtiment",
+      "extraits": [
+        {
+          "affirmation": "Interopérabilité.",
+          "citation": "s’assurer de l’interopérabilité entre les différents outils"
+        },
+        {
+          "affirmation": "Planning papier.",
+          "citation": "Gérer les plannings sur papier rend difficiles le suivi"
+        },
+        {
+          "affirmation": "Tester.",
+          "citation": "toujours tester la solution choisie avant de s’engager"
+        }
+      ]
+    },
+    {
+      "url": "https://bpifrance-creation.fr/encyclopedie/trouver-proteger-tester-son-idee/proteger-son-idee/protection-juridique-dun-logiciel",
+      "titre": "La protection juridique d'un logiciel",
+      "editeur": "Bpifrance Création",
+      "extraits": [
+        {
+          "affirmation": "Propriété du code.",
+          "citation": "Sans ce contrat, le prestataire reste propriétaire du code livré"
+        }
+      ]
+    },
+    {
+      "url": "https://www.cnil.fr/fr/rgpd-comment-bien-identifier-son-role",
+      "titre": "Responsable du traitement, sous-traitants : comment bien identifier son rôle ?",
+      "editeur": "CNIL",
+      "extraits": [
+        {
+          "affirmation": "Contrat écrit.",
+          "citation": "est obligatoire entre le responsable et le sous-traitant"
+        },
+        {
+          "affirmation": "Maintenance d'une app.",
+          "citation": "à des fins de maintenance ou d’infogérance de l’application"
+        }
+      ]
+    }
+  ],
+  "publie_le": "2026-12-31"
+}
