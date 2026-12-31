@@ -1,0 +1,427 @@
+{
+  "slug": "confirmer-rendez-vous-cabinet-dentaire",
+  "metier": "dentiste",
+  "metier_label": "Cabinet dentaire",
+  "requete": "confirmation rendez-vous cabinet dentaire automatique",
+  "titre_seo": "Confirmation automatique des rendez-vous au cabinet dentaire",
+  "h1": "Cabinet dentaire : *confirmer les rendez-vous* sans y passer la journée",
+  "description": "SMS, appel ou message vocal : comment automatiser la confirmation des rendez-vous d'un cabinet dentaire, et garder le téléphone pour les cas qui comptent.",
+  "chapo": "Le planning de demain est imprimé, les noms sont cochés un par un, et la moitié des appels tombe sur un répondeur. Pendant ce temps, un patient attend au comptoir et le fauteuil deux réclame une assistante. La confirmation est utile. La façon de la faire l'est beaucoup moins.",
+  "reponse_courte": "La confirmation automatique des rendez-vous au cabinet dentaire doit distinguer quatre cas : le patient confirme, il annule, il ne répond pas, ou il pose une question, qui revient à l'équipe. Un SMS traite les deux premiers. Le secrétariat n'appelle plus que les silences qui comptent, comme une séance longue ou une pose de prothèse. Les messages restent sobres, sans détail sur les soins.",
+  "a_retenir": [
+    "Un rappel informe, une confirmation attend une réponse : seule la seconde libère un créneau à temps.",
+    "Le téléphone garde sa place pour les séances longues et les patients qui ne répondent pas aux SMS.",
+    "Un message envoyé par le cabinet ne doit jamais dévoiler la nature des soins.",
+    "Une question sur la douleur ou un traitement sort du circuit automatique et revient à l'équipe soignante."
+  ],
+  "sections": [
+    {
+      "titre": "Pourquoi la confirmation occupe autant le secrétariat dentaire",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Dans beaucoup de cabinets, la personne qui confirme les rendez-vous est aussi celle qui accueille, encaisse et prépare la salle. La fiche métier du ministère de la Santé cite, parmi les activités de l'assistant dentaire, l'accueil téléphonique et la gestion des agendas, à côté de l'assistance technique pendant les soins [1]. Chaque appel de confirmation prend donc du temps à autre chose.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Le vrai coût se cache dans les appels qui n'aboutissent pas. Répondeur, message, patient qui rappelle pendant un détartrage, note collée sur l'écran. Une seule confirmation peut ainsi interrompre trois fois la même personne.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Il y a aussi une particularité dentaire : tous les rendez-vous n'ont pas le même poids. Un contrôle annulé se remplace facilement. Une pose de couronne mobilise un long créneau et un travail de laboratoire déjà livré. Appeler tout le monde de la même manière revient à traiter les deux à l'identique.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "SMS, appel ou message vocal : ce que montrent les études",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Contacter les patients avant la séance sert à quelque chose, mais chaque canal a son revers. L'appel garde un avantage évident : on peut répondre à une inquiétude et proposer une autre date dans la foulée. Son défaut l'est tout autant : il faut que quelqu'un décroche, aux heures où vos patients travaillent.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Côté SMS, la synthèse Cochrane, tous soins confondus, conclut qu'il améliore la présence par rapport à l'absence de rappel, avec un effet similaire à celui de l'appel et un coût moindre [2]. Elle juge les preuves de qualité faible à modérée [2]. À l'inverse, un essai dans une clinique dentaire pédiatrique universitaire a relevé 8,2 % d'absences avec un message vocal, contre 17,7 % avec un SMS [3].",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "tableau",
+          "texte": "",
+          "elements": [],
+          "entetes": [
+            "Canal",
+            "Pour quels rendez-vous",
+            "Sa faiblesse"
+          ],
+          "lignes": [
+            [
+              "SMS avec réponse",
+              "Contrôles, détartrages, soins courts, patients qui l'utilisent déjà",
+              "Lu trop vite, ou jamais lu si le numéro a changé"
+            ],
+            [
+              "Message vocal",
+              "Parents de jeunes patients, personnes peu à l'aise avec l'écrit",
+              "Laisse un message sur un appareil parfois partagé"
+            ],
+            [
+              "Appel du secrétariat",
+              "Séances longues, prothèses, patients silencieux ou souvent absents",
+              "Prend du temps et tombe souvent sur un répondeur"
+            ],
+            [
+              "Courriel",
+              "Documents à lire avant la séance, plan d'accès",
+              "Trop discret pour servir seul de confirmation"
+            ]
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Ces travaux datent et portent sur des publics particuliers. Ils ne prédisent pas votre résultat. Ils disent en revanche une chose utile : gardez deux canaux, et mesurez chez vous.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Confirmation automatique au cabinet dentaire : le circuit à quatre issues",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Un simple rappel dit « à demain ». Une confirmation pose une question et prévoit la suite. Votre logiciel sait peut-être déjà le faire : regardez ses réglages avant d'acheter quoi que ce soit.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "tableau",
+          "texte": "",
+          "elements": [],
+          "entetes": [
+            "Réponse du patient",
+            "Ce que fait l'outil",
+            "Ce que fait l'équipe"
+          ],
+          "lignes": [
+            [
+              "« Oui, je viens »",
+              "Marque le rendez-vous comme confirmé",
+              "Rien"
+            ],
+            [
+              "« Je ne peux pas »",
+              "Libère le créneau, propose de reprendre rendez-vous",
+              "Vérifie la suite du plan de traitement si une étape est décalée"
+            ],
+            [
+              "Aucune réponse",
+              "Envoie un second message, puis place le patient dans une liste courte",
+              "Appelle, en commençant par les séances longues"
+            ],
+            [
+              "Une question ou un symptôme",
+              "Ne répond pas sur le fond et alerte le cabinet",
+              "Rappelle, avec l'avis du praticien si besoin"
+            ]
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "La dernière ligne est la plus importante. À un message de confirmation, des patients répondent « j'ai la joue gonflée » ou « je dois arrêter mon anticoagulant ? ». Aucun robot ne doit répondre à cela. Prévoyez une alerte visible pendant les heures d'ouverture et, dans le message, la consigne claire que ce numéro ne traite pas les urgences, avec le téléphone du cabinet. Cabinet fermé, une réponse automatique fixe, sans avis médical, renvoie vers la permanence de soins ou, en cas d'urgence, vers le 15.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Pour l'heure d'envoi, partez de votre propre délai de remplacement. Si vous savez remplir un trou en une demi-journée, la veille suffit. Pour une séance de deux heures, demandez la réponse plus tôt, afin d'avoir le temps d'appeler.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "exemple",
+          "texte": "Hypothèses à remplacer par les vôtres : 36 rendez-vous par jour pour deux praticiens, 3 minutes par confirmation au téléphone, 24 patients qui répondent seuls au message.",
+          "elements": [
+            "Tout au téléphone : 36 × 3 minutes = 108 minutes, soit 1 h 48 par jour.",
+            "Avec messages : il reste 12 patients à appeler, 12 × 3 minutes = 36 minutes.",
+            "Écart : 72 minutes par jour, moins le temps de lire les réponses inhabituelles."
+          ],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Écrire un message qui ne dit rien de trop",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Un SMS s'affiche sur un écran verrouillé, parfois sur le téléphone d'un conjoint ou au bureau. « Votre extraction de demain » n'a rien à y faire. Le nom du cabinet, le jour, l'heure, la façon de répondre et un numéro à appeler suffisent.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "liste",
+          "texte": "",
+          "elements": [
+            "**À écrire** : « Cabinet du Dr Martin. Rendez-vous mardi 12 à 14 h 30. Répondez 1 pour confirmer, 2 pour annuler. Question ou urgence : appelez le [numéro du cabinet]. »",
+            "**À éviter** : la nature du soin, un montant restant dû, le nom d'un médicament, une remarque sur l'absence précédente.",
+            "**À prévoir** : une ligne qui décroche pour ceux qui ne veulent pas ou ne peuvent pas répondre par SMS."
+          ],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Côté prestataire, la CNIL rappelle aux professionnels de santé que le sous-traitant doit garantir un niveau de sécurité adapté au risque, et qu'il faut le vérifier puis conclure un contrat [4]. Elle cite aussi, parmi les mesures, l'hébergement par un hébergeur de données de santé agréé ou certifié [4]. Demandez le certificat de l'hébergeur et le projet de contrat avant la démonstration, pas après.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Un assistant grand public n'a pas sa place dans ce circuit. La CNIL conseille de ne jamais y partager d'informations confidentielles telles que des données personnelles [5]. N'y collez donc pas la liste des patients du lendemain pour « rédiger les messages plus vite ».",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Quand le patient ne confirme pas, ou ne vient pas",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Un silence n'est pas une annulation. Évitez de supprimer automatiquement un rendez-vous sans réponse : le patient viendra peut-être, et trouvera quelqu'un d'autre au fauteuil. Laissez une personne décider, surtout au milieu d'un traitement.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Quant à la tentation de faire payer l'absence, l'Ordre national des chirurgiens-dentistes a écrit dans sa Lettre que la facturation des rendez-vous manqués est interdite par la loi [6]. Le texte date de 2017 et répondait au cas d'un praticien conventionné : interrogez votre conseil départemental avant d'afficher la moindre règle en salle d'attente.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Restent les absences à répétition. La MACSF décrit le cas d'un patient qui a manqué sept rendez-vous, ce qui désorganisait le cabinet et lésait les autres patients [7]. Le praticien peut mettre fin aux soins, hors urgence et devoirs d'humanité, à condition d'assurer leur continuité [7]. C'est une décision du praticien, réfléchie et expliquée. Elle ne se déclenche pas depuis un compteur d'absences.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Mettre en place la confirmation en cinq étapes",
+      "blocs": [
+        {
+          "type": "etapes",
+          "texte": "",
+          "elements": [
+            "**Comptez pendant deux semaines.** Appels passés, patients joints, annulations, absences. Sans ce point de départ, vous ne saurez pas si l'outil aide.",
+            "**Nettoyez les numéros.** Au comptoir, demandez à chaque patient si son mobile est à jour et quel canal lui convient.",
+            "**Classez les rendez-vous.** Deux familles suffisent : ceux qu'un SMS peut traiter, ceux qui méritent un appel.",
+            "**Testez sur un seul praticien.** Lisez toutes les réponses reçues et corrigez le message avant d'élargir.",
+            "**Nommez un responsable.** Une personne regarde la liste des silences à heure fixe, une autre la remplace en son absence."
+          ],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "L'IA n'est utile qu'ensuite. Un SMS à deux choix n'en demande aucune. Elle peut aider à comprendre les réponses libres, comme « plutôt jeudi si possible », ou à répondre au téléphone quand la ligne est saturée. Si vos patients répondent déjà « 1 » ou « 2 », gardez votre budget.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Pour aller plus loin, lisez nos repères sur [la différence entre chatbot et agent IA](/blog/chatbot-vs-agent-ia-tpe/) et sur [le RGPD appliqué à l'IA](/blog/rgpd-ia-pme/). Le [calculateur](/calculateur-roi-ia/) vous aide à chiffrer le temps passé au téléphone.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Quand envoyer un SMS de confirmation à un patient dentaire ?",
+      "reponse": "Partez du temps qu'il vous faut pour remplir un créneau libéré. Si une demi-journée suffit, la veille convient. Pour une séance longue, difficile à remplacer, demandez la réponse plusieurs jours avant, puis envoyez un simple rappel la veille."
+    },
+    {
+      "question": "Peut-on annuler un rendez-vous si le patient ne confirme pas ?",
+      "reponse": "Mieux vaut ne pas le faire automatiquement. Appelez d'abord, surtout si un traitement est en cours. Si vous choisissez une règle plus stricte, annoncez-la dès la prise de rendez-vous et laissez un praticien trancher les cas sensibles."
+    },
+    {
+      "question": "Un cabinet dentaire peut-il facturer un rendez-vous manqué ?",
+      "reponse": "L'Ordre national des chirurgiens-dentistes a indiqué dans sa Lettre que cette facturation est interdite par la loi [6]. La publication date de 2017. Pour une situation précise, demandez l'avis de votre conseil départemental."
+    },
+    {
+      "question": "Que peut contenir un SMS de rappel sans risque pour le secret ?",
+      "reponse": "Restez au strict nécessaire : nom du cabinet, date, heure, numéro à rappeler. Ne mentionnez ni le soin, ni un traitement, ni une somme due. Si le nom du cabinet révèle déjà une spécialité sensible, raccourcissez-le."
+    }
+  ],
+  "cta_titre": "Combien d'appels *pour remplir demain* ?",
+  "cta_texte": "En 45 minutes, on regarde avec vous une journée réelle du secrétariat et on sépare ce qu'un message peut faire de ce qui mérite un appel. Si votre logiciel actuel suffit, on vous le dit. L'audit est gratuit.",
+  "sources": [
+    {
+      "url": "https://sante.gouv.fr/assistante-dentaire",
+      "titre": "Assistant(e) dentaire",
+      "editeur": "Ministère de la Santé",
+      "extraits": [
+        {
+          "affirmation": "Agendas.",
+          "citation": "Prise de rendez-vous / gestion des agendas"
+        },
+        {
+          "affirmation": "Téléphone.",
+          "citation": "Accueil téléphonique"
+        },
+        {
+          "affirmation": "Assistance aux soins.",
+          "citation": "Assistance technique pour la réalisation des soins"
+        }
+      ]
+    },
+    {
+      "url": "https://www.cochrane.org/evidence/CD007458_mobile-phone-messaging-reminders-attendance-healthcare-appointments",
+      "titre": "Mobile phone messaging reminders for attendance at healthcare appointments",
+      "editeur": "Cochrane",
+      "extraits": [
+        {
+          "affirmation": "Le SMS améliore la présence.",
+          "citation": "increase attendance at healthcare appointments compared to no reminders"
+        },
+        {
+          "affirmation": "Effet similaire à l'appel.",
+          "citation": "had a similar impact to phone call reminders"
+        },
+        {
+          "affirmation": "Coût moindre.",
+          "citation": "cost less than telephone reminders"
+        },
+        {
+          "affirmation": "Qualité des preuves.",
+          "citation": "Low to moderate quality evidence"
+        }
+      ]
+    },
+    {
+      "url": "https://www.nationalelfservice.net/publication-types/randomised-controlled-trial/text-messaging-to-reduce-failed-appointments/",
+      "titre": "Text messaging to reduce failed appointments",
+      "editeur": "National Elf Service, The Dental Elf",
+      "extraits": [
+        {
+          "affirmation": "Absences avec message vocal.",
+          "citation": "The voice message group had a lower no-show attendance (8.2 percent)"
+        },
+        {
+          "affirmation": "Absences avec SMS.",
+          "citation": "the text message group (17.7 percent)"
+        },
+        {
+          "affirmation": "Contexte de l'essai.",
+          "citation": "at a university paediatric dental clinic"
+        }
+      ]
+    },
+    {
+      "url": "https://cnil.fr/fr/cnil-direct/question/professionnels-de-sante-quelles-mesures-de-securite-devez-vous-prendre",
+      "titre": "Professionnels de santé : quelles mesures de sécurité devez-vous prendre ?",
+      "editeur": "CNIL",
+      "extraits": [
+        {
+          "affirmation": "Sécurité du sous-traitant.",
+          "citation": "vous garantir un niveau de sécurité adapté au risque"
+        },
+        {
+          "affirmation": "Contrat.",
+          "citation": "Vous devez vérifier ce point et conclure un contrat avec votre prestataire."
+        },
+        {
+          "affirmation": "Hébergement.",
+          "citation": "hébergement de données par un hébergeur de données de santé agréé ou certifié"
+        }
+      ]
+    },
+    {
+      "url": "https://cnil.fr/fr/les-questions-reponses-de-la-cnil-sur-lutilisation-dun-systeme-dia-generative",
+      "titre": "Les questions-réponses de la CNIL sur l’utilisation d’un système d’IA générative",
+      "editeur": "CNIL",
+      "extraits": [
+        {
+          "affirmation": "Informations confidentielles.",
+          "citation": "ne jamais partager d’informations confidentielles telles que des données personnelles"
+        }
+      ]
+    },
+    {
+      "url": "https://www.ordre-chirurgiens-dentistes.fr/wp-content/uploads/2020/12/La_Lettre_160_2017.pdf",
+      "titre": "La Lettre n° 160, septembre 2017",
+      "editeur": "Ordre national des chirurgiens-dentistes",
+      "extraits": [
+        {
+          "affirmation": "Facturation interdite.",
+          "citation": "La facturation des rendez-vous manqués est interdite par la loi"
+        },
+        {
+          "affirmation": "Question posée.",
+          "citation": "Un chirurgien-dentiste conventionné peut-il facturer un rendez-vous manqué"
+        }
+      ]
+    },
+    {
+      "url": "https://www.macsf.fr/Responsabilite-professionnelle/Relation-au-patient-et-deontologie/refus-de-soins-chirurgien-dentiste",
+      "titre": "Rupture du contrat de soins par le chirurgien-dentiste : 3 cas pratiques",
+      "editeur": "MACSF",
+      "extraits": [
+        {
+          "affirmation": "Sept absences.",
+          "citation": "pas moins de sept rendez-vous ne sont pas honorés"
+        },
+        {
+          "affirmation": "Conséquences.",
+          "citation": "désorganisent le cabinet et lèsent les autres patients"
+        },
+        {
+          "affirmation": "Droit de refuser.",
+          "citation": "un chirurgien-dentiste a le droit de refuser ses soins pour des raisons professionnelles ou personnelles"
+        },
+        {
+          "affirmation": "Exceptions.",
+          "citation": "hors le cas d'urgence et celui où il manquerait à ses devoirs d'humanité"
+        },
+        {
+          "affirmation": "Continuité.",
+          "citation": "s’assurer de la continuité des soins"
+        },
+        {
+          "affirmation": "Motifs expliqués.",
+          "citation": "Les motifs doivent toujours en être expliqués au patient"
+        }
+      ]
+    }
+  ],
+  "publie_le": "2026-12-31"
+}
