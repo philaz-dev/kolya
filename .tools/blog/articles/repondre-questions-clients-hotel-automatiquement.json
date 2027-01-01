@@ -1,0 +1,483 @@
+{
+  "slug": "repondre-questions-clients-hotel-automatiquement",
+  "metier": "hotel",
+  "metier_label": "Hôtel indépendant",
+  "requete": "répondre aux questions clients hôtel automatiquement",
+  "titre_seo": "Répondre aux questions clients d'un hôtel automatiquement",
+  "h1": "Répondre aux questions clients de l'hôtel automatiquement, *sans perdre l'accueil*",
+  "description": "Parking, petit-déjeuner, arrivée tardive : quelles questions de clients un hôtel indépendant peut automatiser, lesquelles garder à la réception, et comment.",
+  "chapo": "Un client attend sa clé, le téléphone sonne pour le parking, et un message arrive pour savoir si le chien est accepté. La réponse est la même qu'hier, et que ce matin. Répondre aux questions des clients de l'hôtel automatiquement est possible, à condition de choisir lesquelles.",
+  "reponse_courte": "Automatisez les questions dont la réponse ne change pas : arrivée, parking, petit-déjeuner, animaux. Écrivez une seule fiche de réponses, envoyez l'essentiel avant l'arrivée, puis branchez un assistant sur votre site et votre messagerie. Gardez à la réception les prix, les modifications de réservation, les réclamations et tout ce qui touche au paiement.",
+  "a_retenir": [
+    "Un bon message avant l'arrivée supprime des questions avant qu'elles soient posées.",
+    "Une seule fiche de réponses doit nourrir le téléphone, les mails et les messageries.",
+    "L'assistant ne demande jamais un numéro de carte ni une pièce d'identité.",
+    "Une réponse fausse donnée par votre assistant peut vous être reprochée."
+  ],
+  "sections": [
+    {
+      "titre": "Ce que les clients demandent vraiment",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "HiJiffy, qui vend des chatbots aux hôtels, a classé les questions reçues pendant l'été 2023 dans plus de 1 800 établissements [1]. L'heure du check-in arrive en tête. Le parking, le petit-déjeuner et les animaux figurent aussi parmi les quinze premiers thèmes [1]. La source vend la solution, mais sa liste ressemble à celle de n'importe quelle réception.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "La vôtre aura ses particularités : la rue piétonne que le GPS ignore, l'ascenseur qui s'arrête au quatrième, l'entrée de nuit qui donne sur l'autre rue. Ce sont ces questions-là qu'un outil standard ne connaît pas, et qui font perdre le plus de temps au veilleur de nuit.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Pendant une semaine, posez une feuille à la réception. Une ligne par question, avec le canal : téléphone, mail, messagerie. Notez aussi si la personne avait déjà réservé. Une question posée avant la réservation peut vous coûter une chambre. Posée après, elle vous coûte surtout une interruption.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Commencez par faire disparaître la question",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Une question répétée signale souvent une information introuvable. Une partie de ces réponses existe d'ailleurs déjà dans vos affichages obligatoires : petit-déjeuner servi ou non, internet accessible ou non depuis les chambres, heures d'arrivée et de départ, suppléments en cas de départ tardif [2]. Il reste à les sortir du cadre accroché à la réception.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "liste",
+          "texte": "Trois endroits à corriger avant d'acheter quoi que ce soit :",
+          "elements": [
+            "**Votre fiche sur les plateformes et sur Google.** Vérifiez l'heure d'arrivée, le parking et les animaux. Une fiche contredite par votre site provoque un appel.",
+            "**Une page « Infos pratiques » sur votre site**, lisible sur un téléphone, sans document à télécharger.",
+            "**Un message avant l'arrivée**, avec l'accès, le stationnement, l'heure limite d'arrivée et le numéro à joindre après la fermeture de la réception."
+          ],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Votre logiciel de réservation sait peut-être déjà envoyer ce message. Regardez ses réglages avant de chercher un outil de plus. Dans un petit établissement, cette seule étape peut suffire.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Automatiser, vérifier ou transmettre : le tri question par question",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Toutes les questions courtes ne se valent pas. « Avez-vous un parking ? » ne change pas d'un jour à l'autre. « Reste-t-il une place ? » dépend de ce soir.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "tableau",
+          "texte": "",
+          "elements": [],
+          "entetes": [
+            "La question",
+            "Qui répond",
+            "Pourquoi"
+          ],
+          "lignes": [
+            [
+              "Heure d'arrivée et de départ, accès, wifi, animaux",
+              "L'assistant, seul",
+              "La réponse est écrite et stable"
+            ],
+            [
+              "Parking, garage à vélos, lit bébé",
+              "L'assistant donne la règle, la réception confirme la disponibilité",
+              "Le nombre de places ou de lits est limité"
+            ],
+            [
+              "Arrivée à 1 h du matin",
+              "L'assistant indique qui joindre, sans donner de code, et prévient l'équipe",
+              "Un client devant une porte fermée, c'est une nuit gâchée"
+            ],
+            [
+              "Prix, disponibilité, geste commercial",
+              "Le moteur de réservation ou une personne",
+              "Le tarif bouge, et une erreur peut vous être reprochée"
+            ],
+            [
+              "Modifier ou annuler",
+              "Une personne",
+              "Les conditions dépendent du tarif et du site de réservation"
+            ],
+            [
+              "Allergie au petit-déjeuner, chambre accessible",
+              "Une personne, toujours",
+              "Une approximation peut mettre le client en danger ou le laisser sans solution"
+            ],
+            [
+              "Malaise, incendie, intrusion",
+              "Une personne, sans délai",
+              "L'assistant renvoie aux numéros d'urgence et alerte l'équipe, rien d'autre"
+            ],
+            [
+              "Bruit, panne, réclamation",
+              "Une personne, tout de suite",
+              "Le client est sur place et attend quelqu'un"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Une seule fiche de réponses pour le téléphone, les mails et les messageries",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Le piège classique consiste à traiter chaque canal à part : un répondeur d'un côté, des réponses enregistrées de l'autre, un chatbot sur le site. Au premier changement d'horaire du petit-déjeuner, trois versions circulent.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Tenez une fiche unique, dans un simple document partagé. Une ligne par question, la réponse en deux phrases, la date de vérification, le nom de la personne qui la met à jour. L'assistant puise dedans et nulle part ailleurs. S'il ne trouve pas, il le dit et transmet.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "liste",
+          "texte": "Ce que l'IA ajoute ensuite, canal par canal :",
+          "elements": [
+            "**Messagerie et site :** elle comprend une question mal formulée et répond dans la langue du client. Faites relire vos dix réponses principales par quelqu'un qui parle cette langue.",
+            "**Mails :** elle prépare un brouillon à partir de la fiche. La réception relit et envoie.",
+            "**Téléphone :** elle répond quand personne ne peut décrocher, traite les questions stables et prend un message pour le reste. C'est le canal le plus délicat, à ouvrir en dernier."
+          ],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Nous détaillons cette façon de faire sur notre page [relation client](/metiers/relation-client/). Si vos questions tiennent sur les doigts d'une main, un [chatbot à boutons](/blog/chatbot-vs-agent-ia-tpe/) fera le travail sans IA.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Six règles à fixer avant d'ouvrir l'assistant",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "**Il ne promet rien qui ne soit écrit.** Au Canada, un tribunal a ordonné à Air Canada de payer un passager mal renseigné par son chatbot. La compagnie soutenait que le chatbot était une entité distincte, responsable de ses actes [3]. La décision n'est pas française, mais l'avertissement vaut pour un départ tardif annoncé gratuit par erreur.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Il ne demande jamais de paiement ni de numéro de carte.** Le GHR, organisation professionnelle du secteur, a décrit une fraude où un faux hôtelier contacte le client et lui demande de prépayer la nuitée par un lien WhatsApp [4]. Si votre assistant envoie lui aussi des liens de paiement, vos clients ne pourront plus distinguer le vrai du faux. Écrivez dans le message de confirmation par quel canal vous encaissez, et que vous n'en utilisez aucun autre.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Il ne réclame pas de photo de pièce d'identité.** Le journal L'Hôtellerie Restauration le rappelle à ses lecteurs hôteliers : ils n'ont aucun droit d'en faire une photocopie [8]. Selon la CNIL, vous pouvez en revanche demander à la voir, notamment parce que les clients étrangers doivent remplir et signer une fiche individuelle de police à leur arrivée [5]. Ce moment se passe à la réception, pas dans une messagerie.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Il se présente.** Depuis le 2 août 2026, des règles européennes obligent certains systèmes d'IA à informer les utilisateurs qu'ils interagissent avec une IA [6]. Annoncez-le dès le premier message : « Je suis l'assistant IA de l'hôtel, la réception prend le relais quand vous le souhaitez. »",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Il ne garde pas tout.** Un client peut écrire de lui-même qu'il est allergique ou en fauteuil. La CNIL note que les chatbots peuvent recevoir ainsi des données sensibles, et demande un système de purge, immédiat ou au moins régulier [9]. Les données ne sont conservées que pour la durée nécessaire [9]. Dites aussi à vos clients ce que deviennent leurs messages : voyez [les règles RGPD](/blog/rgpd-ia-pme/).",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Il ne donne aucun code d'accès.** Ni porte, ni boîte à clés. Ces codes ne figurent pas dans sa fiche : la réception les envoie elle-même au client dont la réservation est vérifiée.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Ce que les clients attendent encore de vous",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Une étude Ipsos.Digital réalisée pour Mews, un éditeur de logiciels hôteliers, auprès de 1 000 Français donne la mesure : 77 % préfèrent un accueil et des services gérés par un collaborateur de l'hôtel plutôt que par l'IA [7]. Mais 74 % plébiscitent un modèle hybride, qui allie interaction personnelle et options en libre-service [7].",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Pour un hôtel indépendant, la conclusion est simple. L'assistant prend le code du wifi, vous gardez le conseil du restaurant où vous dînez vous-même. S'il libère la réception et que personne ne lève davantage les yeux vers le client, vous avez automatisé la mauvaise moitié.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "exemple",
+          "texte": "Un hôtel de 25 chambres reçoit 20 questions répétitives par jour, à 3 minutes chacune, interruption comprise.",
+          "elements": [
+            "Temps passé : 20 × 3 = 60 minutes par jour.",
+            "Le message avant l'arrivée en supprime 8 : il en reste 12, soit 36 minutes.",
+            "L'assistant en traite 7 : il en reste 5, soit 15 minutes.",
+            "Dans cet exemple, le message gagne 24 minutes et l'assistant 21. Commencez par le message."
+          ],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Répondre aux questions clients d'un hôtel automatiquement : par où commencer",
+      "blocs": [
+        {
+          "type": "etapes",
+          "texte": "",
+          "elements": [
+            "**Comptez** les questions pendant une semaine, avec leur canal.",
+            "**Écrivez la fiche** des quinze réponses les plus demandées, et faites-la valider par la réception et le veilleur de nuit.",
+            "**Corrigez** votre site, votre fiche Google et vos annonces sur les plateformes.",
+            "**Programmez le message avant l'arrivée**, puis comptez à nouveau.",
+            "**Ouvrez l'assistant sur un seul canal**, la messagerie du site par exemple, avec un relais vers la réception.",
+            "**Relisez ses réponses chaque jour** pendant deux semaines. Chaque erreur corrige la fiche, pas seulement l'assistant.",
+            "**N'ajoutez le téléphone** que si les appels manqués restent nombreux."
+          ],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Prévoyez aussi la fermeture saisonnière, les travaux et les jours de fête : ce sont les moments où une fiche oubliée donne de mauvaises réponses. Une date de relecture dans l'agenda de la réception suffit.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Quelles questions de clients un hôtel peut-il automatiser ?",
+      "reponse": "Celles dont la réponse est stable et déjà écrite : heure d'arrivée, accès, wifi, petit-déjeuner, animaux. Gardez une personne pour les prix négociés, les annulations, les allergies, l'accessibilité et les réclamations."
+    },
+    {
+      "question": "Un chatbot peut-il répondre aux messages de Booking ou de WhatsApp ?",
+      "reponse": "Cela dépend de votre logiciel hôtelier et de l'accès que la plateforme donne aux outils extérieurs. Demandez une démonstration sur votre propre compte avant de signer. N'y faites jamais circuler de demande de paiement par lien."
+    },
+    {
+      "question": "L'hôtel est-il responsable si son chatbot se trompe ?",
+      "reponse": "Partez du principe que oui. Au Canada, un tribunal a ordonné à Air Canada de payer un passager mal informé par son chatbot [3]. Limitez l'assistant à votre fiche validée et gardez une trace des échanges, pour une durée limitée et annoncée aux clients. Pour un litige en France, demandez conseil à un avocat."
+    },
+    {
+      "question": "Faut-il un assistant IA dans un hôtel de dix chambres ?",
+      "reponse": "Souvent non. Une page d'infos pratiques, un message avant l'arrivée et des réponses enregistrées couvrent l'essentiel. L'assistant devient utile si vous manquez des appels ou si la réception est fermée une partie de la journée."
+    }
+  ],
+  "cta_titre": "Quelles questions reviennent *dix fois par jour* ?",
+  "cta_texte": "Venez à l'audit gratuit de 45 minutes avec votre relevé d'une semaine. On vous dit si un message avant l'arrivée suffit ou si un assistant se justifie. Sans engagement.",
+  "sources": [
+    {
+      "url": "https://www.hijiffy.com/wp-content/uploads/2023/11/FR-Top-50-FAQs-in-the-summer-2023.pdf",
+      "titre": "Ce que les clients d'hôtels souhaitent vraiment savoir : les 50 questions les plus fréquentes de l'été 2023",
+      "editeur": "HiJiffy",
+      "extraits": [
+        {
+          "affirmation": "Taille de l'échantillon.",
+          "citation": "plus de 1 800 hôtels"
+        },
+        {
+          "affirmation": "Première question du classement.",
+          "citation": "Quelle est l'heure du check-in ?"
+        },
+        {
+          "affirmation": "Le parking figure dans la liste, au septième thème.",
+          "citation": "Disposez-vous d'un parking ?"
+        },
+        {
+          "affirmation": "Le petit-déjeuner figure dans la liste, au dixième thème.",
+          "citation": "Qu'est-ce qui est servi au petit-déjeuner ?"
+        },
+        {
+          "affirmation": "Les animaux figurent dans la liste, au quinzième thème.",
+          "citation": "Autorisez-vous les animaux domestiques ?"
+        }
+      ]
+    },
+    {
+      "url": "https://www.ghr.fr/reglementation-fiscalite/les-obligations-dans-les-hotels/focus-sur-l-affichage-des-prix",
+      "titre": "Focus sur l'affichage des prix (hôtels)",
+      "editeur": "GHR, Groupement des hôtelleries et restaurations de France",
+      "extraits": [
+        {
+          "affirmation": "Le petit-déjeuner servi ou non doit être précisé.",
+          "citation": "Il doit être précisé si le petit déjeuner est servi ou non dans l'établissement"
+        },
+        {
+          "affirmation": "L'accès à internet doit être précisé.",
+          "citation": "si une connexion à internet est accessible ou non depuis les chambres"
+        },
+        {
+          "affirmation": "Les heures d'arrivée et de départ sont affichées.",
+          "citation": "des heures d'arrivée et de départ"
+        },
+        {
+          "affirmation": "Les suppléments de départ tardif sont affichés.",
+          "citation": "les suppléments appliqués en cas de départs tardifs"
+        }
+      ]
+    },
+    {
+      "url": "https://www.lemondeinformatique.fr/actualites/lireamp-l-hallucination-du-chatbot-d-air-canada-revele-la-responsabilite-juridique-des-entreprises-face-a-l-ia-93025.html",
+      "titre": "L'hallucination du chatbot d'Air Canada révèle la responsabilité juridique",
+      "editeur": "Le Monde informatique",
+      "extraits": [
+        {
+          "affirmation": "Le tribunal a condamné la compagnie à payer le passager.",
+          "citation": "a ordonné à la compagnie aérienne de payer"
+        },
+        {
+          "affirmation": "Argument de la compagnie.",
+          "citation": "une entité juridique distincte qui est responsable de ses propres actions"
+        },
+        {
+          "affirmation": "Devoir de la compagnie envers le passager, M. Moffatt.",
+          "citation": "Air Canada avait un devoir de diligence envers M. Moffatt"
+        }
+      ]
+    },
+    {
+      "url": "https://www.ghr.fr/europe-numerique/actualites/vigilance-tentatives-d-hameconnage-sur-booking-com",
+      "titre": "Vigilance : Tentatives d'hameçonnage sur Booking.com",
+      "editeur": "GHR, Groupement des hôtelleries et restaurations de France",
+      "extraits": [
+        {
+          "affirmation": "Demande de prépaiement par lien WhatsApp.",
+          "citation": "contacte le client en lui demandant de prépayer la nuitée via un lien WhatsApp"
+        },
+        {
+          "affirmation": "Le fraudeur se fait passer pour l'hôtelier.",
+          "citation": "se faire passer pour l'hôtelier et/ou le restaurateur"
+        }
+      ]
+    },
+    {
+      "url": "https://cnil.fr/fr/cnil-direct/question/un-hotelier-peut-il-faire-une-copie-de-ma-piece-didentite",
+      "titre": "Un hôtelier peut-il faire une copie de ma pièce d'identité ?",
+      "editeur": "CNIL",
+      "extraits": [
+        {
+          "affirmation": "L'hôtelier peut demander à voir la pièce.",
+          "citation": "Il peut cependant vous demander de présenter une pièce d'identité afin de justifier votre nationalité."
+        },
+        {
+          "affirmation": "Fiche de police pour les clients étrangers.",
+          "citation": "les hôteliers sont tenus de faire remplir et signer par toute personne étrangère"
+        },
+        {
+          "affirmation": "Nom et moment de la fiche.",
+          "citation": "dès son arrivée, une fiche individuelle de police"
+        }
+      ]
+    },
+    {
+      "url": "https://digital-strategy.ec.europa.eu/fr/news/commission-starts-enforcing-ai-act-rules-and-new-transparency-requirements-2-august",
+      "titre": "La Commission commence à faire appliquer les règles de la législation sur l'IA et les nouvelles exigences de transparence le 2 août",
+      "editeur": "Commission européenne",
+      "extraits": [
+        {
+          "affirmation": "Les systèmes qui dialoguent avec le public doivent se signaler comme IA.",
+          "citation": "obligeant certains systèmes d'IA à informer les utilisateurs lorsqu'ils interagissent avec l'IA"
+        },
+        {
+          "affirmation": "Date d'application.",
+          "citation": "À partir du 2 août 2026"
+        }
+      ]
+    },
+    {
+      "url": "https://www.lhotellerie-restauration.fr/actualite/technologie-en-hotellerie-une-adoption-prudente-par-les-voyageurs-francais",
+      "titre": "Technologie en hôtellerie : une adoption prudente par les voyageurs français",
+      "editeur": "L'Hôtellerie Restauration",
+      "extraits": [
+        {
+          "affirmation": "Commanditaire.",
+          "citation": "réalisé par Ipsos.Digital pour Mews"
+        },
+        {
+          "affirmation": "Échantillon.",
+          "citation": "auprès de 1 000 Français âgés de 18 à 75 ans"
+        },
+        {
+          "affirmation": "Préférence pour l'humain.",
+          "citation": "les clients français continuent à préférer, à une très large majorité (77 %)"
+        },
+        {
+          "affirmation": "Objet de la préférence.",
+          "citation": "un accueil hôtelier et des services gérés par un collaborateur de l'hôtel"
+        },
+        {
+          "affirmation": "Alternative écartée.",
+          "citation": "plutôt que par l'intelligence artificielle"
+        },
+        {
+          "affirmation": "Modèle hybride.",
+          "citation": "Ils sont 74 % à plébisciter un modèle hybride alliant interaction personnelle et options en libre-service."
+        }
+      ]
+    },
+    {
+      "url": "https://www.lhotellerie-restauration.fr/actualite/fiche-de-police",
+      "titre": "Fiche de police",
+      "editeur": "L'Hôtellerie Restauration",
+      "extraits": [
+        {
+          "affirmation": "La photocopie de la pièce d'identité n'est pas permise.",
+          "citation": "aucun droit ni pouvoir de faire une photocopie de la pièce d'identité ou du passeport"
+        }
+      ]
+    },
+    {
+      "url": "https://www.cnil.fr/fr/chatbots-les-conseils-de-la-cnil-pour-respecter-les-droits-des-personnes",
+      "titre": "Chatbots : les conseils de la CNIL pour respecter les droits des personnes",
+      "editeur": "CNIL",
+      "extraits": [
+        {
+          "affirmation": "Durée de conservation limitée.",
+          "citation": "Les données doivent être conservées pour la durée nécessaire"
+        },
+        {
+          "affirmation": "Données sensibles fournies par l'utilisateur.",
+          "citation": "des données sensibles directement fournies par l'utilisateur"
+        },
+        {
+          "affirmation": "Purge.",
+          "citation": "un système de purge, immédiat ou au moins régulier"
+        }
+      ]
+    }
+  ],
+  "publie_le": "2027-01-01"
+}

@@ -221,5 +221,12 @@
       "www.lemondedudroit.fr"
     ],
     "empreinte": "695a260c06e52616"
+  },
+  {
+    "date": "2027-01-01",
+    "sujet": "hotel|répondre aux questions clients hôtel automatiquement",
+    "statut": "publié",
+    "slug": "repondre-questions-clients-hotel-automatiquement",
+    "empreinte": "fb4ae895debce1c7"
   }
 ]
