@@ -8,8 +8,8 @@ Site de l'agence Kolya — intégration IA pour PME à Paris et en France.
 
 - `index.html` — home (hero, problème, solution, services, 20 cas d'usage, méthode, résultats, CTA)
 - `contact.php` — handler du formulaire d'audit gratuit
-- `assets/kolya-carre.css` — nouveau style « carré » (fond blanc, angles droits), utilisé par la home
-- `assets/avant-apres.js` — animation d'accueil de la home (boutique avant / après), pilotée par le défilement
+- `assets/accueil/` — images de la home ; `assets/accueil/3d/` — ouverture 3D (three.js, colibri vectoriel `colibri.js`) et polices. Le style de la home est dans `index.html`
+- `assets/kolya-carre.css`, `assets/avant-apres.js` — ancienne home (décembre 2026) ; la feuille de style sert encore à `app-chantier`
 - `assets/kolya.css` — design system d'origine, utilisé par toutes les autres pages
 - `assets/` — images (hero, mockups, cases, illustrations, logos)
 - `metiers/<slug>/index.html` — 20 pages métier (un cas d'usage par métier)
