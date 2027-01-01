@@ -204,5 +204,22 @@
     "statut": "publié",
     "slug": "confirmer-rendez-vous-cabinet-dentaire",
     "empreinte": "64dc44c0678ab3f9"
+  },
+  {
+    "date": "2027-01-01",
+    "sujet": "projet-ia|créer un agent ia sur mesure pour son entreprise",
+    "statut": "publié",
+    "slug": "creer-agent-ia-sur-mesure-prestataire",
+    "empreinte": "42c161d31be6ce06"
+  },
+  {
+    "date": "2027-01-01",
+    "sujet": "hotel|répondre aux questions clients hôtel automatiquement",
+    "statut": "écarté",
+    "raison": "Page source illisible (réponse 403) : https://www.lemondedudroit.fr/pi-tic/279-technologies-de-l-information/91519-air-canada-est-responsable-des-erreurs-de-son-chatbot.html",
+    "illisibles": [
+      "www.lemondedudroit.fr"
+    ],
+    "empreinte": "695a260c06e52616"
   }
 ]

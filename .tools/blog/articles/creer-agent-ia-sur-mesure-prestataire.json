@@ -1,0 +1,425 @@
+{
+  "slug": "creer-agent-ia-sur-mesure-prestataire",
+  "metier": "projet-ia",
+  "metier_label": "Projet IA",
+  "requete": "créer un agent IA sur mesure pour son entreprise",
+  "titre_seo": "Créer un agent IA sur mesure : à qui confier le projet",
+  "h1": "Créer un agent IA sur mesure pour son entreprise : *à qui confier le projet*",
+  "description": "Éditeur de votre logiciel, indépendant, agence ou équipe interne : qui peut créer votre agent IA sur mesure, dans quel cas, et quoi signer avant de commencer.",
+  "chapo": "Vous savez ce que vous voulez confier à un outil : trier des demandes, préparer des réponses, recopier des informations d'un logiciel à l'autre. Vous ne savez pas qui appeler. Le bon interlocuteur dépend moins de la technologie que de trois choses : où vivent vos données, ce que l'outil aura le droit de faire, et qui s'en occupera dans un an.",
+  "reponse_courte": "Pour créer un agent IA sur mesure, appelez d'abord l'éditeur du logiciel où se trouvent vos données : la fonction existe peut-être. Sinon, un indépendant convient à une tâche unique et bien décrite, une agence à un outil qui relie plusieurs logiciels et doit être suivi. Gardez le projet en interne si une personne de l'équipe a le temps et le goût de le maintenir.",
+  "a_retenir": [
+    "Le type de prestataire se choisit d'après la tâche, pas d'après la démonstration.",
+    "Commencez par un outil qui prépare et laisse un humain valider.",
+    "Payer un logiciel sur commande ne vous en donne pas les droits : il faut un écrit.",
+    "Dès un certain montant de contrat, vous devez demander une attestation de vigilance à votre prestataire."
+  ],
+  "sections": [
+    {
+      "titre": "Sur mesure, mais par rapport à quoi ?",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Kolya crée ce type d'outils. Nous avons donc un intérêt dans votre choix, et cet article vous dira aussi quand vous passer de nous.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "La plupart des entreprises ne partent pas d'une feuille blanche. Parmi celles qui utilisent l'IA, 80 % ont acheté des logiciels ou systèmes du commerce prêts à l'emploi, selon l'Insee [1]. C'est souvent raisonnable : la mise à jour et les pannes sont alors l'affaire de l'éditeur.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Le sur-mesure se défend dans un cas précis : la tâche suit des règles qui n'appartiennent qu'à vous, ou elle passe par plusieurs logiciels qui s'ignorent. Un exemple : lire une demande reçue par mail, retrouver le client dans votre fichier, vérifier un stock, puis préparer une réponse avec vos conditions. Si votre besoin tient dans un seul logiciel, cherchez d'abord l'option dans ses réglages.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Vérifiez aussi qu'il vous faut un agent, donc un outil qui agit. S'il s'agit de répondre à quelques questions fixes, un simple chatbot suffit : nous avons détaillé [la différence entre les deux](/blog/chatbot-vs-agent-ia-tpe/).",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Cinq interlocuteurs possibles, et le bon cas pour chacun",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Ce tableau compare des façons de travailler, pas des noms. Il y a de bons et de mauvais professionnels dans chaque ligne.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "tableau",
+          "texte": "",
+          "elements": [],
+          "entetes": [
+            "Interlocuteur",
+            "Quand c'est le bon choix",
+            "Question à lui poser",
+            "Signal d'alerte"
+          ],
+          "lignes": [
+            [
+              "L'éditeur de votre logiciel métier",
+              "Toutes les données utiles sont déjà dans son outil",
+              "Cette fonction existe-t-elle aujourd'hui, et puis-je l'essayer sur mes dossiers ?",
+              "« C'est prévu » sans date ni essai possible"
+            ],
+            [
+              "Une personne de votre équipe, avec un outil à assembler soi-même",
+              "Une tâche interne, sans données sensibles, et quelqu'un que cela intéresse",
+              "Qui le répare si cette personne est en congé ?",
+              "L'outil dépend d'un compte personnel"
+            ],
+            [
+              "Un indépendant",
+              "Une tâche unique, bien décrite, un ou deux logiciels à relier",
+              "Qui prend le relais si vous êtes indisponible ?",
+              "Pas de documentation prévue dans le devis"
+            ],
+            [
+              "Une agence spécialisée",
+              "Plusieurs logiciels, plusieurs utilisateurs, un suivi dans la durée",
+              "Qui fera le travail, et qui répondra dans six mois ?",
+              "Un outil proposé avant d'avoir compris la tâche"
+            ],
+            [
+              "Une société de services informatiques",
+              "Un système déjà complexe, ou un prestataire qui gère déjà vos serveurs et vos accès",
+              "Avez-vous déjà livré un agent de cette taille, et puis-je le voir fonctionner ?",
+              "Un projet trop petit pour être suivi sérieusement"
+            ]
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Vous hésitez entre deux lignes ? Prenez la plus légère des deux et réduisez la tâche. Passer d'un indépendant à une agence se fait bien si tout est documenté. Sortir d'un projet trop gros est plus pénible.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Si vous penchez pour une agence, notre article sur [les critères pour la choisir](/blog/comment-choisir-agence-ia/) donne les questions à poser à chacune.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Décrire la tâche en une page, avant tout rendez-vous",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Sans description, chaque prestataire devine un projet différent et vos devis ne se comparent pas. Une page suffit. Écrivez-la avec la personne qui fait la tâche aujourd'hui, pas à sa place.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "liste",
+          "texte": "Ce qu'elle doit contenir :",
+          "elements": [
+            "**Le déclencheur.** Un mail arrive, un formulaire est rempli, une date approche.",
+            "**Les règles.** Ce que vous faites dans le cas normal, puis les trois exceptions les plus fréquentes.",
+            "**Les logiciels touchés**, avec le nom exact et le type d'abonnement : certains ne s'ouvrent à un outil extérieur que dans leurs formules supérieures.",
+            "**Dix exemples tirés de cas réels**, dont deux qui ont mal tourné. Retirez tout ce qui permet de reconnaître une personne : nom, adresse, téléphone, mail, numéro de dossier.",
+            "**La limite.** Ce que l'outil n'a pas le droit de faire seul."
+          ],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Cette page sert aussi de test. Un prestataire sérieux vous interrogera sur les exceptions. Un autre vous parlera du modèle d'IA qu'il utilise. Et si vous n'arrivez pas à écrire les règles, aucun outil ne les devinera : mettez-les d'abord au clair dans l'équipe.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Un agent agit : fixez ce qu'il a le droit de faire",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Un agent IA ne se contente pas de répondre, il peut envoyer, modifier, commander. Une mauvaise lecture de la demande de départ peut donc avoir des suites. La CNIL et le Conseil de l'IA et du Numérique le rappellent dans une note exploratoire, et évoquent une intervention humaine pour les conséquences jugées critiques [2].",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "En pratique, demandez trois niveaux. L'outil lit et classe seul. Il prépare les messages ou les modifications, qu'une personne valide. Il ne supprime rien, ne paie rien et ne promet rien. Vous pourrez élargir après quelques semaines, en regardant ses erreurs.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Exigez aussi un bouton d'arrêt et un historique lisible des actions. La même note envisage de pouvoir interrompre un processus à tout moment, et parle de mécanismes de traçabilité [2]. Si un prestataire n'a pas de réponse sur ces deux points, prenez-le comme un signal d'alerte.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Restez enfin prudent sur le mot lui-même. Le cabinet Gartner prévoit que plus de 40 % des projets d'IA agentique pourraient être abandonnés d'ici 2027, et signale des fournisseurs qui rebaptisent des technologies existantes [3]. C'est une prévision, pas un constat. Elle invite à demander une démonstration sur vos exemples plutôt que sur les leurs.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Ce qu'il faut signer avant la première ligne de code",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "**Les droits sur l'outil.** Quand un logiciel est réalisé sur commande, le client n'acquiert pas les droits sur l'œuvre. Il lui faut un contrat de licence ou de cession [4]. La cession s'écrit, et elle énumère les droits cédés [5]. La situation est différente pour un salarié qui crée un logiciel dans ses fonctions : les droits patrimoniaux reviennent alors à l'employeur [4][5].",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**L'attestation de vigilance.** Pour un contrat d'un montant supérieur ou égal à 5 000 € hors taxe, demandez-la à votre prestataire, y compris si le paiement est étalé [6]. Elle est délivrée par l'Urssaf, et se redemande tous les 6 mois jusqu'à la fin du contrat [6]. Un indépendant ou une agence habitués aux entreprises l'envoient sans discuter.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Les données personnelles.** Si le prestataire traite pour votre compte des noms, des adresses ou des messages, il est en général votre sous-traitant au sens du RGPD. Un contrat écrit, ou un autre acte juridique, est alors obligatoire [7]. Notre article sur [le RGPD et l'IA](/blog/rgpd-ia-pme/) reprend les points à vérifier.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Les comptes.** Ce n'est pas une règle de droit, c'est du bon sens : les abonnements, les accès et le dépôt du code sont ouverts au nom de votre société, avec le prestataire en invité. Pour une clause délicate ou un outil central dans votre activité, faites relire le contrat par un avocat.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Créer un agent IA sur mesure pour son entreprise, étape par étape",
+      "blocs": [
+        {
+          "type": "etapes",
+          "texte": "",
+          "elements": [
+            "**Mesurez la tâche.** Pendant deux semaines, notez combien de fois elle revient et combien de temps elle prend.",
+            "**Cherchez l'option existante.** Appelez l'éditeur de votre logiciel et demandez un essai.",
+            "**Écrivez la page de description**, avec les dix exemples.",
+            "**Consultez trois interlocuteurs** de types différents, avec la même page.",
+            "**Commandez une première version étroite :** un seul type de demande, validation humaine partout.",
+            "**Testez sur des cas passés**, dont vous connaissez la bonne réponse. Rendez-les anonymes, ou attendez que le contrat sur les données personnelles soit signé.",
+            "**Décidez sur vos chiffres :** temps gagné, erreurs relevées, avis de l'équipe. Élargissez, corrigez ou arrêtez."
+          ],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "exemple",
+          "texte": "Une tâche de 6 minutes, faite 15 fois par jour, 220 jours par an. L'outil prépare, une personne relit en 2 minutes.",
+          "elements": [
+            "Temps actuel : 6 × 15 = 90 minutes par jour.",
+            "Temps avec l'outil : 2 × 15 = 30 minutes par jour.",
+            "Gain : 60 minutes par jour, soit 220 heures par an.",
+            "Avec 3 demandes par jour au lieu de 15, le gain tombe à 44 heures par an : le sur-mesure devient difficile à justifier."
+          ],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Remplacez ces hypothèses par les vôtres, ou passez par notre [calculateur](/calculateur-roi-ia/). Comparez ensuite le résultat au devis et à l'entretien annuel. Si le gain reste mince, un modèle de mail bien rangé ou une règle de tri dans votre messagerie fera l'affaire.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Peut-on créer un agent IA soi-même, sans savoir coder ?",
+      "reponse": "Oui, pour une tâche interne et simple, avec un outil à assembler soi-même. N'y mettez pas de données sensibles. Pour toute donnée personnelle, vérifiez d'abord le contrat de sous-traitance proposé par le service et l'usage qu'il fait de vos données. Le point faible est l'entretien : désignez deux personnes qui savent comment il fonctionne."
+    },
+    {
+      "question": "Vaut-il mieux un freelance ou une agence pour un agent IA ?",
+      "reponse": "Un freelance convient à une tâche unique et bien décrite. Une agence se justifie si l'outil relie plusieurs logiciels ou si vous ne pouvez pas attendre en cas de panne. Dans les deux cas, demandez la documentation et un relais nommé."
+    },
+    {
+      "question": "Suis-je propriétaire de l'agent IA que j'ai payé ?",
+      "reponse": "Pas automatiquement. Pour un logiciel réalisé sur commande, il faut un contrat de licence ou de cession [4]. La cession doit être écrite et énumérer les droits cédés [5]. Réglez ce point avant la commande."
+    },
+    {
+      "question": "Faut-il dire aux clients qu'ils parlent à une IA ?",
+      "reponse": "Prévoyez-le dès que l'outil dialogue avec eux. Depuis le 2 août 2026, les règles européennes obligent certains systèmes d'IA à informer les utilisateurs lorsqu'ils interagissent avec l'IA [8]. Demandez à votre prestataire si le vôtre est concerné, et comment il l'affiche."
+    }
+  ],
+  "cta_titre": "Sur mesure, ou *déjà dans votre logiciel* ?",
+  "cta_texte": "Apportez votre page de description à l'audit gratuit de 45 minutes. On vous dit quel type d'interlocuteur lui correspond, même si ce n'est pas nous. Sans engagement.",
+  "sources": [
+    {
+      "url": "https://www.insee.fr/fr/statistiques/fichier/version-html/9025878/IP2120.pdf",
+      "titre": "Le taux d'usage de l'intelligence artificielle multiplié par trois entre 2023 et 2025",
+      "editeur": "Insee",
+      "extraits": [
+        {
+          "affirmation": "Les entreprises passent surtout par des logiciels du commerce.",
+          "citation": "l'achat de logiciels ou systèmes du commerce"
+        },
+        {
+          "affirmation": "Part des entreprises utilisatrices concernées.",
+          "citation": "prêts à l'emploi pour 80 % des entreprises utilisant l'IA"
+        }
+      ]
+    },
+    {
+      "url": "https://www.cnil.fr/sites/default/files/2026-07/ia-cianum-cnil.pdf",
+      "titre": "IA agentique et protection des données personnelles : équation à inconnues multiples pour les utilisateurs",
+      "editeur": "CNIL et Conseil de l'IA et du Numérique",
+      "extraits": [
+        {
+          "affirmation": "Une mauvaise lecture de la demande peut avoir des suites.",
+          "citation": "une mauvaise interprétation de la requête initiale ou une erreur dans l'analyse peut conduire"
+        },
+        {
+          "affirmation": "Intervention humaine pour les conséquences critiques.",
+          "citation": "une intervention humaine pour des conséquences jugées critiques"
+        },
+        {
+          "affirmation": "Possibilité d'arrêt à tout moment.",
+          "citation": "d'interrompre à tout moment l'exécution d'un processus agentique"
+        },
+        {
+          "affirmation": "Traçabilité des décisions.",
+          "citation": "des mécanismes de traçabilité permettant de reconstituer"
+        }
+      ]
+    },
+    {
+      "url": "https://www.lemondeinformatique.fr/actualites/lire-gartner-predit-l-abandon-de-40-des-projets-d-ia-agentique-d-ici-2027-97251.html",
+      "titre": "Gartner prédit l'abandon de 40 % des projets d'IA agentique d'ici 2027",
+      "editeur": "Le Monde informatique",
+      "extraits": [
+        {
+          "affirmation": "Prévision d'abandon de projets.",
+          "citation": "plus de 40 % des projets d'IA agentique pourraient être abandonnés d'ici 2027"
+        },
+        {
+          "affirmation": "Des fournisseurs rebaptisent l'existant.",
+          "citation": "de nombreux fournisseurs rebaptisent des technologies existantes"
+        }
+      ]
+    },
+    {
+      "url": "https://www.normandie-univ.fr/wp-content/uploads/sites/72/2020/11/La_protection_des_logiciels.pdf",
+      "titre": "La protection des logiciels",
+      "editeur": "Normandie Université",
+      "extraits": [
+        {
+          "affirmation": "Le client n'acquiert pas les droits sur une commande.",
+          "citation": "le client n'acquiert aucunement les droits sur l'œuvre"
+        },
+        {
+          "affirmation": "Il faut une licence ou une cession.",
+          "citation": "il faut conclure un contrat de licence ou de cession"
+        },
+        {
+          "affirmation": "Logiciel créé par un salarié.",
+          "citation": "la propriété des droits patrimoniaux ayant trait au logiciel revient à l'employeur"
+        }
+      ]
+    },
+    {
+      "url": "https://www.justice.fr/fiche/contrat-cession-droits-auteur",
+      "titre": "Contrat de cession de droits d'auteur",
+      "editeur": "Justice.fr",
+      "extraits": [
+        {
+          "affirmation": "La cession est écrite et énumère les droits.",
+          "citation": "doit être rédigé par écrit et doit énumérer limitativement les droits cédés"
+        },
+        {
+          "affirmation": "Cas du logiciel créé par un salarié.",
+          "citation": "Pour les logiciels créés par un salarié dans l'exercice de ses fonctions"
+        },
+        {
+          "affirmation": "Cession automatique à l'employeur.",
+          "citation": "les droits patrimoniaux sont cédés automatiquement à l'employeur"
+        }
+      ]
+    },
+    {
+      "url": "https://www.justice.fr/fiche/obtenir-attestation-vigilance",
+      "titre": "Comment obtenir une attestation de vigilance ?",
+      "editeur": "Justice.fr",
+      "extraits": [
+        {
+          "affirmation": "Seuil du contrat.",
+          "citation": "contrat d'un montant supérieur ou égal à 5 000 € hors taxe"
+        },
+        {
+          "affirmation": "Le fractionnement ne change rien.",
+          "citation": "Peu importe qu'elle fasse l'objet de plusieurs paiements ou facturations d'un montant inférieur."
+        },
+        {
+          "affirmation": "Périodicité.",
+          "citation": "tous les 6 mois jusqu'à la fin de l'exécution du contrat"
+        },
+        {
+          "affirmation": "Émetteur.",
+          "citation": "L'attestation de vigilance est délivrée par l'Urssaf."
+        },
+        {
+          "affirmation": "Le donneur d'ordre la réclame.",
+          "citation": "le donneur d'ordre réclame l'attestation de vigilance"
+        }
+      ]
+    },
+    {
+      "url": "https://cnil.fr/fr/node/167268",
+      "titre": "Responsable du traitement, sous-traitants : comment bien identifier son rôle ?",
+      "editeur": "CNIL",
+      "extraits": [
+        {
+          "affirmation": "Le contrat écrit est obligatoire.",
+          "citation": "Un contrat écrit, ou un autre acte juridique, est obligatoire entre le responsable et le sous-traitant."
+        }
+      ]
+    },
+    {
+      "url": "https://digital-strategy.ec.europa.eu/fr/news/commission-starts-enforcing-ai-act-rules-and-new-transparency-requirements-2-august",
+      "titre": "La Commission commence à faire appliquer les règles de la législation sur l'IA et les nouvelles exigences de transparence le 2 août",
+      "editeur": "Commission européenne",
+      "extraits": [
+        {
+          "affirmation": "Les systèmes qui dialoguent avec le public doivent se signaler comme IA.",
+          "citation": "obligeant certains systèmes d'IA à informer les utilisateurs lorsqu'ils interagissent avec l'IA"
+        },
+        {
+          "affirmation": "Date d'application.",
+          "citation": "À partir du 2 août 2026"
+        }
+      ]
+    }
+  ],
+  "publie_le": "2027-01-01"
+}
