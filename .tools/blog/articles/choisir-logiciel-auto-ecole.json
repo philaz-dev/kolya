@@ -1,0 +1,457 @@
+{
+  "slug": "choisir-logiciel-auto-ecole",
+  "metier": "auto-ecole",
+  "metier_label": "Auto-école",
+  "requete": "choisir un logiciel auto-école",
+  "titre_seo": "Choisir un logiciel auto-école : les bonnes questions",
+  "h1": "Choisir un logiciel auto-école, *ou compléter le vôtre*",
+  "description": "Livret numérique, prix, export des dossiers élèves : comment choisir un logiciel auto-école, et reconnaître les rares cas où un outil sur mesure se justifie.",
+  "chapo": "Trois démonstrations, trois commerciaux, et le même planning coloré à l'écran. Pour choisir un logiciel auto-école, la démonstration ne suffit pas : il faut savoir ce qui se passe quand un élève change de boîte, quand une leçon n'est pas déclarée et quand vous voulez partir.",
+  "reponse_courte": "Prenez un logiciel du commerce pour tout ce qui touche à l'administration : livret numérique, dossiers, examens. Rejouez-y une semaine type de votre école, avec des élèves fictifs, et vérifiez par écrit comment récupérer vos données. Un outil adapté à votre organisation ne se justifie qu'à côté de ce logiciel, pour une tâche précise que personne ne couvre et qui vous prend du temps chaque semaine.",
+  "a_retenir": [
+    "Le raccordement au livret numérique passe avant toutes les autres fonctions.",
+    "Le prix affiché compte moins que ce qui le fait monter : inscriptions, agences, options.",
+    "Demandez un export complet pendant l'essai, pas le jour où vous partez.",
+    "Le sur mesure vient à côté d'un logiciel conforme, jamais à sa place."
+  ],
+  "sections": [
+    {
+      "titre": "Commencez par le livret numérique, pas par le planning",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Le planning se voit, le livret numérique se subit. C'est pourtant le premier point à vérifier chez un éditeur. Il est obligatoire depuis 2024 [3], et l'administration ne fournit pas l'outil de saisie : son guide demande de « disposer impérativement d'une solution éditeur », planning et/ou portail pédagogique [1]. Il précise aussi de n'utiliser qu'une seule des deux [1].",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Ce détail a une conséquence directe sur votre choix. Si le planning vient d'un éditeur et le suivi pédagogique d'un autre, décidez lequel des deux déclare les leçons. Deux outils qui déclarent, c'est le risque de doublons. Aucun qui déclare, c'est pire : selon l'éditeur AutoSoft, une heure donnée mais non déclarée ne compte pas dans le calcul des places d'examen de l'école [2].",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Le même éditeur signale que les heures déjà prises en compte dans un calcul ne peuvent plus être modifiées [2]. Demandez donc à voir l'écran qui liste les leçons refusées ou en attente, et qui reçoit l'alerte. Un logiciel qui envoie sans jamais montrer les erreurs vous laissera les découvrir trop tard.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Aucun logiciel ne vous protège en revanche d'une panne côté État. Le service des demandes de permis a ainsi été suspendu après une cyberattaque, avec un risque de perturbation des démarches des auto-écoles [7]. Gardez une copie des dossiers en cours hors du logiciel, dans un espace protégé.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Choisir un logiciel auto-école sur une semaine réelle",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Un commercial montre une semaine idéale. Rejouez la vôtre, avec des noms inventés : un élève qui passe en boîte automatique, un moniteur absent le mardi, une leçon payée mais reportée, un dossier en conduite accompagnée. Faites la manipulation vous-même, sans aide. Puis confiez-la à la personne qui tient le bureau.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "tableau",
+          "texte": "",
+          "elements": [],
+          "entetes": [
+            "Critère",
+            "Question à poser",
+            "Réponse attendue",
+            "Signal d'alerte"
+          ],
+          "lignes": [
+            [
+              "Livret numérique",
+              "Votre logiciel déclare-t-il les leçons aujourd'hui, pour toutes mes formations ?",
+              "Une démonstration en direct, erreurs comprises",
+              "« C'est prévu dans la prochaine version »"
+            ],
+            [
+              "Moniteurs et véhicules",
+              "Que se passe-t-il si la voiture automatique est au garage ?",
+              "Le conflit est signalé avant d'être enregistré",
+              "Il faut contrôler à l'œil"
+            ],
+            [
+              "Solde de l'élève",
+              "Où voit-on les heures payées, faites et restantes ?",
+              "Un seul écran, lisible au comptoir",
+              "Un tableur à côté"
+            ],
+            [
+              "Accès des moniteurs",
+              "Qui voit les coordonnées et les paiements ?",
+              "Des droits différents selon le rôle",
+              "Un identifiant partagé par tous"
+            ],
+            [
+              "Assistance",
+              "Qui répond le samedi matin, et comment ?",
+              "Des horaires écrits au contrat",
+              "Un formulaire, sans délai"
+            ],
+            [
+              "Départ",
+              "Puis-je exporter élèves, leçons et paiements maintenant ?",
+              "Un fichier ouvert devant vous",
+              "« On verra à ce moment-là »"
+            ]
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Ajoutez les factures de vos fournisseurs à la liste. Depuis le 1er septembre 2026, toutes les entreprises ont l'obligation de pouvoir les recevoir au format électronique, par une plateforme agréée par l'État [6]. Votre logiciel d'auto-école n'a pas forcément à s'en charger. Posez la question à l'éditeur et à votre expert-comptable, pour ne pas payer deux fois le même service. Et si votre souci tient surtout aux annulations, lisez d'abord notre article sur [le planning des moniteurs](/blog/planning-moniteurs-auto-ecole/) : une règle claire règle parfois ce qu'on attend d'un achat.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Le prix : regardez ce qui le fait monter",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Un développeur d'applications près de Rennes, Dibodev, a relevé les tarifs publics de logiciels d'auto-école fin septembre 2026. Selon lui, pour un gérant seul ou avec quelques moniteurs, « un logiciel simple à moins de 50 € par mois suffit souvent » [3]. Dans le haut de sa liste, une offre va de 99 à 249 € par mois [3]. Ces montants sont hors taxes et ont pu changer depuis.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "L'écart vient le plus souvent du nombre d'agences ou d'inscriptions [3]. C'est donc votre volume de l'an dernier, et non le prix d'appel, qu'il faut mettre dans le calcul. Comptez aussi la reprise des dossiers, la formation du bureau et les messages envoyés aux élèves, parfois facturés à part.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "exemple",
+          "texte": "Hypothèses à remplacer par les vôtres : un abonnement à 50 € HT par mois, 200 inscriptions comprises, puis 3 € par inscription. L'école en fait 250 par an.",
+          "elements": [
+            "Abonnement : 50 € × 12 = 600 €.",
+            "Inscriptions au-delà du forfait : 50 × 3 € = 150 €.",
+            "Reprise des dossiers et prise en main : 10 heures de bureau à 25 € = 250 €.",
+            "Première année : 1 000 € HT. Les suivantes, à volume égal : 750 € HT."
+          ],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Faites ce calcul pour chaque devis, sur deux ans. Le moins cher au départ n'est pas toujours le moins cher à l'arrivée.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Prévoyez la sortie avant de signer",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Un changement de logiciel en pleine saison d'examens est un mauvais souvenir pour tout gérant qui l'a vécu. Il se prépare dans le contrat. Le règlement européen sur les données, ou Data Act, couvre notamment les logiciels en ligne par abonnement [4]. D'après l'analyse d'une avocate, le préavis pour changer de prestataire ne peut pas dépasser deux mois, et les données doivent rester accessibles au moins 30 jours calendaires après la période de transition [4].",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "À compter du 12 janvier 2027, les prestataires ne pourront plus imposer de frais au titre du changement lui-même [4]. Attention, cela n'efface pas tout : les frais ordinaires du service et une éventuelle indemnité raisonnable de résiliation anticipée restent à part [4]. Un engagement de trois ans garde donc son poids. Certaines solutions développées sur mesure bénéficient par ailleurs d'exemptions partielles [4]. Faites relire la clause de sortie si le montant est important.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Reste la protection des élèves, souvent mineurs, dont vous gardez l'identité, les coordonnées et parfois des pièces sensibles. Le prestataire qui héberge ces dossiers agit pour votre compte. Le guide de la CNIL prévoit un contrat précisant les obligations de chacun, puis, au terme de la prestation, la suppression des données ou leur renvoi au client [5]. Demandez ces deux points par écrit. Notre article sur [le RGPD et l'IA](/blog/rgpd-ia-pme/) détaille les réflexes utiles.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Logiciel du commerce, outil à côté, ou rien de plus",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Kolya vend des outils sur mesure, autant le dire avant de donner un avis. Le nôtre est simple : ne faites pas développer un logiciel d'auto-école complet. Le développeur cité plus haut, qui en vit aussi, écarte du sur mesure le livret numérique, l'ANTS et RdvPermis [3]. Ces raccordements suivent des règles qui changent, et un éditeur répartit cet entretien entre toutes ses écoles.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "tableau",
+          "texte": "",
+          "elements": [],
+          "entetes": [
+            "Votre situation",
+            "Ce qui suffit",
+            "Ce qu'il faut éviter"
+          ],
+          "lignes": [
+            [
+              "Un ou deux moniteurs, une agence",
+              "Un logiciel simple, bien paramétré",
+              "Une offre complète dont vous utiliserez trois écrans"
+            ],
+            [
+              "Plusieurs agences, moniteurs partagés",
+              "Un logiciel qui gère les agences, testé sur vos échanges de véhicules",
+              "Un compte séparé par agence"
+            ],
+            [
+              "Logiciel correct, mais bureau noyé sous les messages",
+              "Un outil à côté, limité à cette tâche",
+              "Tout changer pour un seul défaut"
+            ],
+            [
+              "Logiciel non raccordé au livret numérique",
+              "Changer d'éditeur, sans attendre",
+              "Un développement maison pour combler le manque"
+            ]
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "L'outil à côté a du sens quand la gêne est précise et répétée : classer les messages du soir, signaler les élèves sans leçon prévue depuis trois semaines, repérer un dossier incomplet avant l'inscription à l'examen. L'IA lit alors un message et propose une réponse, ou un classement. Elle peut mal comprendre : « je ne viens pas » et « je ne viens pas en voiture » n'appellent pas la même action. Une personne valide donc avant toute annulation, et le niveau d'un élève reste l'affaire du moniteur. Cet outil traite lui aussi des données d'élèves : exigez le même contrat que pour le logiciel, ne lui donnez que les informations nécessaires et faites-vous préciser où vont les messages.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Avant de demander un devis, vérifiez que votre logiciel laisse entrer et sortir les informations. Sans accès prévu par l'éditeur, l'outil obligera à tout ressaisir, et il sera abandonné avant l'été. Notre page sur [l'IA en auto-école](/metiers/auto-ecole/) montre les tâches que nous prenons en charge.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Décider en un mois, sans interrompre les leçons",
+      "blocs": [
+        {
+          "type": "etapes",
+          "texte": "",
+          "elements": [
+            "**Notez les irritants pendant une semaine.** Une ligne par perte de temps au bureau, avec sa durée.",
+            "**Barrez ce qui relève d'une règle.** Un acompte jamais réclamé ou une annulation tolérée ne se corrige pas par un achat.",
+            "**Interrogez votre éditeur actuel.** La fonction existe peut-être déjà, mal réglée ou jamais montrée.",
+            "**Retenez deux candidats**, pas six, et envoyez-leur les questions du tableau par écrit.",
+            "**Testez sur des dossiers fictifs.** Inutile de confier de vrais élèves à un logiciel que vous n'avez pas choisi.",
+            "**Ouvrez l'export.** Vérifiez que les heures restantes de chaque élève y figurent.",
+            "**Basculez dans une période calme**, avec une date d'arrêt nette pour l'ancien outil et une seule solution qui déclare les leçons."
+          ],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Si rien ne dépasse une heure perdue par semaine, gardez ce que vous avez. Un logiciel moyen que toute l'équipe maîtrise vaut mieux qu'un bon logiciel rempli à moitié.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Quel logiciel choisir pour une petite auto-école ?",
+      "reponse": "Un logiciel simple, raccordé au livret numérique, que le bureau sait utiliser sans aide après une semaine. Vérifiez ensuite l'export des données et ce qui fait monter le prix. Les fonctions prévues pour plusieurs agences ne vous serviront pas."
+    },
+    {
+      "question": "Combien coûte un logiciel d'auto-école ?",
+      "reponse": "Selon un relevé de tarifs publics fait par un développeur fin septembre 2026, un logiciel simple à moins de 50 € par mois, hors taxes, suffit souvent pour un gérant seul ou avec quelques moniteurs [3]. Le prix dépend surtout du nombre d'agences ou d'inscriptions [3]."
+    },
+    {
+      "question": "Peut-on déclarer les leçons sans logiciel ?",
+      "reponse": "Le guide de l'administration demande de disposer d'une solution éditeur, logiciel de planning et/ou portail pédagogique [1]. Un tableur ou un carnet ne suffit donc pas pour le livret numérique."
+    },
+    {
+      "question": "Comment changer de logiciel sans perdre les dossiers des élèves ?",
+      "reponse": "Demandez un export complet, ouvrez-le et comparez une dizaine de dossiers avec l'ancien écran : heures payées, faites, restantes. Gardez l'accès à l'ancien outil le temps de ce contrôle, puis fixez une date d'arrêt."
+    }
+  ],
+  "cta_titre": "Changer de logiciel, ou *compléter le vôtre* ?",
+  "cta_texte": "En 45 minutes, on regarde votre organisation avec vous et on vous dit si un réglage, un logiciel du commerce ou un outil à côté suffit. L'audit est gratuit et sans engagement.",
+  "sources": [
+    {
+      "url": "https://www.seine-et-marne.gouv.fr/contenu/telechargement/61586/511667/file/DSR%20-%20Guide%20pratique_LN_avril_2024.pdf",
+      "titre": "Guide pratique du livret numérique, avril 2024",
+      "editeur": "Délégation à la sécurité routière, préfecture de Seine-et-Marne",
+      "extraits": [
+        {
+          "affirmation": "Une solution éditeur est indispensable.",
+          "citation": "Je dois disposer impérativement d'une solution éditeur"
+        },
+        {
+          "affirmation": "Logiciel de planification ou portail pédagogique.",
+          "citation": "(planification et/ou portail pédagogique)"
+        },
+        {
+          "affirmation": "Une seule solution doit servir.",
+          "citation": "Je n'utilise qu'une seule des 2 solutions"
+        }
+      ]
+    },
+    {
+      "url": "https://www.auto-soft.fr/blog/rdvpermis-livret-numerique-logiciel",
+      "titre": "Livret numérique et RdvPermis : les obligations de l'auto-école",
+      "editeur": "AutoSoft",
+      "extraits": [
+        {
+          "affirmation": "Effet d'une heure non déclarée.",
+          "citation": "une heure de formation donnée mais non déclarée ne compte pas dans le calcul des places de l'école"
+        },
+        {
+          "affirmation": "Heures figées après calcul.",
+          "citation": "les heures déjà prises en compte dans un calcul ne peuvent plus être modifiées"
+        }
+      ]
+    },
+    {
+      "url": "https://dibodev.fr/outils/logiciel-auto-ecole",
+      "titre": "Quel logiciel pour votre auto-école ?",
+      "editeur": "Dibodev",
+      "extraits": [
+        {
+          "affirmation": "Obligation du livret numérique.",
+          "citation": "le livret numérique est obligatoire depuis 2024"
+        },
+        {
+          "affirmation": "Prix suffisant pour une petite structure.",
+          "citation": "Seul ou avec quelques moniteurs, un logiciel simple à moins de 50 € par mois suffit souvent."
+        },
+        {
+          "affirmation": "Date et origine du relevé.",
+          "citation": "Tarifs relevés les 28 et 29 septembre 2026 sur les sites des éditeurs."
+        },
+        {
+          "affirmation": "Prix hors taxes.",
+          "citation": "Prix hors taxes (HT)"
+        },
+        {
+          "affirmation": "Auteur du relevé.",
+          "citation": "développeur d’applications métier près de Rennes"
+        },
+        {
+          "affirmation": "Haut de la fourchette relevée.",
+          "citation": "99 à 249 € par mois"
+        },
+        {
+          "affirmation": "Ce qui fait varier le prix.",
+          "citation": "Le prix dépend le plus souvent du nombre d’agences ou d’inscriptions."
+        },
+        {
+          "affirmation": "Ce qui ne se refait pas sur mesure.",
+          "citation": "Ce que je ne refais jamais en sur mesure : le livret numérique, l’ANTS et RdvPermis."
+        }
+      ]
+    },
+    {
+      "url": "https://consultation.avocat.fr/barreau-avignon/blog/aurelie-levrel/article-2983938--data-act-peut-on-desormais-resilier-plus-facilement-un-contrat-cloud-ou-saas.html",
+      "titre": "Data Act : peut-on désormais résilier plus facilement un contrat cloud ou SaaS ?",
+      "editeur": "Me Aurélie Levrel, Avocat.fr",
+      "extraits": [
+        {
+          "affirmation": "Logiciels en ligne concernés.",
+          "citation": "Ces règles couvrent notamment les services cloud de type IaaS, PaaS et SaaS."
+        },
+        {
+          "affirmation": "Préavis maximal.",
+          "citation": "Ce délai ne peut pas dépasser deux mois."
+        },
+        {
+          "affirmation": "Accès aux données après le départ.",
+          "citation": "les données doivent rester accessibles pendant au moins 30 jours calendaires"
+        },
+        {
+          "affirmation": "Fin des frais de changement.",
+          "citation": "ils ne pourront plus imposer de frais au titre du processus de changement lui-même"
+        },
+        {
+          "affirmation": "Date d'effet.",
+          "citation": "À compter du 12 janvier 2027"
+        },
+        {
+          "affirmation": "Point de départ du délai d'accès.",
+          "citation": "Après la période de transition, les données doivent rester accessibles"
+        },
+        {
+          "affirmation": "Exemptions partielles.",
+          "citation": "bénéficient toutefois d'exemptions partielles"
+        },
+        {
+          "affirmation": "Cas du sur mesure.",
+          "citation": "Certaines solutions développées sur mesure ou fournies temporairement à des fins de test"
+        },
+        {
+          "affirmation": "Indemnité de résiliation anticipée distincte des frais de changement.",
+          "citation": "une éventuelle indemnité raisonnable de résiliation anticipée restent distincts"
+        }
+      ]
+    },
+    {
+      "url": "https://www.cnil.fr/sites/default/files/atoms/files/rgpd-guide_sous-traitant-cnil.pdf",
+      "titre": "Règlement européen sur la protection des données personnelles : guide du sous-traitant",
+      "editeur": "CNIL",
+      "extraits": [
+        {
+          "affirmation": "Contrat entre les parties.",
+          "citation": "un contrat ou un autre acte juridique précisant les obligations de chaque partie"
+        },
+        {
+          "affirmation": "Sort des données en fin de prestation.",
+          "citation": "supprimer toutes les données ou les renvoyer à votre client"
+        }
+      ]
+    },
+    {
+      "url": "https://www.service-public.gouv.fr/entreprendre/actualites/A15683",
+      "titre": "Facturation électronique : c’est pour bientôt !",
+      "editeur": "Service-Public, Entreprendre",
+      "extraits": [
+        {
+          "affirmation": "Obligation de réception pour toutes.",
+          "citation": "L'obligation de recevoir des factures électroniques s'appliquera pour l'ensemble des entreprises"
+        },
+        {
+          "affirmation": "Date de l'obligation de réception.",
+          "citation": "dès le 1er septembre 2026"
+        },
+        {
+          "affirmation": "Passage par une plateforme.",
+          "citation": "une plateforme agréée par l’État"
+        }
+      ]
+    },
+    {
+      "url": "https://www.permismag.com/cyberattaque-ants-suspend-demandes-permis-conduire/",
+      "titre": "Cyberattaque : l'ANTS suspend son service de demandes de permis de conduire",
+      "editeur": "PermisMag",
+      "extraits": [
+        {
+          "affirmation": "Suspension du service.",
+          "citation": "suspension préventive du service de traitement des demandes de permis de conduire"
+        },
+        {
+          "affirmation": "Effet sur les écoles.",
+          "citation": "risque de perturber les démarches administratives des auto-écoles et de leurs élèves"
+        }
+      ]
+    }
+  ],
+  "publie_le": "2027-01-02"
+}
