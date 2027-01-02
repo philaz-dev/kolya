@@ -1,0 +1,439 @@
+{
+  "slug": "organiser-commandes-fete-des-meres-fleuriste",
+  "metier": "fleuriste",
+  "metier_label": "Fleuriste",
+  "requete": "organiser commandes fête des mères fleuriste",
+  "titre_seo": "Fleuriste : organiser les commandes de la fête des mères",
+  "h1": "Fleuriste : organiser les commandes de la fête des mères *sans finir la nuit à l'atelier*",
+  "description": "Carte courte, plafond de livraisons, bon de commande unique : comment un fleuriste prépare la fête des mères et la Saint-Valentin, semaine par semaine.",
+  "chapo": "Samedi, 18 heures. Douze bons sont piqués au mur, deux sont illisibles, et un client jure avoir commandé mardi par Instagram. Organiser les commandes de la fête des mères ne demande pas d'aller plus vite : il faut décider plus tôt, et tout écrire au même endroit.",
+  "reponse_courte": "Partez des ventes de l'an dernier, réduisez la carte à quelques bouquets dont la recette est écrite, puis fixez deux plafonds : ce que l'atelier peut monter et ce que la tournée peut livrer. Toutes les commandes, comptoir, téléphone, site et réseaux, arrivent sur une seule liste, avec les mêmes champs. Fermez les livraisons dès que le plafond est atteint, même s'il reste des fleurs.",
+  "a_retenir": [
+    "La livraison sature souvent avant l'atelier : comptez-la à part.",
+    "Un bon de commande incomplet coûte plus cher le jour de la fête que la veille.",
+    "Le repos des salariés se planifie avec les bouquets, pas après.",
+    "L'IA peut lire les commandes reçues par écrit, jamais juger l'état d'une rose."
+  ],
+  "sections": [
+    {
+      "titre": "Deux dimanches qui ne se ressemblent pas",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "En 2027, la Saint-Valentin tombe le dimanche 14 février et la fête des mères le dimanche 30 mai. Même jour de la semaine, mais pas le même métier. Traiter les deux avec la même commande de gros est une façon sûre de jeter des roses en mai.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "À la Saint-Valentin, la demande est étroite : la rose représentait 57 % des achats en 2025, et les bouquets ou bottes déjà prêts pesaient 75 % des sommes dépensées [2]. À la fête des mères 2024, la rose ne comptait plus que pour 34 % des achats [1]. Près des deux tiers des achats se portent donc sur autre chose que la rose.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Le fleuriste reste le premier lieu d'achat, mais sa place n'est pas acquise. Pour la Saint-Valentin, sa part est passée de 57 % à 50 % des ventes en un an, pendant que les ventes en ligne montaient de 6 % à 13 % des achats [2]. Ces chiffres sont publiés par l'interprofession et ne décrivent pas votre rue : votre caisse de l'an dernier reste le meilleur point de départ.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Organiser les commandes de la fête des mères, semaine par semaine",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Interflora, qui décrit le quotidien de ses fleuristes, parle de volumes estimés d'après l'année précédente et de fleurs pré-commandées quatre semaines avant la fête [3]. Pour le 30 mai, cela mène au 2 mai. Voici un calendrier à adapter à vos fournisseurs.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "tableau",
+          "texte": "",
+          "elements": [],
+          "entetes": [
+            "Quand",
+            "À décider",
+            "À écrire noir sur blanc"
+          ],
+          "lignes": [
+            [
+              "4 semaines avant",
+              "Volumes par fleur, carte de la fête",
+              "Ventes de l'an dernier, invendus, ruptures"
+            ],
+            [
+              "3 semaines avant",
+              "Renforts, livreur, jours de repos",
+              "Planning de chacun, du vendredi au mardi"
+            ],
+            [
+              "2 semaines avant",
+              "Ouverture des précommandes",
+              "Prix, heure limite, zones livrées, règle de remplacement"
+            ],
+            [
+              "La semaine même",
+              "Vases, papier, cartes, chambre froide",
+              "Nombre de bouquets prévus par modèle et par créneau"
+            ],
+            [
+              "La veille",
+              "Montage des modèles commandés",
+              "Bons triés par heure de retrait, puis par tournée"
+            ],
+            [
+              "Le lendemain",
+              "Bilan, tant que c'est frais",
+              "Invendus, retards, heure du dernier bouquet"
+            ]
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "La ligne la plus utile est la dernière, et c'est celle qu'on saute. Notez ce qui a manqué avant midi, ce qui restait le soir et à quelle heure la file s'est formée. Sans ces trois notes, vous commanderez encore de mémoire l'an prochain. La boulangerie connaît le même dilemme entre manque et perte, que nous avons traité dans [notre article sur les invendus](/blog/reduire-invendus-boulangerie-ruptures/).",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Une carte courte et deux plafonds",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Un jour de fête, chaque bouquet libre retient une personne à l'atelier. Proposez trois ou quatre modèles, en deux tailles, avec une recette : nombre de tiges, feuillage, papier, fleur de remplacement. Un renfort peut alors préparer les postes et un fleuriste confirmé termine. Gardez les demandes personnelles pour le retrait avant le samedi.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Posez ensuite deux limites séparées : les bouquets que l'atelier peut monter, et les adresses que la tournée peut servir. La seconde se remplit souvent la première, sans que personne ne la compte.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "exemple",
+          "texte": "Hypothèses pour un dimanche matin, à remplacer par vos temps réels : deux personnes à l'atelier pendant 5 heures, 8 bouquets à l'heure chacune, et un seul livreur qui sert 4 adresses à l'heure pendant 5 heures.",
+          "elements": [
+            "Atelier : 2 × 5 × 8 = 80 bouquets.",
+            "Tournée : 4 × 5 = 20 livraisons.",
+            "Si 35 clients demandent une livraison, 15 ne seront pas servis à temps, alors que l'atelier a encore de la marge.",
+            "Décision : fermer la livraison du dimanche à 20, puis proposer le samedi ou le retrait."
+          ],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Chronométrez dix bouquets de la carte avant la fête : vous remplacerez ces hypothèses par vos chiffres. Ouvrez aussi la livraison dès le samedi, en l'annonçant comme un choix agréable : le bouquet est déjà là au petit déjeuner du dimanche.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Un seul bon, quel que soit le canal",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Le papier n'est pas le coupable. Le problème, c'est le carnet du comptoir, plus le répondeur, plus les messages Instagram, plus le site. Choisissez une liste unique, papier ou tableur partagé, et interdisez-vous de préparer un bouquet qui n'y figure pas. Chaque bon porte les mêmes champs.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "liste",
+          "texte": "",
+          "elements": [
+            "Modèle, taille, et accord du client pour une fleur de remplacement",
+            "Retrait ou livraison, avec le jour et le créneau",
+            "Nom et téléphone de la personne qui commande",
+            "Nom, adresse complète, étage et code d'accès pour une livraison",
+            "Texte de la carte, relu à voix haute ou renvoyé par écrit",
+            "Payé ou à payer"
+          ],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Deux données méritent des précautions. Le code d'accès ne va qu'au livreur, et s'efface une fois la tournée finie. Le message de la carte peut être intime : ne le lisez pas au téléphone à un tiers, et ne dites jamais au destinataire qui a commandé si le client a demandé la discrétion.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Écrivez aussi ce qui se passe en cas d'imprévu. Pour un achat à distance, si la date indiquée est une condition essentielle du contrat, le client peut annuler directement sa commande quand elle n'est pas tenue [4]. Un bouquet de fête des mères livré le lundi vous expose à ce reproche. À l'inverse, les biens périssables rapidement sont exclus du droit de rétractation de la vente à distance [8]. C'est le cas que l'on invoque pour des fleurs coupées ; pour une plante en pot, demandez conseil avant de refuser un retour.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "La nuit à l'atelier a une limite légale",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Interflora le reconnaît : certains fleuristes commencent à composer les bouquets dans la nuit du samedi au dimanche [3]. Pour vous, c'est un choix. Pour un salarié, c'est un calcul à faire avant. Il bénéficie d'un repos quotidien d'au moins 11 heures consécutives entre deux journées de travail [6]. S'il part à 23 heures le samedi, il ne reprend donc pas avant 10 heures le dimanche.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "La convention collective des fleuristes prévoit aussi un repos hebdomadaire d'au moins un jour et demi consécutif, selon le guide de PayFit, qui note que les boutiques sont très sollicitées les dimanches de fête des mères et de Saint-Valentin [5]. Fixez le jour de récupération en même temps que le renfort. Des aménagements existent selon les cas : faites valider votre planning par votre expert-comptable ou votre syndicat, surtout si vous employez un apprenti mineur.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "La solution la plus simple consiste à décaler les équipes. L'une monte les modèles le samedi et finit tôt, l'autre ouvre le dimanche. La carte courte rend ce relais possible, parce que la recette est écrite et que personne n'a besoin de deviner.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Ce que l'IA peut prendre en charge, et ce qu'elle doit vous laisser",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Si vous tenez une boutique seul, avec quelques dizaines de commandes, un tableur et un téléphone dédié suffisent. Un module de commande avec créneaux, proposé par de nombreux outils de vente en ligne, règle souvent le reste. N'allez pas plus loin tant que la liste unique n'est pas tenue.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "L'IA devient utile quand les demandes arrivent par phrases entières, sur plusieurs canaux. Elle lit « un truc rose et blanc pour maman, pas trop gros, dimanche avant midi vers la gare », remplit le bon et pointe ce qui manque : l'adresse, la taille, le texte de la carte. Une personne confirme avant que la commande entre en production. Ces messages contiennent des noms, des adresses et des mots privés : ne les collez pas dans un outil grand public, choisissez un prestataire dont le contrat encadre l'usage et la conservation des données, et ne transmettez jamais les codes d'accès. L'outil peut aussi comparer vos ventes passées pour proposer un volume, mais deux ou trois fêtes font un historique bien maigre. Prenez sa proposition comme un avis.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Elle se trompe surtout sur les prénoms, les adresses et les sous-entendus. Une erreur de prénom sur une carte de deuil, commandée le même week-end, ne se rattrape pas : sortez ces commandes du circuit et traitez-les à la main. Quant à la fraîcheur, à l'ouverture d'une pivoine ou à une substitution élégante, aucun logiciel ne remplace votre œil.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Reste le message aux acheteurs de l'an passé, qui peut aider à avancer les commandes. C'est de la prospection. La CNIL admet une exception au consentement si la personne est déjà cliente et si le message porte sur des produits similaires de la même entreprise. Encore faut-il l'avoir informée, en prenant son numéro ou son adresse, de cet usage commercial, et lui permettre de s'y opposer de manière simple et gratuite [7]. Si vous ne l'avez pas fait l'an dernier, demandez d'abord son accord, par exemple à son prochain passage en boutique, et prévoyez un moyen de refus dans chaque message. N'écrivez pas aux destinataires des bouquets : ils ne vous ont rien acheté. Nos repères sur [l'IA et le RGPD](/blog/rgpd-ia-pme/) complètent ce point.",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    },
+    {
+      "titre": "Par quoi commencer cette semaine",
+      "blocs": [
+        {
+          "type": "etapes",
+          "texte": "",
+          "elements": [
+            "**Ressortez la caisse de l'an dernier** pour les deux fêtes, du vendredi au dimanche soir.",
+            "**Dessinez votre bon unique** avec les champs ci-dessus, et affichez-le près du téléphone.",
+            "**Écrivez trois recettes de bouquets**, puis chronométrez-les.",
+            "**Calculez vos deux plafonds**, atelier et tournée, et décidez qui a le droit de fermer la livraison.",
+            "**Répétez à la Saint-Valentin.** Elle sert d'essai : gardez ce qui a tenu pour le 30 mai.",
+            "**Faites le bilan le lendemain**, en un quart d'heure, avec l'équipe."
+          ],
+          "entetes": [],
+          "lignes": []
+        },
+        {
+          "type": "paragraphe",
+          "texte": "À la Saint-Valentin, le média Var Actu décrivait des boutiques gérant encore des commandes de retardataires et les dernières livraisons après le jour même [9]. Prévoyez donc un petit stock et une personne pour le lendemain. Pour savoir si un outil vaut la dépense, comptez les heures passées à recopier et à rappeler, puis passez-les dans [notre calculateur](/calculateur-roi-ia/).",
+          "elements": [],
+          "entetes": [],
+          "lignes": []
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Quand un fleuriste doit-il ouvrir les précommandes de la fête des mères ?",
+      "reponse": "Deux semaines avant est un bon repère pour une boutique de quartier : la carte est fixée et les volumes sont déjà engagés chez le fournisseur. Annoncez dès l'ouverture l'heure limite et le nombre de livraisons possibles."
+    },
+    {
+      "question": "Comment prévoir la quantité de fleurs pour la fête des mères ?",
+      "reponse": "Partez des ventes de l'an dernier par modèle, ajoutez les ruptures notées, retirez les invendus. Corrigez ensuite selon la date et les précommandes reçues. Gardez quelques fleurs de remplacement qui se vendront aussi la semaine suivante."
+    },
+    {
+      "question": "Un client peut-il annuler si le bouquet arrive en retard ?",
+      "reponse": "Pour un achat à distance, oui, si la date indiquée était une condition essentielle du contrat [4]. Mieux vaut refuser une livraison que promettre un créneau intenable. Prévenez le client avant l'heure, pas après."
+    },
+    {
+      "question": "Faut-il un logiciel de fleuriste pour gérer ces pics ?",
+      "reponse": "Pas forcément. Une liste unique, une carte courte et deux plafonds règlent l'essentiel. Un logiciel se justifie si vous vendez en ligne, si vous livrez beaucoup, ou si recopier les commandes vous prend plusieurs heures par jour de fête."
+    }
+  ],
+  "cta_titre": "Combien de bons *recopiés à la main* dimanche ?",
+  "cta_texte": "En 45 minutes, on suit avec vous le trajet d'une commande, du message à la livraison, et on vous dit si une meilleure liste suffit ou s'il faut un outil. L'audit est gratuit et sans engagement.",
+  "sources": [
+    {
+      "url": "https://bo.valhor.fr/wp-content/uploads/2025/05/cp-fetes-des-meres_valhor-052025.pdf",
+      "titre": "Offrir des fleurs pour la fête des mères : un geste porteur de sens et d'émotions",
+      "editeur": "VALHOR",
+      "extraits": [
+        {
+          "affirmation": "Part de la rose à la fête des mères 2024.",
+          "citation": "pour la rose (34 % des achats)"
+        }
+      ]
+    },
+    {
+      "url": "https://bo.valhor.fr/wp-content/uploads/2026/02/cp-st-valentin_2026.pdf",
+      "titre": "Saint-Valentin 2026 : quelles tendances pour célébrer l’amour avec originalité, sincérité et émotion ?",
+      "editeur": "VALHOR",
+      "extraits": [
+        {
+          "affirmation": "Part de la rose à la Saint-Valentin 2025.",
+          "citation": "57 % des achats (contre 58 % en 2024)"
+        },
+        {
+          "affirmation": "Poids des bouquets prêts.",
+          "citation": "75 % des sommes dépensées concernent désormais des bottes ou bouquets de fleurs déjà prêts"
+        },
+        {
+          "affirmation": "Recul de la part du fleuriste.",
+          "citation": "sa part recule à 50 % des ventes (contre 57 % en 2024)"
+        },
+        {
+          "affirmation": "Fleuriste premier lieu d'achat.",
+          "citation": "le fleuriste demeure le premier lieu d'achat"
+        },
+        {
+          "affirmation": "Progression des ventes en ligne.",
+          "citation": "les ventes en ligne doublent, atteignant 13 % des achats, contre 6 % l’an passé"
+        }
+      ]
+    },
+    {
+      "url": "https://www.interflora.fr/fleuristes/reseau-interflora/une-journee-dans-la-vie-dun-fleuriste-independant-du-reseau-interflora/",
+      "titre": "Une journée dans la vie d’un fleuriste indépendant du réseau Interflora",
+      "editeur": "Interflora",
+      "extraits": [
+        {
+          "affirmation": "Volumes estimés d'après l'année précédente.",
+          "citation": "estimations des volumes basées sur les chiffres de l’année précédente"
+        },
+        {
+          "affirmation": "Pré-commandes quatre semaines avant.",
+          "citation": "pré-commandes de fleurs engagées quatre semaines avant la fête"
+        },
+        {
+          "affirmation": "Travail de nuit avant la fête.",
+          "citation": "commencent à composer des bouquets dans la nuit du samedi au dimanche"
+        }
+      ]
+    },
+    {
+      "url": "https://www.justice.fr/fiche/achat-distance-livraison-bien-execution-prestation",
+      "titre": "Achat à distance : livraison du bien ou exécution de la prestation",
+      "editeur": "Justice.fr",
+      "extraits": [
+        {
+          "affirmation": "Annulation directe possible.",
+          "citation": "Vous pouvez toutefois directement annuler votre commande dans l'un des cas suivants"
+        },
+        {
+          "affirmation": "Cas de la date essentielle.",
+          "citation": "Si la date indiquée constitue une condition essentielle du contrat"
+        }
+      ]
+    },
+    {
+      "url": "https://payfit.com/fr/ccn/fleuriste-et-animaux/repos-hebdomadaire/",
+      "titre": "Repos hebdomadaire dans la CCN Fleuristes : durée et règles",
+      "editeur": "PayFit",
+      "extraits": [
+        {
+          "affirmation": "Repos hebdomadaire minimal.",
+          "citation": "un repos hebdomadaire d'au moins un jour et demi consécutif"
+        },
+        {
+          "affirmation": "Dimanches de fête.",
+          "citation": "très sollicitées les dimanches de fêtes commerciales comme la fête des mères ou la Saint-Valentin"
+        }
+      ]
+    },
+    {
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F990",
+      "titre": "Repos quotidien du salarié",
+      "editeur": "Service-Public",
+      "extraits": [
+        {
+          "affirmation": "Repos entre deux journées.",
+          "citation": "repos quotidien d'au moins 11 heures consécutives entre 2 journées de travail"
+        }
+      ]
+    },
+    {
+      "url": "https://www.cnil.fr/fr/la-prospection-commerciale-par-sms-mms",
+      "titre": "La prospection commerciale par courrier électronique, SMS-MMS et automate d’appel",
+      "editeur": "CNIL",
+      "extraits": [
+        {
+          "affirmation": "Exception pour une personne déjà cliente.",
+          "citation": "Si la personne prospectée est déjà cliente de l’entreprise"
+        },
+        {
+          "affirmation": "Produits similaires de la même entreprise.",
+          "citation": "produits ou services similaires fournis par la même entreprise"
+        },
+        {
+          "affirmation": "Information au moment de la collecte.",
+          "citation": "être informée que son adresse électronique ou son numéro de téléphone"
+        },
+        {
+          "affirmation": "Droit d'opposition.",
+          "citation": "s’opposer à cette utilisation de manière simple et gratuite"
+        }
+      ]
+    },
+    {
+      "url": "https://www.justice.fr/fiche/achat-distance-droit-retractation-consommateur",
+      "titre": "Achat à distance : droit de rétractation du consommateur",
+      "editeur": "Justice.fr",
+      "extraits": [
+        {
+          "affirmation": "Exclusion des biens périssables.",
+          "citation": "Biens détériorables ou périssables rapidement"
+        }
+      ]
+    },
+    {
+      "url": "https://www.varactu.fr/saint-valentin-une-effervescence-qui-se-prolonge-pour-les-fleuristes/",
+      "titre": "Saint-Valentin : une effervescence qui se prolonge pour les fleuristes",
+      "editeur": "Var Actu",
+      "extraits": [
+        {
+          "affirmation": "Lendemain de fête chargé.",
+          "citation": "le 15 février reste une journée chargée pour ces commerçants"
+        },
+        {
+          "affirmation": "Activité qui se prolonge.",
+          "citation": "les commandes de retardataires, les dernières livraisons"
+        }
+      ]
+    }
+  ],
+  "publie_le": "2027-01-02"
+}

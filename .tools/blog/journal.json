@@ -228,5 +228,22 @@
     "statut": "publié",
     "slug": "repondre-questions-clients-hotel-automatiquement",
     "empreinte": "fb4ae895debce1c7"
+  },
+  {
+    "date": "2027-01-02",
+    "sujet": "auto-ecole|choisir un logiciel auto-école",
+    "statut": "écarté",
+    "raison": "Citation absente de https://dibodev.fr/outils/logiciel-auto-ecole : « Sur devis ». / Page source illisible (réponse 403) : https://datacenterdynamics.com/en/news/cloud-switching-fees-to-be-prohibited-in-the-eu-from-january-2027",
+    "illisibles": [
+      "datacenterdynamics.com"
+    ],
+    "empreinte": "a93ec18d1afef2ac"
+  },
+  {
+    "date": "2027-01-02",
+    "sujet": "fleuriste|organiser commandes fête des mères fleuriste",
+    "statut": "publié",
+    "slug": "organiser-commandes-fete-des-meres-fleuriste",
+    "empreinte": "80de0dcee57b6136"
   }
 ]

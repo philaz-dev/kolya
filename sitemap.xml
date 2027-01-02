@@ -86,7 +86,8 @@
     <priority>0.8</priority>
   </url>
   <!-- blog:debut -->
-  <url><loc>https://www.kolya.fr/blog/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://www.kolya.fr/blog/</loc><lastmod>2027-01-02</lastmod></url>
+  <url><loc>https://www.kolya.fr/blog/organiser-commandes-fete-des-meres-fleuriste/</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://www.kolya.fr/blog/creer-agent-ia-sur-mesure-prestataire/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://www.kolya.fr/blog/repondre-questions-clients-hotel-automatiquement/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://www.kolya.fr/blog/application-chantier-sur-mesure-batiment/</loc><lastmod>2026-12-31</lastmod></url>
