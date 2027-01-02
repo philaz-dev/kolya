@@ -33,7 +33,7 @@
 
 
 <link rel="preload" as="image" href="assets/accueil/boutique-avant.webp" media="(min-aspect-ratio:9/10)" />
-<script>if(!matchMedia('(prefers-reduced-motion:reduce)').matches)document.documentElement.classList.remove('calm');</script>
+<script>/* Mobile et tactile : page fixe, défilement normal. Animation réservée à l'ordinateur. */if(!matchMedia('(prefers-reduced-motion:reduce),(hover:none),(pointer:coarse),(max-width:900px)').matches)document.documentElement.classList.remove('calm');</script>
 <style>
 @font-face{font-family:"IBM Plex Sans";src:url(assets/accueil/3d/ibm-plex-sans-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:"IBM Plex Sans";src:url(assets/accueil/3d/ibm-plex-sans-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
@@ -83,7 +83,8 @@ header .btn{min-height:46px;padding:0 22px;font-size:15px;white-space:nowrap}
 .go{display:flex;align-items:center;gap:20px;flex-wrap:wrap}.go span{font-size:15px;font-weight:500}
 .hint{position:absolute;right:clamp(20px,4vw,48px);bottom:28px;background:var(--ink);color:#fff;border-radius:99px;padding:12px 20px;font-size:15px;font-weight:500;transition:opacity .4s}
 .hint.off{opacity:0}
-.calm .hero{height:auto}.calm .stage{position:relative}.calm .av,.calm #gl,.calm .hint{display:none}.calm .copy h1{display:block;font-size:clamp(44px,5.2vw,84px)}.calm .l2 i{transform:none}
+.calm .hero{height:auto}.calm .stage{position:relative}.calm .av,.calm #gl,.calm .hint{display:none}.calm .copy h1{display:block;font-size:clamp(44px,5.2vw,84px)}.calm .l2 i{transform:none}.oiseau{display:none}
+@media(max-width:900px){.calm .stage{height:auto;min-height:0;display:flex;flex-direction:column}.calm .copy{order:1;height:auto;padding-top:112px;padding-bottom:8px}.calm .copy h1{font-size:clamp(46px,13.4vw,92px)}.calm .ph{order:2;position:relative;top:0;aspect-ratio:1;width:100%;-webkit-mask-image:linear-gradient(transparent,#000 18%);mask-image:linear-gradient(transparent,#000 18%)}.calm .ph img{object-position:50% 50%}.calm .oiseau{display:block;z-index:2;position:absolute;width:31vw;height:auto;right:7vw;bottom:33vw;transform:scaleX(-1)}}
 @media(max-aspect-ratio:9/10){.ph{top:44svh;-webkit-mask-image:linear-gradient(transparent,#000 24%);mask-image:linear-gradient(transparent,#000 24%)}.ph img{object-position:38% 100%}.copy{justify-content:flex-start;padding-top:104px;padding-bottom:0}.copy>*,.copy p{max-width:520px}.copy h1{font-size:clamp(52px,16vw,120px)}.copy p{margin:12px 0 20px}.go{gap:10px 20px}.hint{bottom:20px;right:50%;transform:translateX(50%);white-space:nowrap}}
 </style>
 <header><div class="w"><div class="bar">
@@ -97,6 +98,7 @@ header .btn{min-height:46px;padding:0 22px;font-size:15px;white-space:nowrap}
 <picture><source media="(max-aspect-ratio:9/10)" srcset="assets/accueil/boutique-apres-portrait.webp"><img src="assets/accueil/boutique-apres.webp" alt="Une fleuriste sereine devant un comptoir rangé"></picture>
 <picture><source media="(max-aspect-ratio:9/10)" srcset="assets/accueil/boutique-avant-portrait.webp"><img class="av" id="av" src="assets/accueil/boutique-avant.webp" alt="Le même comptoir, couvert de papiers et de notes"></picture>
 </div>
+<img class="oiseau" src="assets/accueil/colibri.webp" width="490" height="600" alt="">
 <canvas id="gl" aria-hidden="true"></canvas>
 <div class="w copy" id="copy">
 <h1><span class="l1"><b><i>Moins de</i></b><b><i style="--d:1">paperasse.</i></b></span> <span class="l2"><b><i style="--d:2">Plus de</i></b><b><i style="--d:3">métier.</i></b></span></h1>
@@ -135,6 +137,7 @@ header .btn{min-height:46px;padding:0 22px;font-size:15px;white-space:nowrap}
 .bb{padding:13px 16px;border-radius:18px;background:#f0eee8;margin-top:14px;max-width:88%}.bb.y{background:var(--ink);color:#fff;margin-left:auto;width:max-content}
 @media(max-width:800px){.sc .w{justify-content:flex-end;padding-bottom:28px}.sc .in::after,.sc.r .in::after{background:linear-gradient(0deg,#0a0a08f2 20%,#0a0a0880 55%,#0a0a0800 80%)}.ui{padding:18px;font-size:15px;border-radius:20px}.ui .ln{padding:9px 0}.sc h2{margin-bottom:18px}}
 .calm .ui .z{opacity:1;transform:none}.calm .say i{color:#fff}.calm .sc{height:auto}.calm .sc .in{position:relative}
+@media(max-width:800px){.calm .sc .in{height:auto;min-height:0}.calm .sc .bg{position:relative;height:auto;aspect-ratio:1;transform:none;display:block}.calm .sc .in::after{inset:0 0 auto;aspect-ratio:1;background:linear-gradient(0deg,#111 2%,#1110 50%)}.calm .sc .w{height:auto;margin-top:-76px;padding-top:0;padding-bottom:56px}}
 </style>
 <span id="services"></span>
 <section id="taches" aria-label="Ce qu'on automatise">
@@ -156,7 +159,7 @@ header .btn{min-height:46px;padding:0 22px;font-size:15px;white-space:nowrap}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,80px);border-top:1px solid #0e0e0c33;padding-top:clamp(32px,4vw,52px)}
 .two h3{font-size:clamp(30px,3.7vw,54px);margin-bottom:18px}.two p{font-size:18px}.two .who{margin-top:16px;font-size:16px}
 @media(max-width:860px){.h72 .w{grid-template-columns:1fr}.hrs{order:-1;max-width:520px}.big{font-size:22vw}.two{grid-template-columns:1fr;gap:44px}}
-.calm .h72{height:auto}.calm .h72 .in{position:relative}
+.calm .h72{height:auto}.calm .h72 .in{position:relative;height:auto;min-height:0;padding-block:clamp(72px,10vw,120px)}.calm .hrs s.go{transform:none;opacity:.13}.calm .hrs s.one{transform:none;box-shadow:0 0 0 2px var(--ink)}
 </style>
 <section id="clients"><span id="resultats"></span>
 <div class="h72" id="h72"><div class="in"><div class="w"><div><div class="big" id="hh">72 heures</div><p>Trois jours pour envoyer un devis de déménagement. Chez Lift Service, c'est maintenant une heure.</p><p class="who">Lift Service, Lyon<br><a href="cas-clients/lift-service-lyon/">Lire le cas</a></p></div><div class="hrs" id="hrs" role="img" aria-label="72 carrés, un par heure, qui se réduisent à un seul"></div></div></div></div>
@@ -215,17 +218,15 @@ footer nav{display:block;font-weight:400;font-size:15px}footer nav a{display:blo
 <div class="r"><p>Dites-le à notre équipe. Nous vous répondons sous 24 heures ouvrées.</p><a class="btn" href="audit-ia-gratuit/">Réserver mon audit gratuit</a></div>
 </div></section>
 </main>
-<footer><div class="w"><div class="fg"><div><img src="assets/accueil/logo-blanc.png" alt="Kolya, agence d'intégration IA" loading="lazy"><p>Agence d'intégration IA pour les PME et les entreprises, à Paris et partout en France.</p></div>
+<footer><div class="w"><div class="fg"><div><img src="assets/accueil/logo-blanc.png" alt="Kolya, agence d'intégration IA"><p>Agence d'intégration IA pour les PME et les entreprises, à Paris et partout en France.</p></div>
 <nav aria-label="Métiers" id="cas"><h2>Cas d'usage par métier</h2><div class="l2c"><a href="metiers/artisans/">Artisans</a><a href="metiers/auto-ecole/">Auto-écoles</a><a href="metiers/boulangerie/">Boulangeries</a><a href="metiers/climatisation/">Climatisation</a><a href="metiers/coach-sportif/">Coachs sportifs</a><a href="metiers/commercial/">Équipes commerciales</a><a href="metiers/demenageur/">Déménageurs</a><a href="metiers/electricien/">Électriciens</a><a href="metiers/elevage-canin/">Élevages canins</a><a href="metiers/finance/">Finance</a><a href="metiers/garage/">Garages</a><a href="metiers/geometre/">Géomètres</a><a href="metiers/institut-beaute/">Instituts de beauté</a><a href="metiers/kinesitherapeute/">Kinésithérapeutes</a><a href="metiers/marches/">Marchés</a><a href="metiers/pharmacie/">Pharmacies</a><a href="metiers/relation-client/">Relation client</a><a href="metiers/restaurants/">Restaurants</a><a href="metiers/salles-de-sport/">Salles de sport</a><a href="metiers/sav/">Service après-vente</a></div></nav>
 <nav aria-label="Pages clés"><h2>Pages clés</h2><div><a href="agence-ia-paris/">Agence IA à Paris</a><a href="agence-ia-pme/">Agence IA en France</a><a href="formation-ia-pme/">Formation IA</a><a href="audit-ia-gratuit/">Audit IA gratuit</a><a href="cas-clients/">Cas clients</a><a href="ressources/">Ressources</a><a href="calculateur-roi-ia/">Calculateur ROI IA</a><a href="blog/">Blog</a><a href="metiers/">Tous les métiers</a></div></nav></div>
 <div class="fm"><span>© 2027 Kolya</span><span>81 rue du Rocher, 75008 Paris</span></div></div></footer>
 
-<script src="assets/accueil/3d/three.min.js?v=1"></script>
-<script src="assets/accueil/3d/colibri.js?v=1"></script>
 <script>
 {
 const $=i=>document.getElementById(i),C=(v,a=0,b=1)=>Math.max(a,Math.min(b,v)),S=(a,b,v)=>{v=C((v-a)/(b-a));return v*v*(3-2*v)},mix=(a,b,k)=>a+(b-a)*k;
-const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;if(calm)document.documentElement.classList.add('calm');
+const calm=document.documentElement.classList.contains('calm');
 const prog=(el)=>{const r=el.getBoundingClientRect();return C(-r.top/Math.max(1,r.height-innerHeight))};
 // Phrase
 const say=$('say');say.innerHTML=say.textContent.split(' ').map((w,i,a)=>`<i${i>a.length-5?' class="k"':''}>${w}</i>`).join(' ');const ws=[...say.children];
@@ -240,8 +241,8 @@ const page=()=>{
  const q=calm?1:S(.12,.78,prog($('h72'))),n=Math.round(mix(72,1,q));hs.forEach((h,i)=>h.className=i?(i>=n?'go':''):(n===1?'one':''));$('hh').textContent=n>1?n+' heures':'1 heure'};
 addEventListener('scroll',page,{passive:true});addEventListener('resize',page);page();
 // Ouverture 3D
-const hero=$('hero'),av=$('av'),copy=$('copy'),hint=$('hint'),T=window.THREE;
-if(!calm){let R;try{R=new T.WebGLRenderer({canvas:$('gl'),alpha:true,antialias:true})}catch(e){}
+const hero=$('hero'),av=$('av'),copy=$('copy'),hint=$('hint'),js=u=>new Promise((ok,ko)=>{const s=document.createElement('script');s.src='assets/accueil/3d/'+u;s.onload=ok;s.onerror=ko;document.head.append(s)});
+if(!calm)js('three.min.js?v=1').then(()=>js('colibri.js?v=1')).catch(()=>0).then(()=>{const T=window.THREE;let R;try{R=new T.WebGLRenderer({canvas:$('gl'),alpha:true,antialias:true})}catch(e){}
 const head=p=>{av.style.setProperty('--r',mix(0,118,S(.1,.56,p)*1)+'%');copy.classList.toggle('fin',p>.36);hint.classList.toggle('off',p>.03)};
 if(!R){addEventListener('scroll',()=>head(prog(hero)),{passive:true});head(0)}else{
 const scn=new T.Scene(),cam=new T.PerspectiveCamera(35,1,.1,60),Z=10;cam.position.z=Z;
@@ -290,7 +291,7 @@ const frame=now=>{requestAnimationFrame(frame);const rr=hero.getBoundingClientRe
  const n=at(Math.min(1,p+.006)),sp=C((n[0]-b[0])*26,-1,1),hov=b[3];bird.visible=b[0]>-.13&&b[0]<1.16;bird.position.set(bw[0],bw[1]+Math.sin(t*2.6)*.05,bw[2]);bird.scale.setScalar(port?mix(1.7,.95,hov):mix(2.5,1.25,hov));bird.rotation.z=C((b[1]-n[1])*5,-.5,.5)-sp*.22*(1-hov);
  upd(t,mix(1,.8,hov));
  tr.visible=p>.09&&p<.9;for(let i=0;i<Q;i++){const g=p<.6?Math.max(.06,p-i*.0042):Math.max(.62,p-i*.0042),a=at(g),d=at(g+.002),v=w3(a,a[2]-.3),v2=w3(d,d[2]-.3),L0=Math.hypot(v2[0]-v[0],v2[1]-v[1])||1,h=.1*(1-i/Q)*(1-S(.8,.9,p)),nx=-(v2[1]-v[1])/L0*h,ny=(v2[0]-v[0])/L0*h;ta.set([v[0]+nx-.25,v[1]+ny-.12,v[2],v[0]-nx-.25,v[1]-ny-.12,v[2]],i*6)}tg.attributes.position.needsUpdate=true;
- R.render(scn,cam)};requestAnimationFrame(frame)})}}
+ R.render(scn,cam)};requestAnimationFrame(frame)})}})
 }
 </script>
 </body>
